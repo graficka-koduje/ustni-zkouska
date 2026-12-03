@@ -1,0 +1,2026 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téma č. 21 – Propagační tiskoviny – příklady (leták, plakát, velkoformátová reklama), grafický návrh a jejich výroba · Tiskové formy – zhotovení tiskových forem pro jednotlivé tiskové techniky (ofsetový tisk, flexotisk, sítotisk)</title>
+<meta name="description" content="Příprava k ústní zkoušce, obor reprodukční grafik: propagační tiskoviny – leták, plakát, velkoformátová reklama (billboard, citylight, banner, roll-up), grafický návrh (AIDA, hierarchie, čtení z dálky, data pro tisk, rozlišení), výroba; tiskové formy pro ofset, flexotisk a sítotisk.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f4; --surface:#ffffff; --surface2:#f0f0ec; --ink:#1b1c1f; --muted:#5d6068; --line:#dcdcd6;
+  --c:#00a3e0; --c-soft:#e3f5fc; --c-ink:#006e98;
+  --m:#e6007e; --m-soft:#fde6f2; --m-ink:#a8005c;
+  --y:#f2c500; --y-soft:#fff8d6; --y-ink:#806600;
+  --k:#1b1c1f; --k-soft:#ececea; --k-ink:#1b1c1f;
+  --ok:#1f8a4c; --bad:#c62828;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+    --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+    --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+  --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+  --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block;border-radius:10px;margin:0 auto}
+figure.pic img{max-height:420px;width:auto}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.45rem,4vw,2rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .9em}
+ul{padding-left:1.2em;margin:.3em 0 1em} li{margin:.2em 0}
+b,strong{font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+
+/* registrační proužek */
+.cmyk-bar{height:6px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,#1b1c1f 75%)}
+
+/* hero */
+header.hero{padding:34px 0 26px;background:var(--surface);border-bottom:1px solid var(--line)}
+.back{display:inline-block;font-size:.9rem;color:var(--muted);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+.badge{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--bg);padding:4px 10px;border-radius:99px}
+.hero h1{font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .3em}
+.hero h1 .sep{color:var(--m)}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:720px;margin:0}
+.reg{display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px}
+
+/* nav */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none}
+nav.toc .wrap::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line)}
+nav.toc a.active{background:var(--k);color:var(--bg);border-color:var(--k)}
+
+section{padding:44px 0 10px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.dot{width:16px;height:16px;border-radius:50%;flex:0 0 auto}
+.dot.c{background:var(--c)} .dot.m{background:var(--m)} .dot.y{background:var(--y)} .dot.k{background:var(--k)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);margin:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.grid2>.card,.grid3>.card{margin:0}
+
+.oneliner{border-left:6px solid var(--k);background:var(--surface);padding:14px 18px;border-radius:0 12px 12px 0;font-size:1.05rem;margin:14px 0;box-shadow:var(--shadow)}
+.oneliner .lbl{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.oneliner.c{border-color:var(--c)} .oneliner.m{border-color:var(--m)} .oneliner.y{border-color:var(--y)} .oneliner.k{border-color:var(--k)}
+
+.tip,.warn,.say{border-radius:12px;padding:12px 16px;margin:14px 0;font-size:.97rem}
+.tip{background:var(--c-soft)} .warn{background:var(--m-soft)} .say{background:var(--y-soft)}
+.tip b.t,.warn b.t,.say b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.tip b.t{color:var(--c-ink)} .warn b.t{color:var(--m-ink)} .say b.t{color:var(--y-ink)}
+
+figure{margin:14px 0}
+figure.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:6px;padding:0 4px}
+figure.pic figcaption{color:#5d6068}
+.svgfig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.svgfig svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tablewrap table{min-width:640px}
+
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+details.qa summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;position:relative;padding-right:40px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";position:absolute;right:16px;top:9px;font-size:1.3rem;color:var(--muted)}
+details.qa[open] summary::after{content:"–"}
+details.qa .ans{padding:0 16px 14px;color:var(--ink)}
+
+/* MYŠLENKOVÁ MAPA */
+.mm-tools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+button.btn{font:inherit;font-weight:600;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:7px 14px;cursor:pointer}
+button.btn:hover{border-color:var(--ink)}
+.mindmap{display:grid;grid-template-columns:1fr 240px 1fr;grid-template-rows:auto auto;gap:18px 34px;align-items:start;position:relative}
+.mm-center{grid-column:2;grid-row:1 / span 2;align-self:center;text-align:center;background:var(--k);color:var(--bg);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:26px;position:relative;z-index:2}
+.mm-center .n{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.mm-center .t{font-weight:800;font-size:1.12rem;line-height:1.25;margin:6px 0}
+.mm-center .s{font-size:.8rem;opacity:.85}
+.mm-branch{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 14px 12px;position:relative;box-shadow:var(--shadow)}
+.mm-branch.c{border-color:var(--c)} .mm-branch.m{border-color:var(--m)} .mm-branch.y{border-color:var(--y)} .mm-branch.k{border-color:var(--k)}
+.mm-branch::after{content:"";position:absolute;top:50%;width:34px;height:3px}
+.mm-branch.left::after{right:-36px} .mm-branch.right::after{left:-36px}
+.mm-branch.c::after{background:var(--c)} .mm-branch.m::after{background:var(--m)} .mm-branch.y::after{background:var(--y)} .mm-branch.k::after{background:var(--k)}
+.mm-branch h4{display:flex;align-items:center;gap:8px;font-size:1.02rem;margin:0 0 10px}
+.mm-branch h4 .num{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;color:#fff;flex:0 0 auto}
+.mm-branch.c .num{background:var(--c)} .mm-branch.m .num{background:var(--m)} .mm-branch.y .num{background:var(--y);color:#1b1c1f} .mm-branch.k .num{background:#1b1c1f}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:.85rem;font-weight:600;border-radius:99px;padding:5px 11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;text-align:left}
+.mm-branch.c .chip[aria-expanded="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.mm-branch.m .chip[aria-expanded="true"]{background:var(--m);color:#fff;border-color:var(--m)}
+.mm-branch.y .chip[aria-expanded="true"]{background:var(--y);color:#1b1c1f;border-color:var(--y)}
+.mm-branch.k .chip[aria-expanded="true"]{background:#1b1c1f;color:#fff;border-color:#1b1c1f}
+.hint{font-size:.9rem;margin-top:10px;padding:9px 11px;border-radius:10px;background:var(--surface2);display:none}
+.hint.show{display:block}
+.hint b{display:block;margin-bottom:2px}
+.mm-branch .goto{display:inline-block;margin-top:10px;font-size:.84rem;font-weight:600;color:var(--muted)}
+@media (max-width:860px){
+  .mindmap{grid-template-columns:1fr;gap:14px;padding-left:18px}
+  .mindmap::before{content:"";position:absolute;left:4px;top:40px;bottom:30px;width:3px;background:linear-gradient(var(--k),var(--c),var(--m),var(--y),var(--k));border-radius:3px}
+  .mm-center{grid-column:1;grid-row:auto;border-radius:18px;aspect-ratio:auto;padding:18px}
+  .mm-branch.left::after,.mm-branch.right::after{left:-16px;right:auto;width:14px}
+}
+
+/* cesta zakázky */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.step{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--k);border-radius:12px;padding:10px 12px;position:relative}
+.step .no{font-size:.72rem;font-weight:800;color:var(--muted)}
+.step .nm{font-weight:800;font-size:1rem}
+.step .ds{font-size:.82rem;color:var(--muted);line-height:1.35}
+.step.c{border-top-color:var(--c)} .step.m{border-top-color:var(--m)} .step.y{border-top-color:var(--y)} .step.k{border-top-color:var(--k)}
+.mnemo{font-size:1.15rem;font-weight:700;background:var(--surface);border:2px dashed var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+.mnemo span.L{font-size:1.4rem;font-weight:800}
+
+/* timeline potítko */
+.timeline{list-style:none;padding:0;margin:10px 0}
+.timeline li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline .tm{font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;margin:6px 0 2px}
+.bar i{display:block;height:100%}
+
+/* checklist */
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--m);flex:0 0 auto}
+
+/* kvíz */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.q .qt{font-weight:700;margin-bottom:10px}
+.q .opts{display:grid;gap:7px}
+.q button.o{font:inherit;text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.q button.o.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.q button.o.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.q .fb{display:none;margin-top:10px;font-size:.93rem}
+.q.done .fb{display:block}
+.score{font-weight:800;font-size:1.1rem}
+
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);margin:2px 2px 2px 0}
+.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+audio{width:100%;margin-top:8px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:.86rem}
+.theme-toggle{position:fixed;right:14px;bottom:14px;z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow)}
+@media print{nav.toc,.theme-toggle,.mm-tools{display:none} .hint{display:block} details.qa .ans{display:block}}
+
+/* ===== doplňky pro téma 2 ===== */
+.fab-map{position:fixed;left:14px;bottom:14px;z-index:30;display:none;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.9rem;border:0;border-radius:99px;padding:11px 16px 11px 13px;background:var(--m);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fab-map.show{display:inline-flex}
+.fab-map .ar{font-size:1.15rem;line-height:1}
+.ret{display:inline-block;margin:6px 0 0;font-size:.85rem;font-weight:600;color:var(--m-ink);text-decoration:none}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.calc .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.calc .st:last-child{border-bottom:0}
+.calc .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.calc .res{font-weight:800;background:var(--y-soft);padding:2px 8px;border-radius:6px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;background:var(--surface2);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.sim-ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.sim-ctrl button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;cursor:pointer}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.sheet .h{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sheet .row{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:.82rem}
+.sheet .row .lb{width:30px;color:var(--muted);font-weight:700}
+.sheet .pg{flex:1;display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.sheet .pg span{flex:1;text-align:center;font-weight:800;padding:5px 0}
+.sheet .pg span:first-child{border-right:1.5px dashed var(--m)}
+.sheet .sum{font-size:.75rem;color:var(--muted);margin-top:4px}
+.inline-in{font:inherit;font-weight:700;width:90px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+/* test psaním */
+.wt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.wt .qt{font-weight:800;font-size:1.05rem;margin-bottom:4px}
+.wt .qh{font-size:.88rem;color:var(--muted);margin-bottom:10px}
+.wt textarea{width:100%;min-height:150px;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.wt textarea:focus{outline:none;border-color:var(--m)}
+.wt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wt .acts .wc{font-size:.82rem;color:var(--muted);margin-left:auto}
+button.btn.pri{background:var(--m);border-color:var(--m);color:#fff}
+.wt .out{display:none;margin-top:14px}
+.wt .out.show{display:block}
+.meter{height:12px;border-radius:99px;background:var(--surface2);overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--m));border-radius:99px;transition:width .5s}
+.verdict{font-weight:800;font-size:1.02rem}
+.fbbox{border-radius:12px;padding:10px 14px;margin:10px 0}
+.fbbox h4{margin:0 0 6px;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.fbbox ul{margin:0;padding-left:1.1em}
+.fbbox li{margin:.3em 0;font-size:.94rem}
+.fb-ok{background:color-mix(in srgb,var(--ok) 12%,transparent)} .fb-ok h4{color:var(--ok)}
+.fb-miss{background:var(--y-soft)} .fb-miss h4{color:var(--y-ink)}
+.fb-err{background:var(--m-soft)} .fb-err h4{color:var(--m-ink)}
+.star{color:var(--m);font-weight:800}
+.model{display:none;border-left:5px solid var(--c);background:var(--c-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:10px;font-size:.96rem}
+.model.show{display:block}
+.model b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--c-ink);margin-bottom:4px}
+.svgfig text{font-family:Inter,system-ui,sans-serif}
+.legend-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--muted);margin-top:6px}
+@media print{.fab-map{display:none!important}}
+
+.svgfig.wide{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){.svgfig.wide svg{min-width:640px}.svgfig.wide::after{content:"↔ obrázek posuň do strany";display:block;font-size:.78rem;color:var(--muted);margin-top:4px;position:sticky;left:0}}
+
+
+.check li{flex-wrap:wrap}.check li label{flex:1 1 220px}
+.svp-go{margin-left:auto;align-self:center;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--m-ink);text-decoration:none;padding:2px 0 2px 30px}
+/* ===== doplňky pro téma 6 ===== */
+.ctrl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 12px}
+.ctrl label{font-size:.9rem;font-weight:600}
+.ctrl input[type=range]{flex:1 1 200px;accent-color:var(--m)}
+.ctrl output{font-weight:800;min-width:70px}
+canvas.demo{width:100%;height:auto;display:block;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.bits{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.04em}
+.bits i{font-style:normal;display:inline-block;min-width:1.05em;text-align:center;border-radius:4px;margin:1px}
+.bits i.b1{background:#1b1c1f;color:#fff}.bits i.b0{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.pxgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;max-width:260px;margin:6px auto}
+.pxgrid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;font-weight:700;border:1px solid #c9ccd1}
+.steps-bar{display:flex;height:46px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.steps-bar i{flex:1;display:block}
+.big{font-size:1.5rem;font-weight:800}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.vs{grid-template-columns:1fr}}
+.pro{color:var(--ok);font-weight:700}.con{color:var(--bad);font-weight:700}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.15)}
+.calc,.card{overflow-wrap:anywhere}
+@media (max-width:560px){.eq{white-space:normal}}
+.angle-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.angle-row .a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
+.angle-row .a b{display:block;font-size:1.25rem}
+.angle-row svg{width:56px;height:56px;display:block;margin:0 auto 4px}
+@media (max-width:420px){.angle-row{grid-template-columns:repeat(2,1fr)}}
+/* ===== doplňky pro téma 7 ===== */
+.photo-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.photo-strip figure{margin:0}
+.photo-strip img{aspect-ratio:4/3;object-fit:cover;width:100%;max-height:none}
+@media (max-width:860px){.photo-strip{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
+figure.pic img{max-height:340px}
+.game{background:var(--surface);border:2px dashed var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}
+.game-h{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.og-done{margin:0 0 10px;padding-left:1.6em;display:grid;gap:4px}
+.og-done li{font-weight:600;font-size:.92rem;padding:4px 10px;border-radius:8px;background:var(--surface2);border-left:5px solid var(--k)}
+.og-done li.c{border-left-color:var(--c)} .og-done li.m{border-left-color:var(--m)} .og-done li.k{border-left-color:#1b1c1f}
+.og-pool{display:flex;flex-wrap:wrap;gap:8px}
+.og-card{font:inherit;font-weight:600;font-size:.9rem;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.og-card:hover{border-color:var(--ink)}
+.shake{animation:shake .4s;background:#c62828!important;color:#fff!important;border-color:#c62828!important}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sg-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.sg-t{font-weight:600;font-size:.95rem}
+.sg-b{display:flex;gap:5px;flex-wrap:wrap}
+.sg-b button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.sg-b button.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.sg-b button.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.sg-f{grid-column:1 / -1;display:none}
+.sg-row.done .sg-f{display:block}
+@media (max-width:560px){.sg-row{grid-template-columns:1fr}}
+#ppiOut .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+#ppiOut .st:last-child{border-bottom:0}
+#ppiOut .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+h4{font-size:1.02rem;margin-top:1.3em}
+/* ===== doplňky pro téma 8 ===== */
+select.inline-in{width:auto}
+.svgfig svg circle[role=button]:focus{outline:none;stroke:#888;stroke-width:3}
+#sepSvg,#regSvg{max-height:360px}
+.castStep:focus{outline:none}
+.mir{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0;min-height:52px}
+.mir span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:46px;border-radius:4px;font:700 1.5rem/1 Georgia,serif}
+.mir:not(.print) span{background:#8fb8a3;color:#5b3d12;border:1px solid #3f6b55}
+.mir:not(.print) span i{font-style:normal;display:inline-block;transform:scaleX(-1)}
+.mir.print span{background:#fff;color:#1b1c1f;border:1px dashed var(--line);width:28px}
+.timeline.evo li{grid-template-columns:96px 1fr}
+@media (max-width:480px){.timeline.evo li{grid-template-columns:1fr;gap:2px}}
+#fpSvg [data-p]{transition:opacity .3s}
+
+/* ===== doplňky pro téma 15 ===== */
+figure.pic>div>svg,figure.pic>div{display:block;width:100%}
+figure.pic svg{width:100%;height:auto;display:block;max-height:340px}
+#obrStroj svg{max-height:none}
+@media (max-width:700px){figure.svgfig.wide #obrStroj svg{min-width:560px}}
+figure.pic.svgfig{background:#fff}
+.pisemka{border:2px solid #1f8a4c;background:color-mix(in srgb,#1f8a4c 9%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.pisemka .stitek{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1f8a4c;margin-bottom:4px}
+:root[data-theme="dark"] .pisemka .stitek{color:#5fd38d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pisemka .stitek{color:#5fd38d}}
+.pro{color:var(--ok)} .con{color:var(--bad)}
+.sim-ctrl{justify-content:center}
+h4[id]{margin-top:1.2em;font-size:1.02rem}
+.am-in{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.am-in label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700;color:var(--muted);gap:4px}
+@media(max-width:600px){.am-in{grid-template-columns:1fr}}
+.tablewrap[style] table{min-width:var(--mw)}
+
+/* ===== doplňky pro téma 16 ===== */
+/* krokovač */
+.stepper{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0;box-shadow:var(--shadow)}
+.sp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sp-g{padding:2px 9px;border-radius:99px;background:var(--surface2)}
+.sp-g.blok{background:var(--c-soft);color:var(--c-ink)}.sp-g.desky{background:var(--y-soft);color:var(--y-ink)}.sp-g.spojeni{background:var(--m-soft);color:var(--m-ink)}
+.sp-stage{background:#fff;border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px;touch-action:pan-y}
+.sp-stage svg{display:block;width:100%;height:auto;max-height:340px}
+.sp-stage svg text{font-family:Inter,system-ui,sans-serif}
+.sp-t{font-size:1.15rem;margin:.2em 0 .3em}
+.sp-d{min-height:4.8em}
+.sp-nav{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sp-nav .btn:disabled{opacity:.4;cursor:default}
+.sp-dots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;flex:1 1 140px}
+.sp-dots button{width:12px;height:12px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
+.sp-dots button.on{background:var(--m);transform:scale(1.25)}
+.sp-all{margin-top:12px;font-size:.92rem}
+.sp-all summary{cursor:pointer;font-weight:700;color:var(--muted)}
+.sp-all li{margin:.35em 0}
+.sim-ctrl button{margin:0}
+#ptSvg svg,#obSvg svg{display:block;width:100%;height:auto}
+@media (max-width:700px){#ptSvg svg{min-width:560px}}
+.form label span{font-weight:600;color:var(--ink)}
+@media print{.sp-nav,.sp-dots{display:none}.sp-all{display:block}}
+.sp-g:empty{display:none}
+@media (max-width:560px){.sp-dots{order:-1;flex-basis:100%;margin-bottom:6px}}
+.mixbox svg{display:block;width:100%;height:auto;border-radius:10px}
+#mixAddBtns button.on,#mixSubBtns button.on{background:var(--bc);border-color:var(--bc);color:#fff}
+#mixSubBtns button.on[data-k="Y"],#mixAddBtns button.on[data-k="G"]{color:#1b1c1f}
+.sim-ctrl{justify-content:center}
+.labout{display:flex;gap:12px;align-items:center;margin-top:6px}
+.labsw{flex:0 0 72px;height:72px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+#sepSvg svg{display:block;margin:0 auto;width:100%;max-width:420px;height:auto}
+.ctrl label{min-width:150px}
+
+/* ===== doplňky pro téma 17 ===== */
+.sg-b button{white-space:normal;line-height:1.25}
+.game .sg-t{font-size:.98rem}
+#drGame .sg-t span{display:inline-block;margin-top:4px;color:var(--ink)}
+.ctrl label{min-width:150px}
+/* ===== doplňky pro téma 18 ===== */
+.soon{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:99px;background:#e5e7eb;color:#4b5563;border:1px solid #d1d5db;vertical-align:1px;white-space:nowrap}
+details.qa summary .soon{margin-left:6px}
+.og-done li.m{border-left-color:var(--m)}
+.flow .step .nm{font-size:.95rem}
+figure.pic img{max-height:560px;width:auto}
+.galrow{margin:10px 0;border-left:6px solid var(--line);padding-left:10px}
+.galrow.c{border-color:var(--c)}.galrow.m{border-color:var(--m)}.galrow.y{border-color:var(--y)}.galrow.k{border-color:#1b1c1f}.galrow.p{border-color:#0f766e}
+.galh{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.tile{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center}
+.tile img{height:110px;width:100%;object-fit:contain;border-radius:6px}
+.tile figcaption{font-size:.78rem;color:#3f434a;margin-top:4px;line-height:1.25}
+#zarGame .sg-t{display:flex;align-items:center}
+.top3{background:#1d1d24;color:#fff;border-radius:14px;padding:12px 16px;margin:12px 0}
+.top3 h4{margin:.1em 0 .5em;color:var(--y);font-size:1.1em}
+.top3 ol{margin:0;padding-left:1.3em}
+.top3 b{color:#fff}
+#tpStage svg{max-height:300px}
+/* ===== doplňky pro téma 20 ===== */
+#varSvg svg,#zonaSvg svg,#fxStage svg{display:block;width:100%;height:auto}
+#fxStage svg{max-height:300px}
+.uhk{border:2px solid #00a3e0;background:color-mix(in srgb,#00a3e0 7%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0}
+.uhk-l{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#006e98;margin-bottom:4px}
+.uhk .pic img{max-height:none;width:100%}
+.uhk-src{font-size:.75rem;color:var(--muted);margin:6px 0 0}
+/* ===== doplňky pro téma 21 ===== */
+#aidaSvg svg,#dalkaSvg svg,#xsStage svg{display:block;width:100%;height:auto}
+#dalkaSvg svg{max-height:300px}
+#xsStage svg{max-height:300px}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.flow .step .no{font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="cmyk-bar"></div>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../">← zpět na rozcestník</a><br>
+    <span class="badge">Ústní zkouška · Téma č. 21</span>
+    <h1>Propagační tiskoviny – příklady (leták, plakát, velkoformátová reklama), grafický návrh a jejich výroba <span class="sep">/</span> Tiskové formy – zhotovení tiskových forem pro jednotlivé tiskové techniky (ofsetový tisk, flexotisk, sítotisk)</h1>
+    <p class="lead">Všechno, co potřebuješ, abys u zkoušky 15 minut mluvil/a v souvislostech a ne v heslech. Nejdřív si přečti, o čem otázka je, pak si projdi myšlenkovou mapu, potom souhrn a nakonec se vyzkoušej.</p>
+    <a class="easy-link" href="jednoduse.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:#e6007e;color:#fff;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:12px;font-size:1.02rem">⚡ Jednoduše: jen to hlavní (obrázky, hesla, samozkoušení)</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Obsah">
+  <div class="wrap">
+    <a href="jednoduse.html">⚡ Jednoduše</a>
+    <a href="#potitko">Jak na potítko</a>
+    <a href="#mapa">Myšlenková mapa</a>
+    <a href="#cesta">Jedna kampaň</a>
+    <a href="#priklady">Příklady</a>
+    <a href="#navrh">Grafický návrh</a>
+    <a href="#vyroba">Výroba</a>
+    <a href="#formy">Tiskové formy</a>
+    <a href="#f-ofset">Ofset</a>
+    <a href="#f-flexo">Flexotisk</a>
+    <a href="#f-sito">Sítotisk</a>
+    <a href="#svp">Co musím umět</a>
+    <a href="#test">Test psaním</a>
+    <a href="#kviz">Kvíz</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ POTÍTKO ============ -->
+<section id="potitko">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Než začneš</span></div>
+  <h2>Jak o otázce přemýšlet na potítku</h2>
+  <p>Otázka má dvě části. <b>Propagační tiskoviny</b> jsou tiskoviny, které mají <b>upoutat pozornost a přesvědčit zákazníka</b> – přijď, kup, vyzkoušej. Patří k nim hlavně <b>leták</b>, <b>plakát</b> a <b>velkoformátová reklama</b> (billboard, banner, roll-up). U každé řekni, jak se <b>navrhuje</b> a jak se <b>vyrábí</b>. Druhá část – <b>tiskové formy</b> – na první navazuje: leták se tiskne <b>ofsetem</b> z hliníkové desky, obal nebo kelímek s reklamou <b>flexotiskem</b> ze štočku a malá série plakátů nebo triček <b>sítotiskem</b> přes síto.</p>
+  <p>Začni tím, <b>co jsou propagační tiskoviny</b> a uveď <b>příklady</b> s formáty. Pak popiš <b>grafický návrh</b>: zadání, skici, sazbu, obrázky, tiskové PDF – a pravidlo, že <b>čím dál čtenář stojí, tím méně textu</b>. Potom <b>výrobu</b>: techniku volím podle nákladu a formátu, velkoformát se tiskne inkoustem z role. Ve druhé části řekni, co mají výroby forem <b>společné</b> (citlivá vrstva, osvit, vymytí), a pak krátce každou formu: <b>ofset, flexotisk, sítotisk</b>.</p>
+  <div class="tip"><b class="t">Velkou část otázky už znáš</b>Výroba tiskových forem je podrobně v jiných tématech, tady najdeš <b>krátká shrnutí a prokliky</b>: ofsetová deska v <a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctf-deska">tématu 11</a> a <a href="../tema-10-color-management/#b-desky">tématu 10</a>, flexotisková forma v <a href="../tema-20-firemni-tiskoviny/#f1">tématu 20</a> a <a href="../tema-08-barevna-reprodukce/#flexoforma">tématu 8</a>, sítotisková forma v <a href="../tema-13-bitmapova-a-vektorova-grafika/#b2">tématu 13</a> a <a href="../tema-12-casti-publikace-a-prutisk/#b-forma">tématu 12</a>. Postup návrhu znáš od vizitky z <a href="../tema-18-akcidencni-tiskovina/#postup">tématu 18</a>. <b>Nové</b> je hlavně: <a href="#c2">leták</a>, <a href="#c3">plakát</a>, <a href="#c4">velkoformátová reklama</a>, <a href="#m2">AIDA</a>, <a href="#m5">čtení z dálky</a>, <a href="#v4">výroba velkoformátu</a> a <a href="#f1">porovnání všech tří forem</a>.</div>
+
+  <div class="oneliner k"><span class="lbl">Tvoje úvodní věta</span>„<b>Propagační tiskoviny</b> mají <b>upoutat pozornost, informovat a přesvědčit zákazníka</b>. Jsou to hlavně <b>letáky, plakáty a velkoformátová reklama</b> – billboardy, bannery, roll-upy. V písemném testu patří mezi <b>akcidenční tiskoviny – náborové a propagační</b>. Každá tiskovina se tiskne jinou technikou a každá technika potřebuje jinou <b>tiskovou formu</b>: ofset <b>hliníkovou desku</b>, flexotisk pružný <b>fotopolymerní štoček</b> a sítotisk <b>síto se šablonou</b>. Všechny tři formy vznikají <b>osvitem světlocitlivé vrstvy</b> a <b>vymytím</b> nebo vyvoláním.“</div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Co si načrtnout na papír (5 minut)</h3>
+      <ol>
+        <li><b>Příklady:</b> leták A5, A6, DL · plakát A2, A1, B1 · billboard 5,1 × 2,4 m, banner, roll-up, citylight.</li>
+        <li><b>Návrh:</b> zadání → skici → sazba → grafika → PDF → schválení. AIDA. Z dálky = málo textu.</li>
+        <li><b>Výroba:</b> náklad → technika. Leták: ofset (montáž, CtP, tisk, řezání, skládání). Velkoformát: inkoust z role → oka, lem.</li>
+        <li><b>Formy:</b> ofset = Al deska (CtP) · flexo = fotopolymer, negativ · síto = emulze, pozitiv.</li>
+      </ol>
+      <p class="muted small">Náčrtek je tvůj tahák: když se zasekneš, podíváš se na něj a pokračuješ dál.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Rozvrh 15 minut mluvení</h3>
+      <div class="bar" aria-hidden="true"><i style="flex:1;background:#888"></i><i style="flex:3;background:var(--c)"></i><i style="flex:3;background:var(--m)"></i><i style="flex:3;background:var(--y)"></i><i style="flex:4;background:#1b1c1f"></i><i style="flex:1;background:#888"></i></div>
+      <ul class="timeline">
+        <li><span class="tm">0–1</span><span>Úvod: jedna kampaň – leták, plakát, billboard</span></li>
+        <li><span class="tm">1–4</span><span><b>Příklady</b> (C): co to je, leták, plakát, velkoformát, formáty</span></li>
+        <li><span class="tm">4–7</span><span><b>Grafický návrh</b> (M): postup, AIDA, hierarchie, čtení z dálky, data pro tisk</span></li>
+        <li><span class="tm">7–10</span><span><b>Výroba</b> (Y): volba techniky, leták, plakát, velkoformát, dokončení</span></li>
+        <li><span class="tm">10–14</span><span><b>Tiskové formy</b> (K): co je společné, ofset, flexotisk, sítotisk</span></li>
+        <li><span class="tm">14–15</span><span>Závěr: digitální tisk formu nemá – proto se hodí na malé náklady</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA ============ -->
+<section id="mapa">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">1 · Myšlenková mapa</span></div>
+  <h2>Mapa otázky ve čtyřech barvách CMYK</h2>
+  <p>Každá větev má jednu tiskovou barvu a <b>mluv v pořadí C → M → Y → K</b>, stejně jako se barvy tisknou. Klepni na heslo a uvidíš, co k němu říct. Když je vybrané jedno heslo, odkaz pod větví tě pošle přímo na jeho podnadpis v souhrnu.</p>
+  <div class="mm-tools">
+    <button class="btn" id="mmOpen">Rozbalit všechna hesla</button>
+    <button class="btn" id="mmClose">Sbalit</button>
+  </div>
+  <div class="mindmap" id="mindmap"></div>
+</section>
+
+<!-- ============ CESTA ============ -->
+<section id="cesta">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Červená nit otázky</span></div>
+  <h2>Jedna kampaň: leták, plakát, billboard – a tiskové formy</h2>
+  <figure class="pic"><div data-img="cesta"></div><figcaption>Festival si objedná propagaci. Každá tiskovina se tiskne jinou technikou – a každá technika potřebuje jinou tiskovou formu.</figcaption></figure>
+  <p>Smyšlený festival <b>Léto na řece</b> chce lidem dát vědět, že se koná. Grafik navrhne <b>jeden vizuál</b> (titulek, obrázek, barvy) a upraví ho na různé <b>propagační tiskoviny</b>. Letáků je hodně – tisknou se <b>ofsetem</b> z hliníkové desky. Plakátů je málo – tisknou se <b>digitálně</b>, sběratelská série <b>sítotiskem</b>. Billboard se tiskne na <b>velkoformátové inkoustové tiskárně</b>, která formu nepotřebuje. Kelímky s logem jsou obal – ty se tisknou <b>flexotiskem</b> ze štočku.</p>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Tiskovina</th><th>Náklad</th><th>Technika</th><th>Tisková forma</th></tr>
+    <tr><td>leták A5</td><td>20 000 ks</td><td><b>ofset</b></td><td>hliníková deska (CtP)</td></tr>
+    <tr><td>plakát A2</td><td>100 ks</td><td>digitální tisk</td><td>žádná</td></tr>
+    <tr><td>sběratelský plakát</td><td>50 ks</td><td><b>sítotisk</b></td><td>síto se šablonou</td></tr>
+    <tr><td>billboard 5,1 × 2,4 m</td><td>10 ks</td><td>velkoformátový inkoustový tisk</td><td>žádná</td></tr>
+    <tr><td>papírový kelímek s logem</td><td>50 000 ks</td><td><b>flexotisk</b></td><td>fotopolymerní štoček</td></tr>
+  </table></div>
+</section>
+
+<!-- ============ C: PŘÍKLADY ============ -->
+<section id="priklady">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">2 · Souhrn · větev C</span></div>
+  <h2>Propagační tiskoviny – příklady (leták, plakát, velkoformátová reklama)</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Propagační (reklamní) tiskoviny</b> mají <b>upoutat pozornost, informovat a přesvědčit</b> zákazníka, aby něco koupil nebo někam přišel.</li>
+      <li>Příklady: <b>leták</b> (A5, A6, DL), <b>plakát</b> (A2, A1, B1), <b>velkoformátová reklama</b> (billboard 5,1 × 2,4 m, citylight, banner, roll-up, polepy), dále prospekt, katalog, etiketa, inzerát.</li>
+      <li>V písemném testu: plakát = <b>ostatní tiskoviny – akcidenční – propagační</b>; náborové a propagační jsou <b>letáky, etikety, prospekty, plakáty</b>.</li>
+    </ol>
+  </div>
+
+  <h3 id="c1">Co jsou propagační tiskoviny</h3>
+  <figure class="pic"><div data-img="zarazeni"></div></figure>
+  <ul>
+    <li><b>Propagační (reklamní, náborové) tiskoviny</b> slouží k <b>upoutání pozornosti, přesvědčování a získání zákazníka</b> – pro nákup zboží, služby nebo návštěvu akce.</li>
+    <li>Bývají <b>krátkodobé</b> – platí jen po dobu akce nebo kampaně (týden slev, festival, volby).</li>
+    <li>Musí <b>zaujmout na první pohled</b>: výrazný titulek, obrázek, barvy, málo textu.</li>
+    <li>Vycházejí z <b>jednotného vizuálního stylu</b> firmy – logo, barvy a písmo podle logomanuálu (<a href="../tema-20-firemni-tiskoviny/#manual">téma 20</a>).</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Zařazení tiskovin (4 body):</b> plakáty = <b>ostatní tiskoviny – akcidenční – propagační (reklamní)</b> (noviny = periodické, jízdní řády = ostatní – merkantilní, vysvědčení = ostatní – akcidenční – společenské). <b>Dělení akcidenčních tiskovin (5 bodů):</b> … <b>náborové a propagační tiskoviny – letáky, etikety, prospekty, plakáty</b> … Celé dělení: <a href="../tema-18-akcidencni-tiskovina/#a2">téma 18</a>.</div>
+
+  <h3 id="c2">Leták</h3>
+  <figure class="pic"><div data-img="letak"></div></figure>
+  <ul>
+    <li><b>Leták</b> je <b>jeden list papíru</b> s krátkou informací – akce, sleva, nabídka, pozvánka. Rozdává se na ulici, vkládá do schránek a do novin, leží u pokladny.</li>
+    <li>Bývá <b>jednostranný (4/0)</b> nebo <b>oboustranný (4/4)</b>, plnobarevný.</li>
+    <li>Nejčastější formáty: <b>A4, A5, A6</b> a <b>DL (99 × 210 mm)</b> – třetina A4, vejde se do obálky DL.</li>
+    <li>Papír: nejčastěji <b>křídový lesklý nebo matný, 115–170 g/m²</b>. Levné letáky do schránek i na tenčí papír.</li>
+    <li>Leták může být <b>skládaný</b> – vznikne skládačka s více stranami.</li>
+  </ul>
+  <figure class="pic"><div data-img="formaty"></div></figure>
+  <h4 id="c2s">Skládaný leták – druhy skladů</h4>
+  <figure class="pic"><div data-img="sklady"></div><figcaption>A4 složená dvěma lomy (zavinovacím nebo Z-skladem) dá formát DL a 6 stran.</figcaption></figure>
+  <div class="tablewrap" style="--mw:520px"><table>
+    <tr><th>Sklad</th><th>Jak se skládá</th><th>Kolik stran</th></tr>
+    <tr><td><b>jednolom</b></td><td>list se přeloží na půl</td><td>4 strany</td></tr>
+    <tr><td><b>zavinovací</b></td><td>dva lomy, krajní díly se zavinou dovnitř jeden přes druhý</td><td>6 stran</td></tr>
+    <tr><td><b>Z-sklad (harmonika)</b></td><td>dva lomy střídavě tam a zpět, jako písmeno Z</td><td>6 stran</td></tr>
+    <tr><td><b>okenní</b></td><td>krajní díly se přehnou ke středu jako okenice</td><td>6 stran</td></tr>
+  </table></div>
+  <p class="small">Skládání na skládacích strojích: <a href="../tema-07-polygrafie-a-dokoncovani/">téma 7</a>.</p>
+
+  <h3 id="c3">Plakát</h3>
+  <figure class="pic"><div data-img="plakat"></div></figure>
+  <ul>
+    <li><b>Plakát</b> je <b>velký list papíru potištěný jen z jedné strany (4/0)</b>. Vylepí se na plakátovací plochu, sloup, nástěnku nebo do výlohy.</li>
+    <li>Nejčastější formáty: <b>A3, A2, A1, B1 (700 × 1 000 mm)</b>, A0.</li>
+    <li>Plakát se čte <b>z dálky a často za chůze</b> – proto má <b>velký titulek, jeden silný obrázek a málo textu</b>.</li>
+    <li>Papír: plakátový papír <b>115–135 g/m²</b>; venkovní plakáty na papír s <b>modrou rubovou stranou (blueback)</b>, aby nebyl vidět starý plakát pod ním.</li>
+    <li>Historicky: barevné plakáty se tiskly <b>litografií</b> (chromolitografie) – <a href="../tema-10-color-management/#b-chromo">téma 10</a>.</li>
+  </ul>
+
+  <h3 id="c4">Velkoformátová reklama</h3>
+  <figure class="pic"><div data-img="velkoGal"></div></figure>
+  <ul>
+    <li><b>Velkoformátová reklama</b> je venkovní nebo vnitřní reklama <b>větší než běžné archy papíru</b>. Tiskne se na <b>velkoformátových inkoustových tiskárnách</b> na papír, plachtu, fólii nebo desky.</li>
+    <li><b>Billboard</b> – reklamní plocha u silnic, <b>5,1 × 2,4 m</b>. <b>Bigboard</b> – větší plocha <b>9,6 × 3,6 m</b>.</li>
+    <li><b>Citylight (CLV)</b> – prosvětlená vitrína na zastávkách a v metru, <b>118,5 × 175 cm</b>. Tiskne se na materiál, který propouští světlo.</li>
+    <li><b>Banner (plachta)</b> – potištěná PVC plachta s oky, na plot, lešení, stánek. <b>Mesh</b> je děrovaná síťovina, propouští vítr.</li>
+    <li><b>Roll-up</b> – stojan s rolovacím tiskem (často asi 85 × 200 cm), na veletrhy a do obchodů.</li>
+    <li><b>Polepy</b> aut a výloh ze samolepicí fólie, <b>štíty budov</b> (velké plachty na fasádách).</li>
+  </ul>
+  <h4 id="c4v">Jak velký je billboard?</h4>
+  <figure class="pic"><div data-img="velikosti"></div></figure>
+  <div class="tablewrap" style="--mw:520px"><table>
+    <tr><th>Velkoformát</th><th>Rozměr</th><th>Kde ho uvidím</th></tr>
+    <tr><td>citylight</td><td>118,5 × 175 cm</td><td>zastávka, metro (prosvětlený)</td></tr>
+    <tr><td>roll-up</td><td>asi 85 × 200 cm</td><td>veletrh, obchod, recepce</td></tr>
+    <tr><td><b>billboard</b></td><td><b>5,1 × 2,4 m</b></td><td>u silnice</td></tr>
+    <tr><td>bigboard</td><td>9,6 × 3,6 m</td><td>u hlavních silnic, u nákupních center</td></tr>
+  </table></div>
+
+  <h3 id="c5">Další propagační tiskoviny</h3>
+  <figure class="pic"><div data-img="dalsi"></div></figure>
+  <ul>
+    <li><b>prospekt</b> – skládaná tiskovina (dvoulist nebo skládačka) s podrobnější nabídkou</li>
+    <li><b>katalog</b> – vícestránková nabídka výrobků (brožura V1 nebo V2)</li>
+    <li><b>etiketa</b> – štítek na výrobku, láká ke koupi (v písemce mezi propagačními)</li>
+    <li><b>inzerát</b> – reklama v novinách nebo časopisu</li>
+    <li>pozvánka, kupón, visačka, stojan v obchodě (POS materiály)</li>
+  </ul>
+  <h4 id="c5g">🧪 Vyzkoušej si: leták, plakát, nebo velkoformát?</h4>
+  <div class="game"><div id="typGame"></div><p class="score small" id="typScore"></p></div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Propagační tiskoviny mají upoutat pozornost, informovat a přesvědčit zákazníka. V písemném testu patří mezi akcidenční tiskoviny – náborové a propagační, například letáky, etikety, prospekty a plakáty. Leták je jeden list s krátkou informací, nejčastěji ve formátu A5, A6 nebo DL, a může být i skládaný – jednolom, zavinovací sklad, Z-sklad nebo okenní sklad. Plakát je velký list potištěný z jedné strany, třeba A2, A1 nebo B1, a čte se z dálky, proto má velký titulek a málo textu. Velkoformátová reklama je například billboard o rozměru 5,1 krát 2,4 metru, citylight na zastávce, banner z PVC plachty, roll-up nebo polep auta.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ M: GRAFICKÝ NÁVRH ============ -->
+<section id="navrh">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">2 · Souhrn · větev M</span></div>
+  <h2>Propagační tiskoviny – grafický návrh</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Návrh začíná <b>zadáním</b>: co propaguji, komu, kde bude tiskovina viset, jaký formát, náklad a rozpočet.</li>
+      <li>Propagační tiskovina působí podle <b>AIDA</b>: upoutat pozornost → zaujmout → vzbudit touhu → vyzvat k akci.</li>
+      <li>Pořadí důležitosti: <b>titulek → obrázek → krátký text → výzva k akci → logo a kontakt</b>. <b>Čím dál čtenář stojí, tím méně textu</b> a větší písmo.</li>
+      <li>Data pro tisk: <b>CMYK, spadávka 3 mm, obrázky 300 ppi</b> (velkoformát méně), logo ve vektoru, tiskové PDF.</li>
+    </ol>
+  </div>
+
+  <h3 id="m1">Postup grafického návrhu</h3>
+  <figure class="pic"><div data-img="postup"></div></figure>
+  <ol>
+    <li><b>Zadání (brief)</b> – co propaguji, pro koho (cílová skupina), kde bude tiskovina viset nebo ležet, formát, náklad, termín a rozpočet. Podle toho se pozná i <b>tisková technika</b>.</li>
+    <li><b>Skici (layout)</b> – rozvržení titulku, obrázku a textu na papíře nebo v počítači. Grafik připraví několik variant.</li>
+    <li><b>Sazba</b> – text a obrázky se skládají v programu <b>InDesign</b> (leták, plakát). Velkoformát často v <b>Illustratoru</b>.</li>
+    <li><b>Úprava grafiky</b> – fotky v <b>Photoshopu</b> (rozměr, rozlišení, CMYK), logo a ikony ve <b>vektoru</b>.</li>
+    <li><b>Tiskové PDF</b> – se spadávkou a ořezovými značkami, písma vložená nebo převedená do křivek, kontrola (preflight).</li>
+    <li><b>Náhled a schválení</b> – zákazník schválí náhled, u barevně náročných zakázek nátisk. Teprve pak jde zakázka do tisku.</li>
+  </ol>
+  <p class="small">Stejné fáze podrobně u vizitky: <a href="../tema-18-akcidencni-tiskovina/#p1">příjem dat</a> · <a href="../tema-18-akcidencni-tiskovina/#p2">nastavení stránky</a> · <a href="../tema-18-akcidencni-tiskovina/#p3">příprava sazby</a> · <a href="../tema-18-akcidencni-tiskovina/#p4">úprava grafiky</a> · <a href="../tema-18-akcidencni-tiskovina/#p5">tiskové PDF</a> (téma 18) · grafické programy: <a href="../tema-04-software-a-cena-tisku/">téma 4</a>.</p>
+
+  <h3 id="m2">AIDA – jak propagační tiskovina přesvědčí</h3>
+  <figure class="pic"><div data-img="aida"></div></figure>
+  <div class="sim-ctrl" id="aidaBtns" role="group" aria-label="Části AIDA">
+    <button type="button" data-a="0">A – upoutat</button><button type="button" data-a="1">I – zaujmout</button><button type="button" data-a="2">D – touha</button><button type="button" data-a="3">A – akce</button>
+  </div>
+  <div class="grid2" style="align-items:center">
+    <div class="svgfig" id="aidaSvg" style="max-width:280px;margin:0 auto"></div>
+    <div class="card" id="aidaInfo" style="margin:0"></div>
+  </div>
+  <ul>
+    <li><b>A – Attention (pozornost):</b> výrazný titulek, velký obrázek, kontrastní barva. Člověk se zastaví.</li>
+    <li><b>I – Interest (zájem):</b> co se děje, kdy a kde – krátce a jasně.</li>
+    <li><b>D – Desire (touha):</b> proč to chci – sleva, zážitek, výhoda.</li>
+    <li><b>A – Action (akce):</b> výzva k akci: „Přijď!“, „Kup teď!“, „Objednej na…“, kupón, QR kód.</li>
+  </ul>
+
+  <h3 id="m3">Hierarchie a kompozice</h3>
+  <figure class="pic"><div data-img="kompozice"></div></figure>
+  <ul>
+    <li><b>Hierarchie</b> = pořadí důležitosti: nejdřív si všimnu <b>titulku</b> (největší, nejvýraznější), pak <b>obrázku</b>, pak čtu <b>krátký text</b>, nakonec <b>výzvu k akci</b> a <b>logo s kontaktem</b>.</li>
+    <li><b>Jeden hlavní obrázek</b> zaujme víc než mnoho malých.</li>
+    <li><b>Kompozice</b> (rozmístění textu a obrazu): symetrická (na střední osu) působí klidně a slavnostně, <b>asymetrická</b> (mimostředná) <b>dynamicky</b> – hodí se na leták a plakát.</li>
+    <li>Titulek se umisťuje do <b>optického středu</b> – kousek nad geometrický střed.</li>
+    <li>Nechej <b>volné místo</b> (vzduch) – přeplněný leták nikdo nečte.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Akcidenční sazba (6 bodů) – volba písma a návrh kompozice:</b> akcidenční sazba vyžaduje velký podíl grafické a výtvarné práce, grafika ale nesmí zastínit sdělení. Kvůli malému množství textu lze použít i písma volně psaná, kaligrafická, lomená nebo výrazná. Kompozice se řídí druhem tiskoviny, množstvím textu a grafiky, formátem a barevností; lze použít střední nebo mimostřední osu, řádkování na praporek, do bloku nebo na střed. Název se dává do <b>optického středu</b>. Myslet je třeba i na dokončující zpracování – skládání, parciální lak. Podrobně: <a href="../tema-18-akcidencni-tiskovina/#p3">téma 18</a>.</div>
+
+  <h3 id="m4">Písmo a barvy</h3>
+  <ul>
+    <li><b>Titulek</b> může mít výrazné nebo ozdobné písmo. <b>Text</b> musí být čitelný – většinou bezpatkové písmo, ne příliš malé.</li>
+    <li>Nejvýš <b>2–3 písma</b> na jedné tiskovině, vyznačuj řezy (tučné, kurzíva) a velikostí.</li>
+    <li><b>Kontrast</b>: tmavé písmo na světlém podkladu nebo světlé na tmavém. Na plakátu a billboardu velký kontrast.</li>
+    <li><b>Barvy</b> působí na emoce: červená upoutá (sleva), zelená = příroda, modrá = důvěra. Barvy firmy podle logomanuálu.</li>
+  </ul>
+  <p class="small">Psychologie a symbolika barev: <a href="../tema-09-teorie-barevnosti/#a-psychologie">téma 9</a> · druhy písma: <a href="../tema-17-typografie-a-tisk/#m6">téma 17</a>.</p>
+
+  <h3 id="m5">Leták × plakát × billboard: čtení z dálky</h3>
+  <figure class="pic"><div data-img="dalka"></div></figure>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th></th><th>Leták</th><th>Plakát</th><th>Billboard</th></tr>
+    <tr><td>odkud se čte</td><td>z ruky, 30–40 cm</td><td>z několika metrů</td><td>z desítek metrů, z auta</td></tr>
+    <tr><td>jak dlouho</td><td>klidně minutu</td><td>pár vteřin za chůze</td><td>jen pár vteřin</td></tr>
+    <tr><td>kolik textu</td><td>může být víc</td><td>málo</td><td><b>jen pár slov</b></td></tr>
+    <tr><td>písmo</td><td>normální velikost</td><td>velké titulky</td><td>obří, jednoduché, kontrastní</td></tr>
+  </table></div>
+  <h4 id="m5v">🧪 Vyzkoušej si: odejdi od plakátu</h4>
+  <p class="small">Posuň jezdcem a „odcházej“ od plakátu. Sleduj, co ještě přečteš.</p>
+  <div class="ctrl"><label for="dalkaPosun">Vzdálenost</label><input type="range" id="dalkaPosun" min="1" max="30" value="1"><output id="oDalka">1 m</output></div>
+  <div class="svgfig" id="dalkaSvg"></div>
+  <p id="dalkaInfo" class="small"></p>
+
+  <h3 id="m6">Technická příprava dat</h3>
+  <figure class="pic"><div data-img="spadavka"></div></figure>
+  <ul>
+    <li><b>Čistý formát</b> = formát po ořezu (např. A5 148 × 210 mm). <b>Hrubý formát</b> = čistý + <b>spadávka 3 mm</b> na každé straně, když obrázek nebo barva sahá až do kraje.</li>
+    <li>Text a logo drž v <b>bezpečné zóně</b> – pár milimetrů od ořezu.</li>
+    <li>Barevný režim <b>CMYK</b> s ICC profilem podle papíru; firemní barva případně jako <b>přímá barva</b>.</li>
+    <li>Logo, text a grafika ve <b>vektoru</b>, písma <b>vložená nebo převedená do křivek</b>.</li>
+    <li>Výstup: <b>tiskové PDF</b> s ořezovými značkami. U velkoformátu chce tiskárna často <b>větší spadávku</b> nebo okraj na lem a oka – řiď se jejím zadáním.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Nastavení stránky dokumentu (6 bodů):</b> čistý formát = formát ořezu tiskoviny; hrubý formát je o 3 mm větší, přidává se, když kresba zasahuje až do kraje. <b>Úprava grafiky (4 body):</b> vektorová grafika ve vektorových programech, v PDF <b>1 200 dpi</b>; fotografie <b>300 dpi</b>; ICC profil podle papíru a tiskové techniky. Podrobně: <a href="../tema-18-akcidencni-tiskovina/#p2">nastavení stránky</a> a <a href="../tema-18-akcidencni-tiskovina/#p4">úprava grafiky</a> (téma 18).</div>
+  <h4 id="m6g">🧪 Vyzkoušej si: je to dobře, nebo špatně?</h4>
+  <div class="game"><div id="navrhGame"></div><p class="score small" id="navrhScore"></p></div>
+
+  <h3 id="m7">Rozlišení obrázků</h3>
+  <figure class="pic"><div data-img="rozliseni"></div></figure>
+  <ul>
+    <li>Leták a plakát se prohlížejí zblízka → fotky <b>300 ppi ve skutečné velikosti</b> (v písemce psáno „300 dpi“).</li>
+    <li>Velkoformát se prohlíží z dálky → stačí <b>méně ppi</b>: roll-up nebo banner asi <b>100–150 ppi</b>, billboard i <b>desítky ppi</b>. Přesnou hodnotu určí tiskárna.</li>
+    <li>Fotka z webu (malá, 72 ppi) se na plakát <b>nehodí</b> – po zvětšení se rozpadne na kostičky.</li>
+  </ul>
+  <h4 id="m7v">🧮 Kolik pixelů potřebuje fotka? Výpočet krok za krokem</h4>
+  <div class="calc">
+    <div class="am-in">
+      <label>Tiskovina<select class="inline-in" id="rzTisk" style="width:100%">
+        <option value="148,210,300">leták A5 (148 × 210 mm)</option>
+        <option value="420,594,300" selected>plakát A2 (420 × 594 mm)</option>
+        <option value="850,2000,120">roll-up (850 × 2 000 mm)</option>
+        <option value="5100,2400,30">billboard (5 100 × 2 400 mm)</option>
+      </select></label>
+      <label>Rozlišení (ppi)<input class="inline-in" id="rzPpi" type="number" min="10" max="600" step="10" value="300" style="width:100%"></label>
+      <label>&nbsp;<button class="btn pri" type="button" id="rzGo">Spočítat</button></label>
+    </div>
+    <div id="rzOut"></div>
+  </div>
+  <div class="tip"><b class="t">Pamatuj si</b>1 palec = <b>25,4 mm</b>. Rozměr v mm vydělím 25,4 → mám palce. Palce vynásobím ppi → mám pixely. Výpočet rozlišení obrazu a převod ppi na dpi najdeš i v <a href="../tema-15-predlohy-a-papirovina/">tématu 15</a> a <a href="../tema-13-bitmapova-a-vektorova-grafika/#a2">tématu 13</a>.</div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Grafický návrh začíná zadáním – co propaguji, komu, kde bude tiskovina viset, formát a náklad. Pak udělám skici, sázím v InDesignu, fotky upravím ve Photoshopu a logo mám ve vektoru. Propagační tiskovina působí podle AIDA: upoutá pozornost, zaujme, vzbudí touhu a vyzve k akci. Nejvýraznější je titulek, pak obrázek, krátký text, výzva k akci a logo s kontaktem. Plakát a billboard se čtou z dálky, proto mají málo textu, velké písmo a velký kontrast. Data připravím v CMYK se spadávkou 3 milimetry, fotky mají 300 ppi, u velkoformátu stačí méně, protože se na něj díváme z dálky. Nakonec vytvořím tiskové PDF a zákazník schválí náhled.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ Y: VÝROBA ============ -->
+<section id="vyroba">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">2 · Souhrn · větev Y</span></div>
+  <h2>Propagační tiskoviny – výroba</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Tiskovou techniku volím podle <b>nákladu, formátu a materiálu</b>: malý náklad → <b>digitální tisk</b>, velký náklad → <b>ofset</b>.</li>
+      <li><b>Leták</b>: archová montáž → CtP desky → <b>ofset</b> → řezání → skládání. <b>Plakát</b>: ofset, digitál, malé umělecké série <b>sítotisk</b>.</li>
+      <li><b>Velkoformát</b>: <b>inkoustový tisk z role</b> (solventní, latexové, UV inkousty) na papír, PVC plachtu, fólii → řezání, <b>lemování, oka</b>, laminace, montáž.</li>
+    </ol>
+  </div>
+
+  <h3 id="v1">Volba tiskové techniky</h3>
+  <figure class="pic"><div data-img="technika"></div></figure>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Technika</th><th>Kdy ji volím</th><th>Příklad</th></tr>
+    <tr><td><b>digitální tisk</b></td><td>malý náklad, rychle, každý kus může být jiný (personalizace)</td><td>100 plakátů, letáky na zítra</td></tr>
+    <tr><td><b>ofset</b></td><td>velký náklad, nejlepší kvalita, levný kus</td><td>20 000 letáků, katalog</td></tr>
+    <tr><td><b>sítotisk</b></td><td>silná vrstva barvy, neobvyklé materiály (karton, plast, textil)</td><td>umělecký plakát, cedule, trička</td></tr>
+    <tr><td><b>velkoformátový inkoustový tisk</b></td><td>velké rozměry, jednotlivé kusy</td><td>billboard, banner, roll-up</td></tr>
+    <tr><td><b>flexotisk</b></td><td>obaly a etikety z role</td><td>kelímek, taška, etiketa s reklamou</td></tr>
+  </table></div>
+  <p class="small">Digitální tisk × ofset podrobně: <a href="../tema-17-typografie-a-tisk/#k7">téma 17</a> · jakou technikou podle nákladu: <a href="../tema-18-akcidencni-tiskovina/#cesta">téma 18</a>.</p>
+  <h4 id="v1g">🧪 Vyzkoušej si: jakou technikou to vytiskneš?</h4>
+  <div class="game"><div id="techGame"></div><p class="score small" id="techScore"></p></div>
+
+  <h3 id="v2">Výroba letáku</h3>
+  <figure class="pic"><div data-img="letakVyroba"></div></figure>
+  <div class="flow">
+    <div class="step c"><div class="no">1</div><div class="nm">Tiskové PDF</div><div class="ds">příjem a kontrola dat (preflight)</div></div>
+    <div class="step m"><div class="no">2</div><div class="nm">Archová montáž</div><div class="ds">víc letáků na jeden tiskový arch</div></div>
+    <div class="step y"><div class="no">3</div><div class="nm">CtP</div><div class="ds">osvit desek – 1 deska na barvu</div></div>
+    <div class="step k"><div class="no">4</div><div class="nm">Ofset</div><div class="ds">tisk na archovém stroji</div></div>
+    <div class="step c"><div class="no">5</div><div class="nm">Řezání</div><div class="ds">arch se rozřeže na letáky</div></div>
+    <div class="step m"><div class="no">6</div><div class="nm">Skládání</div><div class="ds">u skládaných letáků, pak balení</div></div>
+  </div>
+  <ul>
+    <li>Na jeden tiskový arch se vejde víc letáků (např. 8 × A5 na arch B2) – tomu se říká <b>užitek</b>.</li>
+    <li>Leták 4/4 potřebuje <b>8 tiskových desek</b> (4 na líc, 4 na rub), pokud se netiskne na obrátku.</li>
+    <li>Malé náklady (desítky a stovky kusů) se tisknou <b>digitálně</b> – bez desek, rovnou z PDF.</li>
+    <li>Letáky lze <b>zušlechtit</b> – lak, laminace, výsek, perforace (kupón k odtržení).</li>
+  </ul>
+  <details class="qa"><summary>➕ Rozšiřující učivo: výpočet užitku a spotřeby archů pro leták – patří k písemné zkoušce</summary><div class="ans">Výpočet užitku papíru (UP), spotřeby tiskových archů a montážní plán letáku procvičíš krok za krokem v části <a href="../pisemka-pocetni-ulohy/">Písemná zkouška – početní úlohy</a>. Archová montáž a užitek: <a href="../tema-05-archova-montaz/#am-ruzne">téma 5</a>.</div></details>
+
+  <h3 id="v3">Výroba plakátu</h3>
+  <ul>
+    <li><b>Velký náklad</b> (tisíce kusů) → <b>archový ofset</b>; stroje do formátu B1 tisknou plakát B1 vcelku.</li>
+    <li><b>Malý náklad</b> (desítky, stovky) → <b>digitální tisk</b>, větší formáty na <b>velkoformátové inkoustové tiskárně</b>.</li>
+    <li><b>Sítotisk</b> – umělecké a sběratelské plakáty v malých sériích, výrazné a syté barvy, tisk i na karton nebo plast (<a href="../tema-13-bitmapova-a-vektorova-grafika/#b7">téma 13</a>).</li>
+    <li>Venkovní plakát se tiskne na <b>blueback</b> papír, případně se <b>laminuje</b> proti vodě a UV záření.</li>
+    <li>Plakáty se <b>neskládají</b> – posílají se srolované v tubusu nebo v rovných balících.</li>
+  </ul>
+
+  <h3 id="v4">Výroba velkoformátové reklamy</h3>
+  <figure class="pic"><div data-img="velkoTisk"></div></figure>
+  <h4 id="v4t">Tiskárny a inkousty</h4>
+  <ul>
+    <li><b>Velkoformátová inkoustová tiskárna</b> tiskne z <b>role</b> (šířka až několik metrů) nebo jako <b>desková (flatbed)</b> přímo na tuhé desky.</li>
+    <li>Tisková hlava s tryskami jezdí po šířce materiálu a materiál se posouvá – je to <b>digitální tisk, bez tiskové formy</b>.</li>
+    <li><b>Solventní (rozpouštědlové) inkousty</b> – odolné venku, ale zapáchají a obsahují <b>VOC</b>. <b>Ekosolventní</b> – méně agresivní.</li>
+    <li><b>Latexové inkousty</b> – na vodní bázi, bez zápachu, výtisk je hned suchý – i do interiéru.</li>
+    <li><b>UV inkousty</b> – vytvrdí se UV světlem, tisknou i na tuhé desky a plasty.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Inkoustový tisk (5 bodů):</b> inkoustový (inkjetový, tryskový) tisk je nejjednodušší digitální tisková technika, inkoust se <b>vystřikuje přímo na potiskovaný materiál</b> – přímá tisková technika. Tisková hlava má řadu kanálů zakončených tryskami. Když je materiál širší než hlava, hlava se pohybuje po celé šíři, výkonnější stroje mají víc hlav. Podrobně: <a href="../tema-17-typografie-a-tisk/#k3">téma 17</a>.</div>
+  <h4 id="v4m">Materiály</h4>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Materiál</th><th>Na co</th></tr>
+    <tr><td><b>billboardový papír (blueback)</b></td><td>billboard – modrá rubová strana zakryje starý plakát, kampaň obvykle na měsíc</td></tr>
+    <tr><td><b>PVC plachta (banner, frontlit)</b></td><td>bannery, plachty na ploty a stánky, billboardy z plachty</td></tr>
+    <tr><td><b>mesh (síťovina)</b></td><td>lešení, štíty budov – propouští vítr</td></tr>
+    <tr><td><b>samolepicí fólie</b></td><td>polepy aut a výloh, cedule</td></tr>
+    <tr><td><b>backlit papír nebo fólie</b></td><td>citylighty a prosvětlené reklamy</td></tr>
+    <tr><td><b>tuhé desky</b> (PVC, kompozit, kapa)</td><td>cedule, tabule – tisk UV na deskové tiskárně</td></tr>
+    <tr><td><b>textil</b></td><td>vlajky, textilní stěny na veletrhy</td></tr>
+  </table></div>
+
+  <h3 id="v5">Dokončení a montáž</h3>
+  <figure class="pic"><div data-img="dokonceni"></div></figure>
+  <ul>
+    <li><b>Papírový billboard</b> se tiskne <b>po dílech</b> (velkoformátová tiskárna nemá šířku 5 m). Díly se na místě nalepí na plochu podle čísel.</li>
+    <li><b>Banner</b>: ořez, <b>lemování</b> (zesílení okraje svařením nebo prošitím), <b>oka (průchodky)</b> asi po 50 cm, kapsy na tyče.</li>
+    <li><b>Laminace</b> – ochranná fólie proti poškrábání a UV záření; <b>kašírování</b> – nalepení tisku na desku.</li>
+    <li><b>Řezaná grafika</b> – řezací plotr vyřeže písmena a loga z barevné fólie (polepy aut a výloh).</li>
+    <li><b>Montáž</b> na místě – lepení billboardu, napnutí plachty, polep auta.</li>
+  </ul>
+  <p class="small">Dokončující zpracování tiskovin: <a href="../tema-07-polygrafie-a-dokoncovani/">téma 7</a> · řezaná grafika a vektor: <a href="../tema-13-bitmapova-a-vektorova-grafika/#a4">téma 13</a>.</p>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Tiskovou techniku volím podle nákladu, formátu a materiálu. Velký náklad letáků tisknu ofsetem: data se zkontrolují, letáky se rozmístí na tiskový arch při archové montáži, na CtP se osvítí desky, vytiskne se to na ofsetovém stroji, rozřeže a skládané letáky se poskládají. Malý náklad tisknu digitálně, protože nepotřebuje tiskovou formu. Plakáty se tisknou ofsetem nebo digitálně, umělecké série sítotiskem. Velkoformátová reklama se tiskne na velkoformátových inkoustových tiskárnách z role – solventními, latexovými nebo UV inkousty – na billboardový papír, PVC plachtu, mesh nebo samolepicí fólii. Papírový billboard se tiskne po dílech a lepí se na plochu, banner se olemuje a dostane oka.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ K: TISKOVÉ FORMY ============ -->
+<section id="formy">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">2 · Souhrn · větev K</span></div>
+  <h2>Tiskové formy – zhotovení tiskových forem pro jednotlivé tiskové techniky</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Ofset</b>: tenká <b>hliníková deska</b> se světlocitlivou nebo termocitlivou vrstvou; dnes <b>CtP</b> – laser svítí přímo z dat. Tiskne vrstva, hliník bere vodu.</li>
+      <li><b>Flexotisk</b>: pružný <b>fotopolymerní štoček</b> (nebo sleeve) – UV osvit přes <b>negativ</b>, osvícené ztvrdne, neosvícené se <b>vymyje</b> → reliéf.</li>
+      <li><b>Sítotisk</b>: <b>rám + síťovina + šablona</b> z emulze – UV osvit přes <b>pozitiv</b>, neosvícená emulze se <b>vymyje vodou</b> → otevřená místa tisknou.</li>
+    </ol>
+  </div>
+
+  <h3 id="f0">Co je tisková forma</h3>
+  <figure class="pic"><div data-img="formy3"></div></figure>
+  <ul>
+    <li><b>Tisková forma</b> nese obraz, který se tiskne. Rozlišuje <b>tisknoucí místa</b> (berou barvu) a <b>netisknoucí místa</b>.</li>
+    <li>Každá tisková technika má jinou formu: <b>z plochy</b> (ofset – tisknoucí a netisknoucí místa jsou v jedné rovině), <b>z výšky</b> (flexotisk – tisknoucí místa vystupují), <b>průtisk</b> (sítotisk – barva projde otevřenými místy síta).</li>
+    <li>Na každou barvu je potřeba <b>jedna forma</b> – čtyřbarvotisk CMYK = 4 formy.</li>
+  </ul>
+  <figure class="pic"><div data-img="digiBez"></div></figure>
+  <p><b>Digitální tisk tiskovou formu nemá</b> – tiskne se rovnou z dat, proto je výhodný pro malé náklady a personalizaci (<a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctpr">Computer to Print, téma 11</a>).</p>
+  <p class="small">Čtyři principy tisku: <a href="../tema-12-casti-publikace-a-prutisk/#b-ctyri">téma 12</a> · dělení tiskových technik: <a href="../tema-05-archova-montaz/#techniky">téma 5</a>.</p>
+
+  <h3 id="f1">Co mají výroby forem společné</h3>
+  <figure class="pic"><div data-img="spolecne"></div></figure>
+  <ol>
+    <li>Z <b>dat</b> (tiskového PDF po archové montáži a RIPu) se připraví obraz.</li>
+    <li>Obraz se přenese na formu přes <b>film</b> (CtF, kopírování) nebo <b>přímo laserem</b> (CtP, CtS).</li>
+    <li>Forma má <b>citlivou vrstvu</b> – reaguje na UV světlo, laser nebo teplo.</li>
+    <li><b>Osvit</b> vrstvu změní: někde ztvrdne, jinde se stane rozpustnou.</li>
+    <li><b>Vyvolání nebo vymytí</b> odstraní rozpustná místa.</li>
+    <li>Zůstane <b>hotová forma</b> s tisknoucími a netisknoucími místy.</li>
+  </ol>
+  <h4 id="f1p">Pozitiv × negativ: co udělá světlo s vrstvou</h4>
+  <figure class="pic"><div data-img="filmy"></div></figure>
+  <div class="tablewrap" style="--mw:620px"><table>
+    <tr><th>Forma</th><th>Film (u CtF)</th><th>Co udělá UV světlo</th><th>Co tiskne</th><th>Dnes bez filmu</th></tr>
+    <tr><td><b>ofset</b> (pozitivní deska)</td><td>pozitiv – motiv černý</td><td>vrstva se <b>rozruší</b>, při vyvolání odplaví</td><td>neosvícená vrstva</td><td>CtP – laser</td></tr>
+    <tr><td><b>flexotisk</b></td><td>negativ – motiv průhledný</td><td>polymer <b>ztvrdne</b></td><td>osvícený reliéf</td><td>laserem vypálená maska nebo gravírování</td></tr>
+    <tr><td><b>sítotisk</b></td><td>pozitiv – motiv černý</td><td>emulze <b>ztvrdne</b></td><td>otevřená místa (neosvícená, vymytá)</td><td>CtS – přímý osvit síta</td></tr>
+  </table></div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Pozitivně a negativně pracující vrstva (4 body):</b> <b>pozitivně pracující</b> vrstva se působením UV záření stává <b>rozpustnou</b> ve vývojce – po osvitu a vyvolání se ozářená část odstraní. <b>Negativně pracující</b> vrstva se působením UV záření stává <b>nerozpustnou</b> – ozářená místa se utvrdí a po vyvolání zůstávají jako tisknoucí prvky.</div>
+  <h4 id="f1s">🧪 Porovnej výrobu forem krok za krokem</h4>
+  <div class="sim-ctrl" id="xsBtns" role="group" aria-label="Tisková technika">
+    <button type="button" data-t="ofset">Ofset</button><button type="button" data-t="flexo">Flexotisk</button><button type="button" data-t="sito">Sítotisk</button>
+  </div>
+  <div class="stepper" id="xsStep">
+    <div class="sp-top"><span id="xsNo">Krok 1 / 6</span><span class="sp-g" id="xsG"></span></div>
+    <div class="sp-stage" id="xsStage"></div>
+    <h4 class="sp-t" id="xsT"></h4>
+    <p class="sp-d" id="xsD"></p>
+    <div class="sp-nav"><button class="btn" id="xsPrev" type="button">← Zpět</button><div class="sp-dots" id="xsDots"></div><button class="btn" id="xsNext" type="button">Dál →</button></div>
+  </div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Výroba tiskové formy – dnešní trendy (7 bodů):</b> kopírovací předloha se upraví v programu pro <b>elektronickou archovou montáž</b> a v osvitové jednotce se osvítí <b>na film nebo přímo na tiskovou formu</b>. Bez filmů se zkrátí čas, nevznikají chyby při kopírování filmů, ušetří se materiál a chemie. Po schválení nátisku se ofsetové desky svítí <b>laserem</b> na desky se světlocitlivou nebo termocitlivou vrstvou. Trend: <b>bezprocesní</b> desky – po osvitu není potřeba vyvolání. Podrobně: <a href="../pisemka-digitalni-tisk/#q-forma">výcuc Digitální tisk</a>. <b>Možnosti osvitu tiskové formy (3 body):</b> flexotisk – osvit fotopolymerních pružných desek; hlubotisk – laserem se vypaluje povrch válce; sítotisk – svítí se na síto se světlocitlivou vrstvou.</div>
+  <details class="qa"><summary>➕ Rozšiřující učivo: hlubotisková forma – podrobně patří k tématu č. 18</summary><div class="ans">Hlubotisková forma je ocelový <b>válec</b> s měděnou vrstvou. Tisknoucí místa jsou <b>jamky</b> pod povrchem – vyrývají se diamantovým hrotem, vypalují laserem nebo leptají. Pak se válec pochromuje. Podrobně: <a href="../tema-18-akcidencni-tiskovina/#forma">téma 18</a>.</div></details>
+  <h4 id="f1g">🧪 Vyzkoušej si: ke které formě krok patří?</h4>
+  <div class="game"><div id="formaGame"></div><p class="score small" id="formaScore"></p></div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<section id="f-ofset">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Tiskové formy · 1</span></div>
+  <h2>Ofsetový tisk – zhotovení tiskové formy</h2>
+  <div class="oneliner k"><span class="lbl">Jednou větou</span>Ofsetová forma je tenká <b>hliníková deska</b> se <b>světlocitlivou nebo termocitlivou vrstvou</b>; dnes se osvítí laserem přímo z dat (<b>CtP</b>), dříve se kopírovala přes film (<b>CtF</b>).</div>
+  <h3 id="o1">Ofsetová deska</h3>
+  <figure class="pic"><div data-img="ofsetDeska"></div></figure>
+  <ul>
+    <li><b>Hliník 0,15–0,3 mm</b>, povrch <b>zdrsněný (zrněný) a eloxovaný</b> – lépe drží vodu a vrstvu.</li>
+    <li>Na hliníku je <b>citlivá vrstva</b> – na světlo (UV, fialový laser) nebo na teplo (IR laser).</li>
+    <li>Tisknoucí místa (vrstva) jsou <b>oleofilní</b> – berou mastnou barvu. Netisknoucí místa (hliník) jsou <b>hydrofilní</b> – berou vodu. Obojí je v jedné rovině – <b>tisk z plochy</b>.</li>
+    <li>Na každou barvu jedna deska. Deska se upne na <b>formový (deskový) válec</b>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Složení fotocitlivých kopírovacích vrstev ofsetových desek (6 bodů):</b> fotocitlivá látka · pojiva · na osvit nereagující polymery (zlepšují mechanické vlastnosti) · barviva nebo pigmenty · senzibilátory · stabilizátory.</div>
+
+  <h3 id="o2">Výroba pozitivní ofsetové desky technologií CtF</h3>
+  <ol>
+    <li>Hliníková deska se <b>zdrsní</b> a nanese se na ni <b>vrstva citlivá na UV</b>.</li>
+    <li>Na desku se položí <b>pozitivní montáž (film)</b> – vrstvou k desce, kopíruje se čitelně.</li>
+    <li><b>Osvit UV</b>: kde film propustí světlo, vrstva se <b>rozruší</b>.</li>
+    <li><b>Vyvolání</b>: rozrušená vrstva se odplaví ve vyvolávacím automatu.</li>
+    <li><b>Konzervace a usušení</b> – forma je hotová. Neosvícená vrstva tiskne.</li>
+  </ol>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Zhotovení tiskové formy – pozitivně pracující ofsetová forma CTF (7 bodů)</b> a <b>Technologie CTF (3 body)</b>: CTF = zhotovení forem z digitálních dat <b>dvoustupňově</b> – data se osvítí na film a film se kopíruje na desku. Celý postup s animací a vzorovou odpovědí: <a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctf-deska">téma 11</a>.</div>
+
+  <h3 id="o3">CtP – osvit desky přímo z dat</h3>
+  <figure class="pic"><div data-img="ctp"></div></figure>
+  <ul>
+    <li><b>CtP (Computer to Plate)</b> – laser v osvitové jednotce svítí <b>bod po bodu přímo na desku</b>. Film není potřeba.</li>
+    <li><b>Světlocitlivé desky</b> – reagují na viditelnou část spektra, nejčastěji na <b>UV (fialový) laser</b>; po osvitu se musí <b>vyvolat</b> (procesní).</li>
+    <li><b>Termocitlivé desky</b> – reagují na <b>IR laser</b> (teplo); mohou být procesní i <b>bezprocesní</b>, např. <b>termoablační</b> – vrstva se laserem odpaří.</li>
+    <li>Výhody CtP: rychlejší, přesnější, bez filmů a chyb při kopírování, méně chemie.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>CTP ofsetové desky (8 bodů):</b> světlocitlivé desky – reagují na viditelnou část spektra, nejčastěji UV laser, vyžadují vyvolání (procesní); termocitlivé desky – reagují na IR laser, procesní nebo bezprocesní (např. termoablační). <b>Technologie CTP (2 body):</b> přímá expozice tiskové desky bodově laserem. Podrobně: <a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctp-desky">téma 11</a> · deska v ofsetovém stroji: <a href="../tema-10-color-management/#b-desky">téma 10</a> · ofset jako tisková technika: <span class="soon">Téma 23 (připravuje se)</span>.</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<section id="f-flexo">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Tiskové formy · 2</span></div>
+  <h2>Flexotisk – zhotovení tiskové formy</h2>
+  <div class="oneliner k"><span class="lbl">Jednou větou</span>Flexotisková forma je pružný <b>fotopolymerní štoček</b> nebo bezešvý <b>sleeve</b>. Vyrábí se <b>osvitem UV přes negativ</b> a <b>vymytím neosvícených míst</b>, dnes často laserem.</div>
+  <h3 id="x1">Štoček a sleeve</h3>
+  <figure class="pic"><div data-img="flexoForma"></div></figure>
+  <ul>
+    <li><b>Štoček</b> – plochá pružná deska z <b>fotopolymeru</b> (dříve guma). Na formový válec se <b>nalepí oboustrannou páskou</b>, kde se konce potkají, vznikne šev.</li>
+    <li><b>Sleeve</b> – forma ve tvaru <b>trubky</b>, navlékne se na válec – tisk <b>bez švu</b>.</li>
+    <li>Tisknoucí místa jsou <b>vyvýšená</b> a obraz je <b>zrcadlově</b> – flexotisk je <b>přímý tisk z výšky</b>.</li>
+  </ul>
+  <h3 id="x2">Výroba štočku</h3>
+  <ol>
+    <li><b>Negativ</b> s motivem – průhledná jsou místa, která budou tisknout.</li>
+    <li><b>Zadní osvit</b> – vytvrdí se spodní vrstva (podklad reliéfu).</li>
+    <li><b>Hlavní osvit UV přes negativ</b> – osvícená místa <b>ztvrdnou</b>.</li>
+    <li><b>Vymytí</b> neosvícených (měkkých) míst – vznikne reliéf.</li>
+    <li><b>Sušení a dosvit</b>, pak se štoček nalepí na válec.</li>
+  </ol>
+  <p>Digitálně (CtP): laser vypálí na desce tenkou <b>masku</b> místo filmu, nebo netisknoucí místa <b>vygravíruje</b> přímo.</p>
+  <p class="small">Celé podrobně s obrázky a hrou „seřaď výrobu štočku“: <a href="../tema-20-firemni-tiskoviny/#f2">téma 20</a> · štoček × sleeve s animací: <a href="../tema-08-barevna-reprodukce/#stocekSleeve">téma 8</a>.</p>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<section id="f-sito">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Tiskové formy · 3</span></div>
+  <h2>Sítotisk – zhotovení tiskové formy</h2>
+  <div class="oneliner k"><span class="lbl">Jednou větou</span>Sítotisková forma je <b>rám s napnutou síťovinou a šablonou</b>. Šablona vznikne z <b>světlocitlivé emulze</b>: osvit <b>UV přes pozitiv</b>, neosvícená emulze se <b>vymyje vodou</b> a otevřená místa síta tisknou.</div>
+  <h3 id="s1">Rám, síťovina, šablona</h3>
+  <figure class="pic"><div data-img="sitoForma"></div></figure>
+  <ul>
+    <li><b>Rám</b> – hliníkový (nejčastěji), ocelový nebo dřevěný.</li>
+    <li><b>Síťovina</b> – z polyesteru, polyamidu nebo kovových vláken, pevně a rovnoměrně napnutá. Hustší síto = jemnější detaily, řidší = silnější vrstva barvy.</li>
+    <li><b>Šablona</b> – ztvrdlá emulze (nebo vyřezaná fólie), která <b>zakryje netisknoucí místa</b>. Kde je síto otevřené, tam se tiskne.</li>
+  </ul>
+  <h3 id="s2">Výroba šablony</h3>
+  <ol>
+    <li><b>Napnutí</b> síťoviny na rám a <b>odmaštění</b>.</li>
+    <li><b>Nanesení světlocitlivé emulze</b> a sušení ve tmě.</li>
+    <li><b>Osvit UV přes pozitiv</b> (motiv je černý) – kde světlo dopadne, emulze <b>ztvrdne</b>.</li>
+    <li><b>Vymytí vodou</b> – neosvícená emulze pod motivem se vymyje, vzniknou otevřená místa.</li>
+    <li><b>Sušení a retuš</b> drobných dírek. Po tisku lze šablonu odstranit (<b>odšablonování</b>) a síto použít znovu.</li>
+  </ol>
+  <p>Moderně bez filmu: motiv se na emulzi osvítí přímo z počítače – <b>Computer to Screen (CtS)</b>.</p>
+  <h4 id="s2g">🧪 Vyzkoušej si: seřaď výrobu sítotiskové formy</h4>
+  <div class="game" id="orderGame">
+    <div class="game-h"><b>Hra: seřaď kroky</b><span class="small muted" id="ogInfo">Klepej na kroky v pořadí, v jakém následují.</span></div>
+    <ol class="og-done" id="ogDone"></ol>
+    <div class="og-pool" id="ogPool"></div>
+    <p class="small" id="ogMsg" aria-live="polite"></p>
+    <button class="btn" id="ogReset">Zamíchat znovu</button>
+  </div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Sítotisk (5 bodů):</b> jedna z nejstarších technik; <b>síto napnuté v rámu a šablona, která zakrývá netisknoucí místa</b>; barva se protlačí přes šablonu a síto na papír. Uplatnění: umělecký (výtvarná díla), grafický (<b>plakáty, reklamní poutače</b>), technický (hračky, plastové obaly, lahve, autoskla), textilní. <b>Nebezpečné látky při sítotisku (2 body):</b> některé <b>fotocitlivé emulze obsahují chrom</b>, některé sítotiskové barvy obsahují <b>VOC</b>.</div>
+  <p class="small">Sítotisk podrobně – tisková forma a výroba šablony: <a href="../tema-13-bitmapova-a-vektorova-grafika/#b3">téma 13</a> · průtisk a forma: <a href="../tema-12-casti-publikace-a-prutisk/#b-forma">téma 12</a> · CtS: <a href="../tema-11-ctf-ctp-ctpr-cts/#a-cts">téma 11</a>.</p>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Každá tisková technika potřebuje jinou tiskovou formu, jen digitální tisk žádnou nemá. Výroba všech forem má stejnou kostru: data, osvit citlivé vrstvy přes film nebo laserem a vymytí nebo vyvolání. Ofsetová forma je tenká hliníková deska se světlocitlivou nebo termocitlivou vrstvou. Dnes se svítí laserem přímo z dat – CtP. Dříve se kopírovala přes pozitivní film: osvícená vrstva se rozruší a odplaví, neosvícená zůstane a tiskne, hliník bere vodu. Flexotisková forma je pružný fotopolymerní štoček nebo sleeve. Osvítí se UV světlem přes negativ, osvícená místa ztvrdnou, neosvícená se vymyjí a vznikne tisknoucí reliéf. Sítotisková forma je rám s napnutou síťovinou. Síto se natře světlocitlivou emulzí, osvítí se přes pozitiv, osvícená emulze ztvrdne a neosvícená se vymyje vodou. Otevřenými místy pak těrka protlačí barvu.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ ŠVP ============ -->
+<section id="svp">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">Podle ŠVP</span></div>
+  <h2>Co musíš umět (odškrtej si)</h2>
+  <p class="muted">Technologie 2. roč. (akcidence – dělení, skupiny, technická příprava, volba tiskové techniky; signmaking – velkoformátový tisk, řezaná grafika, barvy a materiály, druhy tiskáren; typografie a design tiskovin – kompozice), Odborný výcvik (reklamní leták a působení barev v reklamě; propagační tiskoviny; obalový design – inzerát, billboard), Všeobecná polygrafie 2. roč. (výroba tiskových forem pro ofset, flexotisk a sítotisk) a 3. roč. (materiály pro reklamu, světlocitlivé materiály, nebezpečné látky).</p>
+  <ul class="check" id="svpList">
+    <li><input type="checkbox" id="s1"><label for="s1">Vysvětlím, co jsou <b>propagační tiskoviny</b>, a zařadím je podle písemného testu.</label><a class="svp-go" href="#c1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s2"><label for="s2">Popíšu <b>leták</b>, jeho formáty a druhy skladů.</label><a class="svp-go" href="#c2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s3"><label for="s3">Popíšu <b>plakát</b> a jeho formáty.</label><a class="svp-go" href="#c3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s4"><label for="s4">Uvedu příklady <b>velkoformátové reklamy</b> a rozměr billboardu.</label><a class="svp-go" href="#c4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s5"><label for="s5">Popíšu <b>postup grafického návrhu</b>.</label><a class="svp-go" href="#m1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s6"><label for="s6">Vysvětlím <b>AIDA</b>.</label><a class="svp-go" href="#m2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s7"><label for="s7">Vysvětlím <b>hierarchii a kompozici</b> (optický střed).</label><a class="svp-go" href="#m3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s8"><label for="s8">Řeknu, jak se liší návrh <b>letáku, plakátu a billboardu</b>.</label><a class="svp-go" href="#m5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s9"><label for="s9">Připravím <b>data pro tisk</b> (spadávka, CMYK, PDF).</label><a class="svp-go" href="#m6">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s10"><label for="s10">Spočítám, kolik <b>pixelů</b> potřebuje obrázek na tiskovinu.</label><a class="svp-go" href="#m7v">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s11"><label for="s11">Zvolím <b>tiskovou techniku</b> podle nákladu a formátu.</label><a class="svp-go" href="#v1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s12"><label for="s12">Popíšu <b>výrobu letáku a plakátu</b>.</label><a class="svp-go" href="#v2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s13"><label for="s13">Popíšu <b>výrobu velkoformátové reklamy</b>, inkousty a materiály.</label><a class="svp-go" href="#v4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s14"><label for="s14">Popíšu <b>dokončení a montáž</b> velkoformátu.</label><a class="svp-go" href="#v5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s15"><label for="s15">Vysvětlím, co je <b>tisková forma</b> a proč ji digitální tisk nemá.</label><a class="svp-go" href="#f0">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s16"><label for="s16">Řeknu, co mají výroby forem <b>společné</b>, a vysvětlím <b>pozitivně a negativně pracující vrstvu</b>.</label><a class="svp-go" href="#f1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s17"><label for="s17">Popíšu <b>ofsetovou desku</b> a její výrobu (CtF, CtP).</label><a class="svp-go" href="#o1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s18"><label for="s18">Rozdělím <b>CtP desky</b>.</label><a class="svp-go" href="#o3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s19"><label for="s19">Popíšu <b>výrobu flexotiskového štočku</b>.</label><a class="svp-go" href="#x2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s20"><label for="s20">Popíšu <b>sítotiskovou formu</b> a výrobu šablony.</label><a class="svp-go" href="#s2">→ kde to najdu</a></li>
+  </ul>
+  <p class="small muted" id="svpCount"></p>
+</section>
+
+<!-- ============ TEST PSANÍM ============ -->
+<section id="test">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">Ověř se · 1</span></div>
+  <h2>Test psaním: odpověz vlastními slovy</h2>
+  <p>Otázky odpovídají <b>písemnému testu</b> a ústní zkoušce. Napiš odpověď a klepni na <b>Vyhodnotit</b>. Uvidíš, co jsi zmínil/a ✔, co ti chybí, případné chyby a vzorovou odpověď. Body označené <span class="star">★</span> jsou nejdůležitější.</p>
+  <div class="tip"><b class="t">Jak na to</b>Piš celé věty, klidně s chybami v pravopisu. Test hledá <b>odborné pojmy a souvislosti</b>. Odpověď se průběžně ukládá v tomto prohlížeči.</div>
+  <div id="writeTest"></div>
+</section>
+
+<!-- ============ KVÍZ ============ -->
+<section id="kviz">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Ověř se · 2</span></div>
+  <h2>Rychlý kvíz</h2>
+  <p><span id="qCount"></span> otázek. Klepni na odpověď a hned uvidíš vysvětlení.</p>
+  <div id="quiz"></div>
+  <p class="score" id="score"></p>
+  <button class="btn" id="quizReset">Zkusit znovu</button>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cmyk-bar" style="margin-bottom:14px;border-radius:3px"></div>
+    Ústní zkouška · obor Reprodukční grafik (34-53-H/01) · Téma č. 21.<br>
+    Zpracováno z podkladů vyučující k písemné a ústní zkoušce a podle ŠVP. Festival Léto na řece je smyšlený. Schémata jsou zjednodušená, barvy na monitoru jsou jen přibližné. Rozměry reklamních ploch podle běžných formátů venkovní reklamy v ČR.
+    <br><a class="back" href="../" style="margin-top:10px">← zpět na rozcestník</a>
+  </div>
+</footer>
+
+<button class="fab-map" id="fabMap" aria-label="Zpět na myšlenkovou mapu"><span class="ar">↑</span> Zpět na mapu</button>
+<button class="theme-toggle" id="themeBtn" aria-label="Přepnout světlý / tmavý režim">◐</button>
+<script>
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+/* ===== Obrázky pro téma 21 (podrobná lekce i výluh) ===== */
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-size="${o.s||9}" font-weight="${o.w||700}" fill="${o.f||'#1f2937'}" text-anchor="${o.a||'middle'}" font-family="${o.fam||'system-ui,Arial,sans-serif'}"${o.k?' class="keep"':''}${o.it?' font-style="italic"':''}${o.ls?` letter-spacing="${o.ls}"`:''}${o.r?` transform="rotate(${o.r} ${x} ${y})"`:''}>${t}</text>`;
+const SIP=(id,b)=>`<defs><marker id="${id}" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="${b}"/></marker></defs>`;
+const S=(vb,obsah)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${obsah}</svg>`;
+const SIPKA=(x1,y1,x2,y2,id,b='#334155',w=1.8)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${b}" stroke-width="${w}" fill="none" marker-end="url(#${id})"/>`;
+const PRUH=(t)=>`<rect x="20" y="104" width="180" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,112,t,{s:7.5,f:'#334155'});
+const radky=(x,y,w,n,gap,col='#94a3b8',last=0.6,h=2.2)=>{let s='';for(let i=0;i<n;i++){const ww=i===n-1?w*last:w;s+=`<rect x="${x}" y="${y+i*gap}" width="${ww}" height="${h}" rx="${h/2}" fill="${col}"/>`;}return s;};
+const KRIZ=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c62828"/><path d="M${x-r*.45} ${y-r*.45} L${x+r*.45} ${y+r*.45} M${x+r*.45} ${y-r*.45} L${x-r*.45} ${y+r*.45}" stroke="#fff" stroke-width="${r*.28}" stroke-linecap="round"/>`;
+const FAJF=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1f8a4c"/><path d="M${x-r*.45} ${y} L${x-r*.1} ${y+r*.4} L${x+r*.5} ${y-r*.35}" stroke="#fff" stroke-width="${r*.28}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const valec=(cx,cy,r,f,st='#475569')=>`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${f}" stroke="${st}" stroke-width="1.2"/><circle cx="${cx}" cy="${cy}" r="${Math.max(1.6,r*.14)}" fill="${st}"/>`;
+const UV='#7c3aed';
+/* barvy smyšleného festivalu LÉTO NA ŘECE */
+const FO='#f97316',FB='#0ea5e9',FD='#0c4a6e';
+/* znak festivalu: slunce nad vlnou, šířka i výška asi 20 jednotek */
+const fest=(x,y,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})"><circle cx="10" cy="8" r="6" fill="${FO}"/><path d="M0 17 q2.5 -4 5 0 t5 0 t5 0 t5 0" stroke="${FB}" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>`;
+/* leták (formát A na výšku): x, y, šířka; o.cta = zvýraznit výzvu */
+const letak=(x,y,w,o={})=>{const h=w*1.414,p=w*.08,iw=w-2*p;let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" stroke="#94a3b8" stroke-width=".8"/>`;
+ s+=`<rect x="${x+p}" y="${y+h*.05}" width="${iw}" height="${h*.11}" rx="1" fill="${FD}"/>`;
+ s+=`<rect x="${x+p}" y="${y+h*.2}" width="${iw}" height="${h*.34}" fill="#bae6fd"/><circle cx="${x+w*.7}" cy="${y+h*.28}" r="${w*.07}" fill="${FO}"/>`;
+ s+=`<path d="M${x+p} ${y+h*.47} q${iw*.25} ${-h*.05} ${iw*.5} 0 t${iw*.5} 0 V${y+h*.54} H${x+p}Z" fill="${FB}"/>`;
+ s+=radky(x+p,y+h*.59,iw,3,h*.045,'#cbd5e1',.6,Math.max(.8,h*.018));
+ s+=`<rect x="${x+p}" y="${y+h*.76}" width="${w*.52}" height="${h*.075}" rx="${h*.037}" fill="${FO}"/>`;
+ s+=fest(x+w-p-w*.2,y+h*.86,w/105)+radky(x+p,y+h*.88,w*.42,2,h*.035,'#94a3b8',.7,Math.max(.7,h*.015));
+ return s;};
+/* postava pro porovnání velikosti (výška asi 1,8 m = vyska) */
+const clovek=(x,y,v)=>{const r=v*.11;return `<circle cx="${x}" cy="${y-v+r}" r="${r}" fill="#334155"/><path d="M${x} ${y-v+2*r} V${y-v*.4} M${x-v*.16} ${y-v*.72} L${x} ${y-v*.62} L${x+v*.16} ${y-v*.72} M${x} ${y-v*.4} L${x-v*.12} ${y} M${x} ${y-v*.4} L${x+v*.12} ${y}" stroke="#334155" stroke-width="${Math.max(1,v*.07)}" stroke-linecap="round" fill="none"/>`;};
+/* plakát / billboard s motivem festivalu: x, y, šířka, výška */
+const motiv=(x,y,w,h,o={})=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#bae6fd" stroke="${o.st||'#64748b'}" stroke-width="${o.sw||.8}"/>`;
+ s+=`<circle cx="${x+w*.78}" cy="${y+h*.3}" r="${Math.min(w,h)*.13}" fill="${FO}"/>`;
+ s+=`<path d="M${x} ${y+h*.72} q${w*.25} ${-h*.12} ${w*.5} 0 t${w*.5} 0 V${y+h} H${x}Z" fill="${FB}"/>`;
+ s+=`<rect x="${x+w*.07}" y="${y+h*.14}" width="${w*.5}" height="${h*.16}" rx="1" fill="${FD}"/>`;
+ if(!o.min)s+=`<rect x="${x+w*.07}" y="${y+h*.36}" width="${w*.32}" height="${h*.07}" rx="1" fill="#fff"/>`;
+ return s;};
+
+const IMG={
+/* ===== červená nit ===== */
+cesta:()=>S('0 0 220 118',SIP('aC','#334155')+
+ letak(8,10,30)+motiv(52,8,34,48)+motiv(100,14,74,35)+
+ `<path d="M136 49 V60" stroke="#475569" stroke-width="2"/><path d="M130 60 H142" stroke="#475569" stroke-width="2"/>`+
+ `<path d="M190 26 L196 52 H206 L212 26Z" fill="#fff" stroke="#64748b"/>`+fest(194,32,.7)+
+ T(23,68,'leták A5',{s:6.5})+T(69,64,'plakát A2',{s:6.5})+T(137,70,'billboard',{s:6.5})+T(201,62,'kelímek',{s:6.5})+
+ T(23,80,'ofset',{s:7,f:'#0369a1'})+T(69,76,'digitál',{s:7,f:'#0369a1'})+T(69,85,'sítotisk',{s:7,f:'#0369a1'})+T(137,82,'velkoformátový',{s:7,f:'#0369a1'})+T(137,90,'inkoustový tisk',{s:7,f:'#0369a1'})+T(201,74,'flexotisk',{s:7,f:'#0369a1'})+
+ T(23,90,'deska Al',{s:6,w:600,f:'#64748b'})+T(69,94,'síto',{s:6,w:600,f:'#64748b'})+T(137,99,'bez formy',{s:6,w:600,f:'#64748b'})+T(201,84,'štoček',{s:6,w:600,f:'#64748b'})+
+ PRUH('jedna kampaň – různé tiskoviny, techniky a formy')),
+
+/* ===== C – příklady ===== */
+zarazeni:()=>S('0 0 220 118',SIP('aZ','#64748b')+
+ `<rect x="70" y="4" width="80" height="14" rx="4" fill="#1b1c1f"/>`+T(110,14,'tiskoviny',{s:8,f:'#fff'})+
+ SIPKA(110,18,40,28,'aZ','#64748b',1.2)+SIPKA(110,18,110,28,'aZ','#64748b',1.2)+SIPKA(110,18,180,28,'aZ','#64748b',1.2)+
+ `<rect x="10" y="30" width="62" height="13" rx="4" fill="#e2e8f0"/>`+T(41,39,'periodické',{s:7})+
+ `<rect x="79" y="30" width="62" height="13" rx="4" fill="#e2e8f0"/>`+T(110,39,'neperiodické',{s:7})+
+ `<rect x="148" y="30" width="62" height="13" rx="4" fill="#00a3e0"/>`+T(179,39,'ostatní',{s:7,f:'#fff'})+
+ SIPKA(179,43,179,52,'aZ','#64748b',1.2)+
+ `<rect x="140" y="54" width="78" height="13" rx="4" fill="#00a3e0"/>`+T(179,63,'akcidenční',{s:7,f:'#fff'})+
+ SIPKA(179,67,150,76,'aZ','#64748b',1.2)+
+ `<rect x="24" y="77" width="160" height="22" rx="5" fill="#fde6f2" stroke="#e6007e"/>`+T(104,86,'náborové a propagační',{s:8,f:'#a8005c'})+T(104,95,'letáky · etikety · prospekty · plakáty',{s:6.8,w:600,f:'#a8005c'})+
+ T(8,56,'další skupiny akcidencí:',{s:6.2,w:700,a:'start',f:'#64748b'})+T(8,64,'osobní, společenské,',{s:6.2,w:500,a:'start',f:'#64748b'})+T(8,71,'hosp.-administrativní, speciální',{s:6.2,w:500,a:'start',f:'#64748b'})+
+ PRUH('plakát = ostatní – akcidenční – propagační')),
+
+letak:()=>S('0 0 220 118',SIP('aL','#334155')+letak(80,6,62)+
+ SIPKA(58,14,84,14,'aL')+T(4,12,'titulek',{s:7,a:'start'})+T(4,20,'(největší)',{s:6.2,w:500,a:'start'})+
+ SIPKA(164,32,140,32,'aL')+T(166,30,'obrázek',{s:7,a:'start'})+T(166,38,'(upoutá)',{s:6.2,w:500,a:'start'})+
+ SIPKA(58,48,86,48,'aL')+T(4,46,'krátký text',{s:7,a:'start'})+T(4,54,'(co, kdy, kde)',{s:6.2,w:500,a:'start'})+
+ SIPKA(58,74,86,73,'aL')+T(4,72,'výzva k akci',{s:7,a:'start'})+T(4,80,'„Přijď!“',{s:6.2,w:500,a:'start'})+
+ SIPKA(164,82,140,82,'aL')+T(166,80,'logo a',{s:7,a:'start'})+T(166,88,'kontakt',{s:7,a:'start'})+
+ PRUH('leták: rychlá informace, která se rozdává')),
+
+formaty:()=>{const k=.24;const r=(x,w,h,t,c)=>`<rect x="${x}" y="${100-h*k}" width="${w*k}" height="${h*k}" fill="${c}" fill-opacity=".18" stroke="${c}" stroke-width="1.2"/>`+T(x+w*k/2,100-h*k/2+3,t,{s:7.5,f:c});
+ return S('0 0 220 118',r(8,210,297,'A4','#334155')+r(70,148,210,'A5','#00a3e0')+r(114,105,148,'A6','#e6007e')+r(148,99,210,'DL','#806600')+
+ T(70+148*k/2,100-210*k-4,'148 × 210',{s:6,w:500,f:'#475569'})+T(114+105*k/2,100-148*k-4,'105 × 148',{s:6,w:500,f:'#475569'})+T(148+99*k/2,100-210*k-4,'99 × 210',{s:6,w:500,f:'#475569'})+T(8+210*k/2,100-297*k-4,'210 × 297',{s:6,w:500,f:'#475569'})+
+ T(196,70,'DL =',{s:6.5,a:'start'})+T(196,78,'třetina',{s:6.5,w:500,a:'start'})+T(196,86,'A4',{s:6.5,w:500,a:'start'})+
+ PRUH('nejčastější formáty letáku (mm)'));},
+
+sklady:()=>{const P='#334155',st=`stroke="${P}" stroke-width="1.6" fill="none" stroke-linejoin="round"`;
+ return S('0 0 220 118',
+ `<path d="M14 34 H50 Q55 30 50 26 H14" ${st}/>`+T(32,48,'jednolom',{s:7})+T(32,57,'(na půl)',{s:6,w:500,f:'#64748b'})+
+ `<path d="M74 28 H102 Q107 31 102 34 H70 Q62 28 70 22 H100" ${st}/>`+T(86,48,'zavinovací',{s:7})+T(86,57,'(dovnitř)',{s:6,w:500,f:'#64748b'})+
+ `<path d="M120 34 H152 Q157 31 152 28 H120 Q115 25 120 22 H152" ${st}/>`+T(137,48,'Z-sklad',{s:7})+T(137,57,'(harmonika)',{s:6,w:500,f:'#64748b'})+
+ `<path d="M176 34 H208 M176 34 Q171 31 176 28 H190 M208 34 Q213 31 208 28 H194" ${st}/>`+T(192,48,'okenní',{s:7})+T(192,57,'(ke středu)',{s:6,w:500,f:'#64748b'})+
+ `<rect x="40" y="66" width="42" height="30" fill="#fff" stroke="#94a3b8"/><rect x="82" y="66" width="42" height="30" fill="#fff" stroke="#94a3b8"/><rect x="124" y="66" width="42" height="30" fill="#fff" stroke="#94a3b8"/>`+
+ `<path d="M82 64 V98 M124 64 V98" stroke="#e6007e" stroke-dasharray="3 2"/>`+T(103,82,'A4 → DL',{s:7,f:'#a8005c'})+T(188,82,'2 lomy',{s:6.5,w:600,f:'#64748b'})+T(188,90,'= 6 stran',{s:6.5,w:600,f:'#64748b'})+
+ PRUH('skládaný leták: druhy skladů (pohled z boku)'));},
+
+plakat:()=>S('0 0 220 118',
+ `<rect x="10" y="10" width="200" height="86" fill="#e7e5e4"/>`+
+ motiv(18,16,40,56)+motiv(64,22,30,42,{min:1})+
+ `<rect x="100" y="16" width="40" height="56" fill="#fff" stroke="#64748b" stroke-width=".8"/><rect x="104" y="20" width="32" height="12" fill="#e6007e"/><rect x="104" y="36" width="32" height="20" fill="#fde68a"/>`+radky(104,60,30,2,4,'#94a3b8',.6,1.6)+
+ `<rect x="146" y="24" width="28" height="40" fill="#fff" stroke="#64748b" stroke-width=".8"/><rect x="150" y="28" width="20" height="20" fill="#86efac"/>`+radky(150,52,20,2,4,'#94a3b8',.6,1.5)+
+ clovek(196,96,46)+
+ T(38,82,'B1',{s:7.5,f:'#334155'})+T(79,72,'A2',{s:7.5,f:'#334155'})+T(120,82,'A1',{s:7.5,f:'#334155'})+T(160,72,'A3',{s:7.5,f:'#334155'})+
+ PRUH('plakáty na plakátovací ploše – čtou se z dálky')),
+
+velikosti:()=>{const k=9; /* 1 m = 9 jednotek */
+ return S('0 0 220 118',`<path d="M4 96 H216" stroke="#94a3b8"/>`+
+ clovek(12,96,1.8*k)+
+ motiv(20,96-1.75*k,1.185*k,1.75*k,{min:1})+
+ motiv(38,96-2.4*k-12,5.1*k,2.4*k,{min:1})+`<path d="M61 84 V96" stroke="#475569" stroke-width="2"/>`+
+ motiv(106,96-3.6*k-16,9.6*k,3.6*k,{min:1})+`<path d="M149 80 V96" stroke="#475569" stroke-width="3"/>`+
+ T(25,96-1.75*k-3,'citylight',{s:5.5})+T(61,96-2.4*k-16,'billboard',{s:6.5})+T(149,96-3.6*k-20,'bigboard',{s:6.5})+
+ PRUH('porovnání velikostí s člověkem (1,8 m)'));},
+
+velkoGal:()=>S('0 0 220 118',
+ /* billboard */ motiv(8,8,58,28,{min:1})+`<path d="M37 36 V50" stroke="#475569" stroke-width="2"/>`+T(37,57,'billboard',{s:7})+
+ /* citylight */ `<rect x="82" y="6" width="26" height="40" rx="2" fill="#fef9c3" stroke="#64748b"/>`+motiv(85,9,20,34,{min:1,st:'#fde047',sw:1.6})+T(95,57,'citylight',{s:7})+
+ /* banner s oky */ `<rect x="122" y="10" width="44" height="26" fill="#fff" stroke="#64748b"/>`+`<rect x="126" y="15" width="30" height="7" fill="${FO}"/>`+radky(126,26,30,2,4,'#94a3b8',.6,1.5)+[0,1,2,3].map(i=>`<circle cx="${125+i*12.7}" cy="13" r="1.6" fill="none" stroke="#334155"/><circle cx="${125+i*12.7}" cy="33" r="1.6" fill="none" stroke="#334155"/>`).join('')+T(144,57,'banner',{s:7})+
+ /* roll-up */ `<rect x="184" y="6" width="20" height="38" fill="#fff" stroke="#64748b"/><rect x="187" y="10" width="14" height="8" fill="${FD}"/><rect x="187" y="21" width="14" height="13" fill="#bae6fd"/><rect x="180" y="44" width="28" height="4" rx="2" fill="#475569"/>`+T(194,57,'roll-up',{s:7})+
+ /* polep auta */ `<path d="M14 86 V70 L24 64 H60 L70 72 V86Z" fill="#fff" stroke="#334155"/>`+valec(26,87,5,'#334155')+valec(58,87,5,'#334155')+`<rect x="30" y="70" width="32" height="8" fill="${FB}"/>`+fest(17,68,.55)+
+ T(44,86,'',{s:1})+
+ /* výloha */ `<rect x="86" y="62" width="56" height="30" fill="#e0f2fe" stroke="#334155"/><rect x="92" y="68" width="44" height="10" fill="${FO}" fill-opacity=".85"/>`+T(114,75,'SLEVA',{s:6.5,f:'#fff',k:1})+
+ /* štít budovy */ `<rect x="160" y="62" width="40" height="30" fill="#d6d3d1" stroke="#57534e"/>`+motiv(166,66,28,20,{min:1})+
+ T(42,103,'polep auta',{s:6.8})+T(114,103,'polep výlohy',{s:6.8})+
+ T(180,103,'štít budovy',{s:6.8})),
+
+dalsi:()=>S('0 0 220 118',
+ /* prospekt (dvoulist) */ `<rect x="10" y="12" width="20" height="30" fill="#fff" stroke="#64748b"/><rect x="30" y="12" width="20" height="30" fill="#f8fafc" stroke="#64748b"/><rect x="13" y="16" width="14" height="10" fill="#bae6fd"/>`+radky(33,16,14,4,5,'#cbd5e1',.6,1.5)+T(30,54,'prospekt',{s:7})+
+ /* katalog */ `<rect x="66" y="10" width="28" height="36" fill="#fff" stroke="#64748b"/><rect x="69" y="13" width="22" height="8" fill="${FD}"/>`+[0,1].map(r=>[0,1].map(c=>`<rect x="${69+c*12}" y="${24+r*10}" width="10" height="8" fill="#e2e8f0"/>`).join('')).join('')+T(80,54,'katalog',{s:7})+
+ /* etiketa */ `<path d="M118 14 h16 v8 l4 6 v18 h-24 v-18 l4 -6z" fill="#f1f5f9" stroke="#64748b"/><rect x="115" y="32" width="22" height="10" fill="${FO}"/>`+T(126,54,'etiketa',{s:7})+
+ /* inzerát v novinách */ `<rect x="156" y="10" width="40" height="36" fill="#fff" stroke="#64748b"/>`+radky(159,13,34,6,3,'#cbd5e1',1,1.2)+`<rect x="159" y="32" width="20" height="11" fill="#fde68a" stroke="#806600" stroke-width=".6"/>`+T(176,54,'inzerát',{s:7})+
+ /* pozvánka */ `<rect x="14" y="66" width="34" height="22" fill="#fff" stroke="#64748b"/><rect x="18" y="70" width="26" height="5" fill="#e6007e"/>`+radky(18,79,26,2,4,'#cbd5e1',.6,1.5)+T(31,100,'pozvánka',{s:7})+
+ /* kupón s perforací */ `<rect x="64" y="66" width="44" height="22" fill="#fff" stroke="#64748b"/><path d="M92 66 V88" stroke="#334155" stroke-dasharray="2 2"/>`+T(78,80,'−20 %',{s:7,f:'#e6007e',k:1})+T(86,100,'kupón',{s:7})+
+ /* visačka / wobbler */ `<rect x="126" y="70" width="22" height="18" rx="2" fill="#fde047" stroke="#806600"/><path d="M137 70 V62" stroke="#334155"/>`+T(137,82,'AKCE',{s:5.5,f:'#806600',k:1})+T(137,100,'visačka',{s:7})+
+ /* stojan POS */ `<path d="M168 88 L176 60 H196 L204 88Z" fill="#fff" stroke="#64748b"/><rect x="178" y="64" width="16" height="10" fill="${FB}"/>`+T(186,100,'stojan (POS)',{s:7})+
+ PRUH('další propagační tiskoviny')),
+
+/* ===== M – grafický návrh ===== */
+postup:()=>{const k=[['1','zadání','?'],['2','skici','✎'],['3','sazba','T'],['4','grafika','▣'],['5','PDF','⇩'],['6','schválení','✓']];
+ return S('0 0 220 118',SIP('aP','#94a3b8')+k.map((s,i)=>{const x=20+i*36;return `<circle cx="${x}" cy="42" r="14" fill="${['#00a3e0','#e6007e','#f2c500','#1b1c1f','#00a3e0','#1f8a4c'][i]}"/>`+T(x,47,s[2],{s:13,f:i===2?'#1b1c1f':'#fff',k:1})+T(x,68,s[1],{s:7})+T(x,24,s[0],{s:7,f:'#64748b'})+(i<5?SIPKA(x+15,42,x+20,42,'aP','#94a3b8',1.4):'');}).join('')+
+ T(110,86,'stejný postup jako u vizitky (téma 18)',{s:7,w:600,f:'#64748b'})+PRUH('postup grafického návrhu propagační tiskoviny'));},
+
+aida:()=>S('0 0 220 118',letak(14,4,66)+
+ [['A','Attention – upoutat','titulek, obrázek, barva',8,'#e6007e'],['I','Interest – zaujmout','co se děje, kdy a kde',30,'#00a3e0'],['D','Desire – vzbudit touhu','proč to chci',52,'#806600'],['A','Action – vyzvat k akci','„Kup! Přijď! Volej!“',74,'#1f8a4c']].map(a=>`<circle cx="98" cy="${a[3]+8}" r="8" fill="${a[4]}"/>`+T(98,a[3]+11.5,a[0],{s:10,f:'#fff',k:1})+T(110,a[3]+7,a[1],{s:7.2,a:'start'})+T(110,a[3]+15,a[2],{s:6.3,w:500,a:'start',f:'#475569'})).join('')+
+ PRUH('AIDA: pořadí, ve kterém tiskovina působí')),
+
+kompozice:()=>S('0 0 220 118',
+ `<rect x="14" y="6" width="60" height="85" fill="#fff" stroke="#94a3b8"/><path d="M44 6 V91" stroke="#e6007e" stroke-dasharray="3 2"/>`+
+ `<rect x="24" y="16" width="40" height="8" fill="${FD}"/><rect x="28" y="30" width="32" height="22" fill="#bae6fd"/>`+radky(26,58,36,3,5,'#cbd5e1',1,1.6)+`<rect x="32" y="76" width="24" height="6" rx="3" fill="${FO}"/>`+
+ T(44,100,'symetrická (na střed)',{s:6.5})+T(44,108,'klidná, slavnostní',{s:6,w:500,f:'#64748b'})+
+ `<rect x="146" y="6" width="60" height="85" fill="#fff" stroke="#94a3b8"/>`+
+ `<rect x="152" y="12" width="44" height="12" fill="${FD}" transform="rotate(-6 174 18)"/><rect x="170" y="32" width="32" height="30" fill="#bae6fd"/>`+radky(152,36,14,4,5,'#cbd5e1',.7,1.6)+`<rect x="152" y="74" width="28" height="7" rx="3.5" fill="${FO}"/>`+
+ T(176,100,'asymetrická (mimo střed)',{s:6.5})+T(176,108,'dynamická – leták, plakát',{s:6,w:500,f:'#64748b'})+
+ `<rect x="88" y="6" width="44" height="62" fill="#fff" stroke="#94a3b8"/><path d="M88 37 H132" stroke="#94a3b8" stroke-dasharray="2 2"/><path d="M88 30 H132" stroke="#e6007e" stroke-width="1.2"/>`+T(110,28,'optický střed',{s:5.8,f:'#a8005c'})+T(110,45,'geometrický',{s:5.8,w:500,f:'#64748b'})+T(110,52,'střed',{s:5.8,w:500,f:'#64748b'})+
+ T(110,80,'titulek dej do',{s:6.5,w:600})+T(110,88,'optického středu',{s:6.5,w:600})),
+
+dalka:()=>S('0 0 220 118',
+ /* leták v ruce */ `<rect x="12" y="22" width="34" height="48" fill="#fff" stroke="#94a3b8"/><rect x="15" y="26" width="28" height="6" fill="${FD}"/>`+radky(15,36,28,8,3.6,'#94a3b8',.7,1.4)+T(29,84,'leták',{s:7})+T(29,92,'30–40 cm',{s:6.5,w:600,f:'#0369a1'})+T(29,100,'hodně textu',{s:6,w:500,f:'#64748b'})+
+ /* plakát */ `<rect x="76" y="14" width="44" height="60" fill="#fff" stroke="#94a3b8"/><rect x="80" y="18" width="36" height="12" fill="${FD}"/><rect x="80" y="34" width="36" height="20" fill="#bae6fd"/>`+radky(80,58,36,3,4,'#94a3b8',.6,2)+T(98,84,'plakát',{s:7})+T(98,92,'2–5 m',{s:6.5,w:600,f:'#0369a1'})+T(98,100,'málo textu',{s:6,w:500,f:'#64748b'})+
+ /* billboard */ motiv(140,22,72,34,{min:1})+`<path d="M176 56 V70" stroke="#475569" stroke-width="2"/>`+T(176,84,'billboard',{s:7})+T(176,92,'desítky metrů',{s:6.5,w:600,f:'#0369a1'})+T(176,100,'jen pár slov',{s:6,w:500,f:'#64748b'})+
+ PRUH('čím dál čtenář stojí, tím méně textu a větší písmo')),
+
+spadavka:()=>S('0 0 220 118',
+ `<rect x="40" y="10" width="140" height="84" fill="#fde6f2"/>`+`<rect x="48" y="18" width="124" height="68" fill="#fff" stroke="#1b1c1f" stroke-width="1.2"/>`+
+ `<rect x="40" y="10" width="140" height="44" fill="#bae6fd" opacity=".8"/><rect x="48" y="18" width="124" height="68" fill="none" stroke="#1b1c1f" stroke-width="1.2"/>`+
+ `<rect x="58" y="28" width="104" height="48" fill="none" stroke="#1f8a4c" stroke-dasharray="3 2"/>`+
+ `<path d="M48 4 V12 M172 4 V12 M48 92 V100 M172 92 V100 M34 18 H42 M178 18 H186 M34 86 H42 M178 86 H186" stroke="#1b1c1f" stroke-width="1"/>`+
+ T(110,64,'čistý formát',{s:7.5})+T(110,72,'(ořez)',{s:6.5,w:500,f:'#475569'})+T(110,40,'bezpečná zóna – text uvnitř',{s:6.5,w:600,f:'#1f8a4c'})+
+ T(184,40,'spadávka',{s:6.3,a:'start',f:'#a8005c'})+T(184,48,'3 mm',{s:6.3,a:'start',f:'#a8005c'})+T(184,94,'ořezové',{s:6,w:600,a:'start'})+T(184,101,'značky',{s:6,w:600,a:'start'})+
+ T(4,58,'obrázek',{s:6.2,a:'start',w:600})+T(4,65,'až za ořez',{s:6.2,a:'start',w:600})+
+ PRUH('hrubý formát = čistý formát + spadávka')),
+
+rozliseni:()=>{let s='';const px=(x,y,n,c)=>{let r='';const w=40/n;for(let i=0;i<n;i++)for(let j=0;j<n;j++){const d=Math.hypot(i-n/2+.5,j-n/2+.5)/(n/2);r+=`<rect x="${x+i*w}" y="${y+j*w}" width="${w+.1}" height="${w+.1}" fill="${d<.75?FO:'#bae6fd'}"/>`;}return r;};
+ s+=px(14,20,16)+px(90,20,6);
+ s+=`<rect x="14" y="20" width="40" height="40" fill="none" stroke="#334155"/><rect x="90" y="20" width="40" height="40" fill="none" stroke="#334155"/>`;
+ s+=T(34,72,'300 ppi',{s:7.5})+T(34,81,'leták, plakát',{s:6.3,w:500,f:'#475569'})+T(110,72,'malé ppi',{s:7.5})+T(110,81,'zblízka kostičky',{s:6.3,w:500,f:'#475569'});
+ s+=`<circle cx="160" cy="40" r="6" fill="${FO}"/><path d="M175 40 H205" stroke="#94a3b8" stroke-dasharray="3 2"/><ellipse cx="210" cy="40" rx="5" ry="3.5" fill="#fff" stroke="#334155"/><circle cx="210" cy="40" r="1.6" fill="#334155"/>`;
+ s+=T(185,58,'z dálky',{s:7})+T(185,67,'vypadá ostře',{s:6.3,w:500,f:'#475569'})+T(185,81,'billboard',{s:6.3,w:600,f:'#0369a1'});
+ return S('0 0 220 118',s+PRUH('potřebné rozlišení závisí na vzdálenosti, z jaké se díváme'));},
+
+/* ===== Y – výroba ===== */
+technika:()=>S('0 0 220 118',SIP('aT','#334155')+
+ `<path d="M16 86 H208" stroke="#334155" stroke-width="1.4" marker-end="url(#aT)"/>`+T(208,80,'náklad (ks)',{s:6.5,a:'end'})+
+ [['1',16],['100',62],['1 000',108],['10 000',154],['100 000',196]].map(t=>`<path d="M${t[1]} 84 V88" stroke="#334155"/>`+T(t[1],96,t[0],{s:5.8,w:500,f:'#475569'})).join('')+
+ `<rect x="16" y="18" width="80" height="12" rx="6" fill="#00a3e0"/>`+T(56,27,'digitální tisk',{s:7,f:'#fff'})+
+ `<rect x="96" y="34" width="112" height="12" rx="6" fill="#1b1c1f"/>`+T(152,43,'ofset',{s:7,f:'#fff'})+
+ `<rect x="16" y="50" width="90" height="12" rx="6" fill="#e6007e"/>`+T(61,59,'sítotisk (malé série)',{s:6.3,f:'#fff'})+
+ `<rect x="16" y="66" width="70" height="12" rx="6" fill="#f2c500"/>`+T(51,75,'velkoformát (inkjet)',{s:6.3,f:'#1b1c1f'})+
+ PRUH('techniku volím hlavně podle nákladu a formátu')),
+
+letakVyroba:()=>{const k=[['PDF','#00a3e0'],['montáž','#e6007e'],['CtP','#806600'],['ofset','#1b1c1f'],['řezání','#00a3e0'],['skládání','#e6007e']];
+ return S('0 0 220 118',SIP('aV','#94a3b8')+
+ /* 1 PDF */ `<rect x="8" y="26" width="22" height="30" fill="#fff" stroke="#64748b"/>`+T(19,44,'PDF',{s:6.5,f:'#c62828',k:1})+
+ /* 2 montáž: arch s 8 letáky */ `<rect x="40" y="24" width="30" height="34" fill="#fff" stroke="#64748b"/>`+[0,1,2,3].map(i=>[0,1].map(j=>`<rect x="${42+j*13.5}" y="${26+i*7.8}" width="12.5" height="7" fill="#bae6fd" stroke="#0369a1" stroke-width=".3"/>`).join('')).join('')+
+ /* 3 CtP deska */ `<rect x="80" y="30" width="28" height="22" fill="#cbd5e1" stroke="#64748b"/><path d="M84 20 L92 34" stroke="${UV}" stroke-width="1.6"/>`+[0,1].map(i=>`<rect x="${84+i*11}" y="36" width="9" height="12" fill="#2563eb" opacity=".5"/>`).join('')+
+ /* 4 ofset */ valec(126,34,8,'#cbd5e1')+valec(126,52,8,'#e5e7eb')+`<path d="M114 43 H140" stroke="#1b1c1f" stroke-width="1.2"/>`+
+ /* 5 řezání */ `<rect x="150" y="34" width="22" height="22" fill="#fff" stroke="#64748b"/><path d="M146 44 H176" stroke="#c62828" stroke-width="1.4" stroke-dasharray="3 2"/><path d="M161 22 V30" stroke="#334155" stroke-width="3"/>`+
+ /* 6 skládání */ `<path d="M184 52 L192 36 L200 52 L208 36" stroke="#334155" stroke-width="1.6" fill="none"/>`+
+ k.map((s,i)=>T([19,55,94,126,161,196][i],72,s[0],{s:6.8,f:s[1]})).join('')+
+ [30,71,110,138,176].map(x=>SIPKA(x+1,64,x+7,64,'aV','#94a3b8',1.2)).join('')+
+ T(110,90,'velký náklad: ofset · malý náklad: digitální tisk',{s:6.8,w:600,f:'#475569'})+
+ PRUH('výroba letáku ofsetem'));},
+
+velkoTisk:()=>S('0 0 220 118',SIP('aW','#94a3b8')+
+ valec(24,64,12,'#e5e7eb')+`<path d="M24 52 H190" stroke="#64748b" stroke-width="1"/>`+valec(196,64,12,'#e5e7eb')+
+ `<rect x="70" y="28" width="56" height="18" rx="3" fill="#334155"/>`+['#00a3e0','#e6007e','#f2c500','#1b1c1f'].map((c,i)=>`<rect x="${76+i*12}" y="40" width="9" height="5" fill="${c}"/>`).join('')+`<path d="M60 22 H140" stroke="#94a3b8" stroke-width="2"/>`+SIPKA(98,18,132,18,'aW','#94a3b8',1.2)+SIPKA(98,18,64,18,'aW','#94a3b8',1.2)+
+ [0,1,2,3,4,5].map(i=>`<circle cx="${84+i*5}" cy="${48+((i%2)*1.5)}" r=".9" fill="#e6007e"/>`).join('')+
+ `<rect x="138" y="30" width="26" height="16" rx="2" fill="#fde68a" stroke="#806600"/>`+T(151,41,'sušení',{s:5.5,f:'#806600',k:1})+
+ motiv(150,53,30,0.1,{min:1})+
+ T(24,88,'role materiálu',{s:6.5})+T(98,60,'tisková hlava',{s:6.5})+T(98,68,'(trysky)',{s:6,w:500,f:'#64748b'})+T(196,88,'navinutí',{s:6.5})+
+ T(110,8,'hlava jezdí po šířce, materiál se posouvá',{s:6.5,w:600,f:'#475569'})+
+ PRUH('velkoformátová inkoustová tiskárna z role')),
+
+dokonceni:()=>S('0 0 220 118',
+ /* banner s lemem a oky */ `<rect x="10" y="12" width="96" height="54" fill="#bae6fd" stroke="#334155"/><rect x="10" y="12" width="96" height="54" fill="none" stroke="#0c4a6e" stroke-width="4" opacity=".35"/>`+motiv(18,20,80,38,{min:1})+
+ [0,1,2,3,4].map(i=>`<circle cx="${14+i*22}" cy="16" r="2.2" fill="#fff" stroke="#334155" stroke-width="1.2"/><circle cx="${14+i*22}" cy="62" r="2.2" fill="#fff" stroke="#334155" stroke-width="1.2"/>`).join('')+
+ T(58,78,'lem + oka (asi po 50 cm)',{s:6.8})+
+ /* billboard z dílů */ `<rect x="120" y="12" width="92" height="44" fill="none" stroke="#334155"/>`+motiv(120,12,92,44,{min:1})+[1,2,3].map(i=>`<path d="M${120+i*23} 12 V56" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 2"/>`).join('')+`<path d="M120 34 H212" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 2"/>`+
+ [0,1,2,3].map(i=>`<circle cx="${126+i*23}" cy="18" r="4" fill="#fff"/><circle cx="${126+i*23}" cy="40" r="4" fill="#fff"/>`+T(126+i*23,20.5,String(i+1),{s:6,f:'#0c4a6e',k:1})+T(126+i*23,42.5,String(i+5),{s:6,f:'#0c4a6e',k:1})).join('')+
+ T(166,70,'papírový billboard',{s:6.8})+T(166,78,'z dílů – lepí se na plochu',{s:6.3,w:500,f:'#475569'})+
+ T(110,94,'dále: laminace, kašírování na desku, řezání plotrem, montáž',{s:6.5,w:600,f:'#475569'})+
+ PRUH('dokončení velkoformátové reklamy')),
+
+/* ===== K – tiskové formy ===== */
+formy3:()=>S('0 0 220 118',
+ /* ofset: plochá deska */ `<rect x="10" y="44" width="56" height="10" fill="#cbd5e1" stroke="#64748b"/><rect x="22" y="42" width="14" height="2.4" fill="#2563eb"/><rect x="42" y="42" width="10" height="2.4" fill="#2563eb"/>`+T(38,30,'ofset',{s:8})+T(38,66,'z plochy',{s:6.5,w:600,f:'#0369a1'})+T(38,75,'hliníková deska',{s:6.2,w:500,f:'#475569'})+T(38,83,'tiskne vrstva',{s:6.2,w:500,f:'#475569'})+
+ /* flexo: reliéf */ `<rect x="82" y="50" width="56" height="5" fill="#fcd34d" stroke="#b45309" stroke-width=".6"/><path d="M82 50 V46 H138 V50" fill="#fde68a" stroke="#b45309" stroke-width=".6"/><path d="M94 46 V38 H106 V46 M114 46 V38 H124 V46" fill="#fde68a" stroke="#b45309" stroke-width=".8"/><rect x="94" y="36.5" width="12" height="2" fill="#e6007e"/><rect x="114" y="36.5" width="10" height="2" fill="#e6007e"/>`+T(110,30,'flexotisk',{s:8})+T(110,66,'z výšky',{s:6.5,w:600,f:'#0369a1'})+T(110,75,'pružný fotopolymer',{s:6.2,w:500,f:'#475569'})+T(110,83,'tisknou výstupky',{s:6.2,w:500,f:'#475569'})+
+ /* síto */ `<rect x="154" y="38" width="6" height="16" fill="#94a3b8"/><rect x="204" y="38" width="6" height="16" fill="#94a3b8"/><path d="M160 46 H204" stroke="#475569" stroke-dasharray="1 1.2"/><rect x="160" y="43" width="14" height="6" fill="#2563eb" opacity=".75"/><rect x="190" y="43" width="14" height="6" fill="#2563eb" opacity=".75"/>`+T(182,30,'sítotisk',{s:8})+T(182,66,'průtisk',{s:6.5,w:600,f:'#0369a1'})+T(182,75,'rám, síťovina, šablona',{s:6.2,w:500,f:'#475569'})+T(182,83,'tiskne otevřené síto',{s:6.2,w:500,f:'#475569'})+
+ PRUH('tři tiskové formy, tři principy tisku')),
+
+filmy:()=>{const film=(x,neg)=>`<rect x="${x}" y="14" width="44" height="16" fill="${neg?'#1b1c1f':'#f8fafc'}" stroke="#64748b"/>`+`<rect x="${x+15}" y="17" width="14" height="10" fill="${neg?'#f8fafc':'#1b1c1f'}"/>`;
+ return S('0 0 220 118',film(12,0)+film(88,1)+film(164,0)+
+ T(34,10,'POZITIV',{s:6.5})+T(110,10,'NEGATIV',{s:6.5})+T(186,10,'POZITIV',{s:6.5})+
+ /* výsledky */ `<rect x="12" y="52" width="44" height="6" fill="#cbd5e1" stroke="#64748b"/><rect x="27" y="48" width="14" height="4" fill="#2563eb"/>`+
+ `<rect x="88" y="54" width="44" height="4" fill="#fcd34d" stroke="#b45309" stroke-width=".6"/><rect x="103" y="44" width="14" height="10" fill="#fde68a" stroke="#b45309" stroke-width=".7"/>`+
+ `<rect x="164" y="48" width="44" height="6" fill="#2563eb" opacity=".75"/><rect x="179" y="48" width="14" height="6" fill="#fff" stroke="#475569" stroke-dasharray="1 1"/>`+
+ T(34,70,'ofset',{s:7.5})+T(34,78,'osvícené se',{s:6,w:500})+T(34,85,'rozpustí',{s:6,w:500})+
+ T(110,70,'flexotisk',{s:7.5})+T(110,78,'osvícené',{s:6,w:500})+T(110,85,'ztvrdne',{s:6,w:500})+
+ T(186,70,'sítotisk',{s:7.5})+T(186,78,'osvícené',{s:6,w:500})+T(186,85,'ztvrdne',{s:6,w:500})+
+ [34,110,186].map(x=>`<path d="M${x} 32 V42" stroke="${UV}" stroke-width="1.4" stroke-dasharray="2 1.5"/>`).join('')+
+ T(34,95,'tiskne neosvícené',{s:6,f:'#1f8a4c'})+T(110,95,'tiskne osvícené',{s:6,f:'#1f8a4c'})+T(186,95,'tiskne neosvícené',{s:6,f:'#1f8a4c'})+
+ PRUH('jaký film a co udělá UV světlo s vrstvou'));},
+
+ofsetDeska:()=>S('0 0 220 118',
+ `<path d="M20 70 ${Array.from({length:36},(_,i)=>`L${20+i*5} ${70+(i%2?1.6:0)}`).join(' ')} L200 70 V82 H20Z" fill="#cbd5e1" stroke="#64748b"/>`+
+ `<rect x="70" y="64" width="40" height="6" fill="#2563eb"/><rect x="128" y="64" width="24" height="6" fill="#2563eb"/>`+
+ [76,84,92,100,134,142].map(x=>`<circle cx="${x}" cy="60" r="2.6" fill="#1b1c1f"/>`).join('')+
+ [32,44,56,118,164,178,190].map(x=>`<path d="M${x} 56 q-2.6 4 0 6.5 q2.6 -2.5 0 -6.5z" fill="#38bdf8"/>`).join('')+
+ T(90,50,'barva',{s:7,f:'#1b1c1f'})+T(44,50,'voda',{s:7,f:'#0369a1'})+
+ T(204,92,'vrstva = tiskne',{s:6.8,a:'end',f:'#1d4ed8'})+T(204,100,'(oleofilní)',{s:6.5,a:'end',f:'#1d4ed8'})+T(16,92,'hliník = netiskne',{s:6.8,a:'start',f:'#475569'})+T(16,100,'(hydrofilní)',{s:6.5,a:'start',f:'#475569'})+
+ T(110,16,'ofsetová deska v řezu',{s:7.5})+T(110,26,'tenký hliník 0,15–0,3 mm + citlivá vrstva',{s:6.5,w:500,f:'#475569'})+
+ PRUH('na desce je obraz rovně – tisk z plochy')),
+
+ctp:()=>S('0 0 220 118',SIP('aP2','#334155')+
+ `<rect x="8" y="30" width="30" height="22" rx="2" fill="#e2e8f0" stroke="#64748b"/><rect x="12" y="34" width="22" height="13" fill="#bae6fd"/>`+T(23,64,'data',{s:7})+SIPKA(40,41,56,41,'aP2')+
+ `<rect x="58" y="18" width="70" height="52" rx="4" fill="#f1f5f9" stroke="#64748b"/>`+`<path d="M70 58 A26 10 0 0 0 116 58" fill="#cbd5e1" stroke="#64748b"/>`+`<rect x="88" y="24" width="10" height="8" fill="#334155"/><path d="M93 32 L93 52" stroke="${UV}" stroke-width="2"/>`+T(93,80,'osvitová jednotka',{s:6.8})+
+ SIPKA(130,44,146,44,'aP2')+
+ `<rect x="148" y="34" width="56" height="20" fill="#cbd5e1" stroke="#64748b"/><rect x="156" y="38" width="14" height="12" fill="#2563eb" opacity=".7"/><rect x="176" y="38" width="20" height="12" fill="#2563eb" opacity=".7"/>`+T(176,66,'deska',{s:7})+
+ T(110,90,'světlocitlivá: UV (fialový) laser · termocitlivá: IR laser',{s:6.5,w:600,f:'#475569'})+
+ PRUH('CtP: laser svítí přímo na desku, bez filmu')),
+
+flexoForma:()=>S('0 0 220 118',
+ `<rect x="14" y="64" width="90" height="5" fill="#fcd34d" stroke="#b45309" stroke-width=".6"/><path d="M14 64 V58 H104 V64Z" fill="#fde68a" stroke="#b45309" stroke-width=".6"/>`+
+ `<path d="M28 58 V44 H44 V58 M56 58 V44 H64 V58 M76 58 V44 H92 V58" fill="#fde68a" stroke="#b45309" stroke-width=".8"/>`+
+ T(59,80,'štoček v řezu',{s:7})+T(59,30,'tisknoucí reliéf',{s:6.5,w:600,f:'#a8005c'})+T(118,62,'podklad',{s:6,w:500,a:'start',f:'#475569'})+T(118,70,'(polyester)',{s:6,w:500,a:'start',f:'#475569'})+
+ valec(170,44,24,'#e5e7eb')+`<circle cx="170" cy="44" r="27" fill="none" stroke="#fde68a" stroke-width="5"/>`+T(170,86,'sleeve – bez švu',{s:7})+
+ PRUH('flexotisková forma: štoček nebo sleeve')),
+
+sitoForma:()=>S('0 0 220 118',
+ `<rect x="10" y="8" width="96" height="70" fill="#94a3b8" rx="2"/><rect x="18" y="16" width="80" height="54" fill="#e2e8f0"/>`+
+ Array.from({length:20},(_,i)=>`<path d="M${18+i*4} 16 V70" stroke="#94a3b8" stroke-width=".35"/>`).join('')+Array.from({length:14},(_,i)=>`<path d="M18 ${16+i*4} H98" stroke="#94a3b8" stroke-width=".35"/>`).join('')+
+ `<path d="M18 16 H98 V70 H18Z M40 30 L58 30 L58 56 L40 56Z M66 30 h14 l-7 26z" fill="#2563eb" fill-rule="evenodd" opacity=".72"/>`+
+ T(58,90,'síto shora',{s:7})+
+ /* řez */ `<rect x="124" y="38" width="8" height="18" fill="#94a3b8"/><rect x="198" y="38" width="8" height="18" fill="#94a3b8"/><path d="M132 47 H198" stroke="#475569" stroke-dasharray="1 1.2"/><rect x="132" y="44" width="22" height="6" fill="#2563eb" opacity=".75"/><rect x="176" y="44" width="22" height="6" fill="#2563eb" opacity=".75"/>`+
+ T(165,30,'řez',{s:7})+T(128,68,'rám',{s:6.5,f:'#475569'})+T(165,62,'otevřeno',{s:6.5,f:'#1f8a4c'})+T(143,40,'šablona',{s:6,f:'#1d4ed8'})+T(165,78,'síťovina',{s:6.5,w:500,f:'#475569'})+
+ PRUH('sítotisková forma: rám + síťovina + šablona')),
+
+spolecne:()=>{const k=[['data','#00a3e0'],['film nebo laser','#e6007e'],['citlivá vrstva','#806600'],['osvit UV / laser','#7c3aed'],['vymytí / vyvolání','#1b1c1f'],['hotová forma','#1f8a4c']];
+ return S('0 0 220 118',SIP('aS','#94a3b8')+k.map((s,i)=>{const x=8+i*35;return `<rect x="${x}" y="28" width="31" height="30" rx="6" fill="#fff" stroke="${s[1]}" stroke-width="1.6"/>`+T(x+15.5,47,String(i+1),{s:11,f:s[1],k:1})+T(x+15.5,70,s[0].split(' ')[0],{s:6.2})+T(x+15.5,78,s[0].split(' ').slice(1).join(' '),{s:6.2,w:500,f:'#475569'})+(i<5?SIPKA(x+31,43,x+35,43,'aS','#94a3b8',1.2):'');}).join('')+
+ T(110,16,'ofset · flexotisk · sítotisk',{s:7.5})+PRUH('výroba všech tří forem má stejnou kostru'));},
+
+digiBez:()=>S('0 0 220 118',
+ `<rect x="20" y="30" width="34" height="26" rx="2" fill="#e2e8f0" stroke="#64748b"/><rect x="24" y="34" width="26" height="15" fill="#bae6fd"/>`+T(37,70,'data',{s:7})+
+ `<path d="M60 43 H90" stroke="#334155" stroke-width="1.6" stroke-dasharray="4 3"/>`+
+ `<rect x="96" y="26" width="50" height="34" rx="4" fill="#f1f5f9" stroke="#64748b"/><rect x="104" y="52" width="34" height="10" fill="#fff" stroke="#94a3b8"/>`+T(121,72,'digitální tisk',{s:7})+
+ KRIZ(176,43,10)+T(176,70,'žádná',{s:7})+T(176,78,'tisková forma',{s:7})+
+ PRUH('digitální tisk nemá tiskovou formu'))
+};
+
+/* ===== řez formou pro krokovač „Porovnej výrobu forem“ ===== */
+const XS={
+ /* ofset (CtF, pozitivně pracující deska) */
+ ofset:(k)=>{let s=`<rect width="260" height="130" fill="#fff"/>`;const ally='M30 92 '+Array.from({length:41},(_,i)=>`L${30+i*5} ${92+(i%2?1.6:0)}`).join(' ')+' L230 92 V104 H30Z';
+  s+=`<path d="${ally}" fill="#cbd5e1" stroke="#64748b"/>`;
+  if(k>=1&&k<=3){ /* vrstva celá */ s+=`<rect x="30" y="86" width="200" height="6" fill="#2563eb"/>`; }
+  if(k===3){ s+=`<rect x="30" y="86" width="80" height="6" fill="#93c5fd"/><rect x="150" y="86" width="80" height="6" fill="#93c5fd"/>`; }
+  if(k>=4){ s+=`<rect x="110" y="86" width="40" height="6" fill="#2563eb"/>`; }
+  if(k===2||k===3){ s+=`<rect x="30" y="66" width="200" height="8" fill="#f8fafc" stroke="#64748b"/><rect x="110" y="66" width="40" height="8" fill="#1b1c1f"/>`; }
+  if(k===3){ [50,70,90,170,190,210].forEach(x=>{s+=`<path d="M${x} 20 V62" stroke="${UV}" stroke-width="2.2" stroke-dasharray="4 2"/><path d="M${x-3} 58 L${x} 64 L${x+3} 58" fill="${UV}"/>`;}); s+=`<rect x="70" y="8" width="120" height="10" rx="3" fill="#ede9fe"/>`+T(130,16,'UV světlo',{s:9.5,f:UV}); }
+  if(k===4){ [40,80,180,220].forEach(x=>{s+=`<path d="M${x} 80 q-3 5 0 8 q3 -3 0 -8z" fill="#38bdf8"/>`;}); s+=T(130,30,'vývojka odplaví osvícenou vrstvu',{s:9.5,f:'#475569'}); }
+  if(k===5){ [120,130,140].forEach(x=>{s+=`<circle cx="${x}" cy="81" r="3" fill="#1b1c1f"/>`;}); [44,62,80,180,198,216].forEach(x=>{s+=`<path d="M${x} 77 q-3 5 0 8 q3 -3 0 -8z" fill="#38bdf8"/>`;}); s+=T(130,64,'barva',{s:9.5})+T(62,64,'voda',{s:9.5,f:'#0369a1'})+T(198,64,'voda',{s:9.5,f:'#0369a1'}); }
+  if(k===0){ s+=T(130,60,'hliník: zdrsní se a zrní',{s:9.5,f:'#475569'}); }
+  if(k===1){ s+=T(130,60,'na hliník se nanese vrstva',{s:9.5,f:'#1d4ed8'}); }
+  if(k===2){ s+=T(130,50,'pozitivní film: motiv je černý',{s:9.5}); }
+  s+=T(130,122,'hliník'+(k>=1?' + vrstva':''),{s:9.5,w:600,f:'#475569'});
+  return s;},
+ /* flexotisk */
+ flexo:(k)=>{let s=`<rect width="260" height="130" fill="#fff"/>`;
+  s+=`<rect x="30" y="96" width="200" height="6" fill="#fcd34d" stroke="#b45309" stroke-width=".6"/>`;
+  const floorC=k>=1?'#f59e0b':'#fef3c7';
+  if(k<=2){ s+=`<rect x="30" y="66" width="200" height="30" fill="#fef3c7" stroke="#b45309" stroke-width=".6"/>`; if(k>=1)s+=`<rect x="30" y="86" width="200" height="10" fill="${floorC}" opacity=".7"/>`; if(k===2)s+=`<rect x="110" y="66" width="40" height="20" fill="#f59e0b" opacity=".7"/>`; }
+  else { s+=`<rect x="30" y="86" width="200" height="10" fill="#fde68a" stroke="#b45309" stroke-width=".6"/><rect x="110" y="66" width="40" height="20" fill="#fde68a" stroke="#b45309" stroke-width=".8"/>`; }
+  if(k===1){ [60,100,140,180,210].forEach(x=>{s+=`<path d="M${x} 126 V108" stroke="${UV}" stroke-width="2.2" stroke-dasharray="4 2"/><path d="M${x-3} 111 L${x} 105 L${x+3} 111" fill="${UV}"/>`;}); s+=T(130,52,'zadní osvit: vytvrdí se podklad',{s:9.5,f:UV}); }
+  if(k===2){ s+=`<rect x="30" y="50" width="200" height="8" fill="#1b1c1f"/><rect x="110" y="50" width="40" height="8" fill="#f8fafc" stroke="#64748b"/>`; [118,130,142].forEach(x=>{s+=`<path d="M${x} 20 V58" stroke="${UV}" stroke-width="2.2" stroke-dasharray="4 2"/><path d="M${x-3} 56 L${x} 62 L${x+3} 56" fill="${UV}"/>`;}); s+=`<rect x="70" y="8" width="120" height="10" rx="3" fill="#ede9fe"/>`+T(130,16,'UV světlo přes negativ',{s:9.5,f:UV}); }
+  if(k===3){ [50,80,180,210].forEach(x=>{s+=`<path d="M${x} 72 q-3 5 0 8 q3 -3 0 -8z" fill="#38bdf8"/>`;}); s+=T(130,40,'neosvícený polymer se vymyje',{s:9.5,f:'#475569'}); }
+  if(k===4){ s+=`<rect x="110" y="63" width="40" height="3" fill="#e6007e"/>`+T(130,40,'sušení, dosvit → nalepení na válec',{s:9.5,f:'#475569'}); }
+  if(k===0){ s+=T(130,40,'fotopolymerní deska',{s:9.5,f:'#475569'}); }
+  if(k!==1)s+=T(130,122,'fotopolymer',{s:9.5,w:600,f:'#475569'});
+  return s;},
+ /* sítotisk */
+ sito:(k)=>{let s=`<rect width="260" height="130" fill="#fff"/>`;
+  s+=`<rect x="20" y="70" width="12" height="26" fill="#94a3b8"/><rect x="228" y="70" width="12" height="26" fill="#94a3b8"/>`;
+  s+=`<path d="M32 83 H228" stroke="#475569" stroke-width="1.2" stroke-dasharray="1.2 1.6"/>`;
+  if(k>=1){ const c=k>=3?'#2563eb':'#93c5fd'; if(k<3){s+=`<rect x="32" y="79" width="196" height="8" fill="${c}" opacity=".75"/>`; if(k===2)s+=`<rect x="32" y="79" width="78" height="8" fill="#2563eb" opacity=".85"/><rect x="150" y="79" width="78" height="8" fill="#2563eb" opacity=".85"/>`;} else {s+=`<rect x="32" y="79" width="78" height="8" fill="#2563eb" opacity=".8"/><rect x="150" y="79" width="78" height="8" fill="#2563eb" opacity=".8"/>`;} }
+  if(k===2){ s+=`<rect x="32" y="56" width="196" height="8" fill="#f8fafc" stroke="#64748b"/><rect x="110" y="56" width="40" height="8" fill="#1b1c1f"/>`; [50,70,90,170,190,210].forEach(x=>{s+=`<path d="M${x} 20 V54" stroke="${UV}" stroke-width="2.2" stroke-dasharray="4 2"/><path d="M${x-3} 51 L${x} 57 L${x+3} 51" fill="${UV}"/>`;}); s+=`<rect x="70" y="8" width="120" height="10" rx="3" fill="#ede9fe"/>`+T(130,16,'UV světlo přes pozitiv',{s:9.5,f:UV}); }
+  if(k===3){ [118,130,142].forEach(x=>{s+=`<path d="M${x} 66 q-3 5 0 8 q3 -3 0 -8z" fill="#38bdf8"/>`;}); s+=T(130,46,'voda vymyje neosvícenou emulzi',{s:9.5,f:'#475569'}); }
+  if(k===4){ s+=`<rect x="20" y="108" width="220" height="5" fill="#f1f5f9" stroke="#94a3b8"/><rect x="112" y="104" width="36" height="4" fill="#e6007e"/><path d="M118 88 V102 M130 88 V102 M142 88 V102" stroke="#e6007e" stroke-width="2" stroke-dasharray="2 2"/><path d="M150 50 L166 76" stroke="#334155" stroke-width="5" stroke-linecap="round"/><rect x="96" y="72" width="70" height="6" rx="3" fill="#e6007e" opacity=".55"/>`+T(130,40,'těrka protlačí barvu otevřeným sítem',{s:9.5,f:'#475569'}); }
+  if(k===0){ s+=T(130,46,'síťovina se napne a odmastí',{s:9.5,f:'#475569'}); }
+  if(k===1){ s+=T(130,46,'nanese se emulze (ve tmě)',{s:9.5,f:'#1d4ed8'}); }
+  s+=T(130,124,k===4?'potiskovaný materiál':'rám + síťovina',{s:9.5,w:600,f:'#475569'});
+  return s;}
+};
+const XS_STEPS={
+ ofset:[["Hliníková deska","Tenký hliník (0,15–0,3 mm) se zdrsní, aby na něm držela vrstva a lépe se smáčel vodou."],
+        ["Citlivá vrstva","Na hliník se nanese vrstva citlivá na UV světlo (u CtP na světlo laseru nebo na teplo)."],
+        ["Pozitivní film na desku","U technologie CtF se na desku položí pozitiv: motiv je na filmu černý."],
+        ["Osvit UV světlem","Kde film propustí světlo, vrstva se rozruší. Pod černým motivem zůstane beze změny."],
+        ["Vyvolání","Rozrušená (osvícená) vrstva se ve vyvolávacím automatu odplaví. U CtP svítí laser přímo z dat – film není potřeba."],
+        ["Hotová forma","Vrstva bere mastnou barvu (oleofilní) = tiskne. Hliník bere vodu (hydrofilní) = netiskne. Deska se konzervuje a usuší."]],
+ flexo:[["Fotopolymerní deska","Pružná deska z fotopolymeru na tenké polyesterové fólii."],
+        ["Zadní osvit","Deska se osvítí zezadu. Vytvrdí se spodní vrstva – podklad, na kterém bude stát reliéf."],
+        ["Hlavní osvit přes negativ","Na desku se položí negativ: motiv je průhledný. UV světlo projde motivem a osvícený polymer ztvrdne."],
+        ["Vymytí","Neosvícený (měkký) polymer se vymyje. Zůstane vyvýšený reliéf – tisknoucí místa."],
+        ["Sušení a dosvit","Štoček se usuší a dotvrdí UV světlem. Pak se nalepí oboustrannou páskou na formový válec. Dnes často bez filmu – maskou vypálenou laserem."]],
+ sito:[["Napnutí síťoviny","Síťovina (polyester, polyamid, kov) se pevně napne na rám a odmastí."],
+       ["Nanesení emulze","Síto se ve tmě natře světlocitlivou (kopírovací) emulzí a usuší."],
+       ["Osvit přes pozitiv","Na síto se položí pozitiv: motiv je černý. UV světlo vytvrdí emulzi všude kolem motivu."],
+       ["Vymytí vodou","Neosvícená emulze pod motivem se vymyje vodou. Síto je v místě motivu otevřené = šablona je hotová."],
+       ["Tisk","Těrka protlačí barvu otevřenými oky síta na materiál. Po tisku lze šablonu odstranit (odšablonování) a síto použít znovu."]]
+};
+
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+const MAP=[
+{k:"c",side:"left",n:"C",t:"Příklady",link:"#priklady",items:[
+ ["Propagační tiskoviny","Upoutat pozornost, informovat a přesvědčit zákazníka. Krátkodobé, musí zaujmout na první pohled."],
+ ["V písemce","Plakát = ostatní – akcidenční – propagační. Náborové a propagační: letáky, etikety, prospekty, plakáty."],
+ ["Leták","Jeden list, krátká informace. A4, A5, A6, DL (99 × 210). 4/0 nebo 4/4, křída 115–170 g/m²."],
+ ["Sklady letáku","Jednolom (4 strany), zavinovací, Z-sklad (harmonika), okenní (6 stran)."],
+ ["Plakát","Velký list potištěný z jedné strany. A2, A1, B1. Čte se z dálky. Venku blueback papír."],
+ ["Velkoformát","Billboard 5,1 × 2,4 m, bigboard 9,6 × 3,6 m, citylight 118,5 × 175 cm, banner, roll-up, polepy."],
+ ["Další příklady","Prospekt, katalog, etiketa, inzerát, pozvánka, kupón, stojan v obchodě."]]},
+{k:"m",side:"left",n:"M",t:"Grafický návrh",link:"#navrh",items:[
+ ["Postup","Zadání → skici → sazba (InDesign) → grafika (Photoshop, vektor) → tiskové PDF → náhled a schválení."],
+ ["AIDA","Attention – upoutat, Interest – zaujmout, Desire – vzbudit touhu, Action – vyzvat k akci."],
+ ["Hierarchie","Titulek → obrázek → krátký text → výzva k akci → logo a kontakt."],
+ ["Kompozice","Asymetrická = dynamická (leták, plakát). Titulek do optického středu. Volné místo."],
+ ["Písmo a barvy","Max. 2–3 písma, čitelný text, velký kontrast. Barvy působí na emoce."],
+ ["Čtení z dálky","Leták z ruky = víc textu. Plakát = málo textu. Billboard = jen pár slov, obří písmo."],
+ ["Data pro tisk","CMYK, spadávka 3 mm, bezpečná zóna, vektor, písma v křivkách, tiskové PDF."],
+ ["Rozlišení","Leták a plakát 300 ppi. Velkoformát méně (roll-up 100–150 ppi, billboard desítky ppi)."]]},
+{k:"y",side:"right",n:"Y",t:"Výroba",link:"#vyroba",items:[
+ ["Volba techniky","Malý náklad = digitál, velký = ofset, neobvyklý materiál = sítotisk, velký rozměr = velkoformátový inkjet."],
+ ["Leták","PDF → archová montáž → CtP desky → ofset → řezání → skládání. Malý náklad digitálně."],
+ ["Plakát","Velký náklad ofset (B1), malý digitál, umělecký sítotisk. Neskládá se."],
+ ["Velkoformát – tisk","Inkoustová tiskárna z role nebo desková. Inkousty solventní, latexové, UV. Bez tiskové formy."],
+ ["Materiály","Billboardový papír blueback, PVC plachta, mesh, samolepicí fólie, backlit, desky, textil."],
+ ["Dokončení","Billboard z dílů – lepí se. Banner: lem, oka po 50 cm. Laminace, kašírování, řezaná grafika, montáž."]]},
+{k:"k",side:"right",n:"K",t:"Tiskové formy",link:"#formy",items:[
+ ["Co je forma","Nese obraz: tisknoucí a netisknoucí místa. Jedna forma na barvu. Digitální tisk formu nemá."],
+ ["Co je společné","Data → film nebo laser → citlivá vrstva → osvit → vymytí / vyvolání → hotová forma."],
+ ["Pozitiv × negativ","Pozitivně pracující vrstva se světlem rozpustí, negativně pracující ztvrdne."],
+ ["Ofset – deska","Hliník 0,15–0,3 mm, zdrsněný, citlivá vrstva. Vrstva tiskne (oleofilní), hliník bere vodu."],
+ ["Ofset – CtF a CtP","CtF: pozitiv, UV, vyvolání. CtP: laser přímo. Desky světlocitlivé (UV laser) a termocitlivé (IR, i bezprocesní)."],
+ ["Flexo – štoček","Pružný fotopolymer nebo sleeve. Reliéf, zrcadlově."],
+ ["Flexo – výroba","Negativ → zadní osvit → hlavní osvit UV → vymytí → sušení, dosvit → nalepení."],
+ ["Síto – forma","Rám + síťovina + šablona z emulze. Otevřená místa tisknou."],
+ ["Síto – výroba","Napnutí → emulze ve tmě → osvit přes pozitiv → vymytí vodou → sušení, retuš. CtS bez filmu."]]}
+];
+const MM_CENTER='<div class="n">Otázka č. 21</div><div class="t">Propagační tiskoviny → tiskové formy</div><div class="s">C → M → Y → K<br>mluv v pořadí barev</div>';
+const MM_T={"c":["@#c1","@#c1","@#c2","@#c2s","@#c3","@#c4","@#c5"],"m":["@#m1","@#m2","@#m3","@#m3","@#m4","@#m5","@#m6","@#m7"],"y":["@#v1","@#v2","@#v3","@#v4","@#v4m","@#v5"],"k":["@#f0","@#f1","@#f1p","@#o1","@#o3","@#x1","@#x2","@#s1","@#s2"]};
+
+/* ---------- KVÍZ ---------- */
+const QUIZ=[
+["K čemu slouží propagační tiskoviny?",["k úřední komunikaci firmy s finančním úřadem","k upoutání a přesvědčení zákazníka","k dlouhodobému uložení informací","k evidenci zboží ve skladu"],1,"Propagační tiskoviny mají upoutat pozornost, informovat a přesvědčit zákazníka."],
+["Kam patří plakát podle písemného testu?",["periodické tiskoviny","ostatní – akcidenční – hospodářsko-administrativní","neperiodické tiskoviny – knihy a brožury","ostatní – akcidenční – propagační"],3,"Plakáty = ostatní tiskoviny – akcidenční – propagační (reklamní)."],
+["Která tiskovina NEPATŘÍ mezi náborové a propagační?",["faktura","leták","etiketa","prospekt"],0,"Faktura je hospodářsko-administrativní tiskovina."],
+["Jaký rozměr má formát DL?",["148 × 210 mm","105 × 148 mm","99 × 210 mm","90 × 50 mm"],2,"DL = třetina A4, 99 × 210 mm."],
+["Jak se jmenuje sklad, kdy se list skládá střídavě tam a zpět?",["jednolom","Z-sklad","okenní","zavinovací"],1,"Z-sklad (harmonika) – lomy střídavě tam a zpět."],
+["Kolik stran má leták složený dvěma lomy?",["4 strany","8 stran","6 stran","12 stran"],2,"Dva lomy rozdělí list na 3 díly, z obou stran = 6 stran."],
+["Jak je obvykle potištěný plakát?",["jen z jedné strany 4/0","oboustranně plnobarevně 4/4","jen černou barvou","jen přímými barvami Pantone"],0,"Plakát visí na zdi, potiskne se jen jedna strana."],
+["Proč má venkovní plakát modrou rubovou stranu?",["aby se dal snadněji skládat do obálky","aby šel potisknout z obou stran","aby byl odolnější proti ohni a vysokým teplotám","aby nebyl vidět starý plakát pod ním"],3,"Blueback papír nepropustí světlo a zakryje plakát pod sebou."],
+["Jaký rozměr má billboard v ČR?",["2,4 × 1,2 m","9,6 × 3,6 m","5,1 × 2,4 m","1,2 × 1,75 m"],2,"Billboard 5,1 × 2,4 m, bigboard 9,6 × 3,6 m."],
+["Co je citylight?",["prosvětlená vitrína na zastávce","leták rozdávaný na ulici u metra","samolepka na zadní okno auta","stojan s rolovacím tiskem"],0,"Citylight (CLV) je prosvětlená vitrína 118,5 × 175 cm."],
+["K čemu slouží mesh?",["nese tiskovou formu v sítotisku","propouští vítr (lešení)","chrání plakát lakem","je to druh skladu letáku"],1,"Mesh je děrovaná plachta, vítr jí projde."],
+["Co je roll-up?",["skládaný leták do schránek","papírový billboard z dílů","polep výlohy z fólie","stojan s rolovacím tiskem"],3,"Roll-up se používá na veletrzích a v obchodech."],
+["Čím začíná grafický návrh?",["zadáním (briefem)","tiskem nátisku","řezáním na řezačce","vytvořením PDF"],0,"Nejdřív zjistím, co, komu, kde, formát a náklad."],
+["Co znamená A na konci AIDA?",["Attention – upoutat pozornost","Action – vyzvat k akci","Area – plocha pro text","Art – umělecký dojem"],1,"AIDA: Attention, Interest, Desire, Action."],
+["Co si na plakátu všimnu jako první?",["kontaktu v patičce letáku","drobného textu","titulku a obrázku","čísla zakázky"],2,"Titulek a obrázek jsou nahoře v hierarchii."],
+["Kam se umisťuje titulek?",["vždy do pravého dolního rohu","do spadávky","do zápatí","do optického středu"],3,"Optický střed je kousek nad geometrickým středem."],
+["Kolik textu dáš na billboard?",["celý ceník","jen pár slov","stejně jako na leták","dva odstavce"],1,"Billboard vidí řidič jen pár vteřin."],
+["Kolik milimetrů má běžná spadávka?",["3 mm","0 mm","15 mm","30 mm"],0,"Hrubý formát je o 3 mm na každé straně větší."],
+["V jakém rozlišení má být fotka na leták?",["72 ppi","30 ppi","300 ppi","1 200 ppi"],2,"Leták se čte zblízka, fotka 300 ppi ve skutečné velikosti."],
+["Proč stačí billboardu menší rozlišení?",["díváme se z velké dálky","tiskne se vždy ofsetem z desek","je vždy jen černobílý","tiskne se na hliníkovou desku"],0,"Z dálky oko jednotlivé body nerozliší."],
+["Čím se tiskne 20 000 letáků?",["sítotiskem","plotrem","tamponovým tiskem","ofsetem"],3,"Velký náklad = ofset, kus vyjde nejlevněji."],
+["Čím se nejlépe vytiskne 50 plakátů na zítra?",["hlubotiskem","digitálním tiskem","flexotiskem","ofsetem z nových desek"],1,"Malý náklad = digitál, bez tiskové formy."],
+["Jak se tiskne papírový billboard?",["vcelku na archovém ofsetovém stroji","sítotiskem na velký plech","po dílech na inkoustové tiskárně","flexotiskem z role"],2,"Díly se pak nalepí na plochu podle čísel."],
+["Které inkousty jsou na vodní bázi a bez zápachu?",["solventní","latexové","olejové","ofsetové"],1,"Latexové inkousty – i do interiéru."],
+["Co jsou oka u banneru?",["kovové kroužky v okraji","ochranná laminace celé plochy","ořezové značky v rozích","spoje dílů billboardu"],0,"Oka (průchodky) se dávají asi po 50 cm."],
+["Která technika NEPOTŘEBUJE tiskovou formu?",["ofset z desek","flexotisk ze štočku","sítotisk přes síto","digitální tisk"],3,"Digitální tisk tiskne přímo z dat."],
+["Z čeho je ofsetová tisková deska?",["z pružného fotopolymeru","z mědi na ocelovém válci","z tenkého hliníku","ze síťoviny v rámu"],2,"Hliník 0,15–0,3 mm se citlivou vrstvou."],
+["Co na ofsetové desce bere vodu?",["hliník","citlivá vrstva","barva","film"],0,"Hliník je hydrofilní = netisknoucí."],
+["Co platí pro pozitivně pracující vrstvu?",["světlem ztvrdne a zůstane na desce","světlem se stane rozpustnou","na světlo vůbec nereaguje","tiskne osvícená místa"],1,"Ozářená část se po vyvolání odstraní."],
+["Na jaký laser reagují termocitlivé CTP desky?",["na UV laser","na zelený laser","na rentgen","na IR laser"],3,"Termocitlivé desky reagují na teplo IR laseru."],
+["Jak se jmenují CTP desky, které se nemusí vyvolávat?",["procesní","pozitivní","bezprocesní","dvoustupňové"],2,"Např. termoablační desky – vrstva se laserem odpaří."],
+["Přes jaký film se svítí flexotiskový štoček?",["přes negativ","přes pozitiv","přes průsvitný papír","bez filmu vždy"],0,"Negativ: motiv je průhledný a osvícený polymer ztvrdne."],
+["Co se při výrobě štočku vymyje?",["osvícený polymer","neosvícený polymer","polyesterová podkladová fólie","lepicí páska"],1,"Neosvícený měkký polymer se vymyje, zůstane reliéf."],
+["Jak se jmenuje bezešvá flexotisková forma?",["sleeve","klišé","šablona","deska CtP"],0,"Sleeve se navlékne na válec jako trubka."],
+["Z čeho se skládá sítotisková forma?",["z hliníkové desky a citlivé vrstvy","z měděného válce","z rámu, síťoviny a šablony","z fotopolymerní desky"],2,"Šablona zakryje netisknoucí místa."],
+["Čím se vymyje neosvícená emulze na sítu?",["vývojkou na desky","benzinem","laserem","vodou"],3,"Síto se opláchne vodou."],
+["Co znamená zkratka CtS?",["Color to Sheet Printing","Computer to Screen","Copy to Stencil Frame","Cut the Sheet"],1,"CtS – přímý osvit síta z počítače bez filmu."],
+["Která látka v sítotiskových emulzích je nebezpečná?",["chrom","vápník","škrob","celulóza"],0,"Některé fotocitlivé emulze obsahují chrom."]
+];
+
+/* ---------- TEST PSANÍM ---------- */
+const WT=[
+{q:'Co jsou propagační tiskoviny? Uveď příklady a řekni, kam patří v písemném testu. <span class="pill">ústní · 4 + 5 bodů v písemce</span>',h:'Tip: k čemu slouží, aspoň čtyři příklady, zařazení plakátu.',
+ p:[["upoutat a přesvědčit zákazníka",["upout|presved|pozornost|zakaznik|reklam"],1,"Propagační tiskoviny mají upoutat pozornost, informovat a přesvědčit zákazníka."],
+    ["leták",["letak"],1,"Leták – jeden list s krátkou informací."],
+    ["plakát",["plakat"],1,"Plakát – velký list, čte se z dálky."],
+    ["velkoformátová reklama (billboard…)",["billboard|banner|roll|velkoformat|citylight|bigboard"],1,"Velkoformát: billboard, bigboard, citylight, banner, roll-up."],
+    ["prospekt, etiketa, katalog",["prospekt|etiket|katalog|inzerat"],0,"Další příklady: prospekt, etiketa, katalog, inzerát."],
+    ["akcidenční – náborové a propagační",["akcidenc|nabor"],1,"V písemce: ostatní tiskoviny – akcidenční – propagační (náborové a propagační)."]],
+ e:[["plakat.{0,40}periodick","Plakát není periodická tiskovina – patří mezi ostatní – akcidenční – propagační."],["plakat.{0,40}merkantil","Merkantilní jsou jízdní řády a sazebníky, ne plakáty."]],
+ m:"Propagační (reklamní, náborové) tiskoviny mají upoutat pozornost, informovat a přesvědčit zákazníka, aby si něco koupil nebo někam přišel. Jsou to hlavně letáky, plakáty a velkoformátová reklama – billboardy, bigboardy, citylighty, bannery, roll-upy a polepy. Patří k nim i prospekty, katalogy, etikety a inzeráty. V písemném testu patří plakát mezi ostatní tiskoviny – akcidenční – propagační; skupina náborových a propagačních tiskovin zahrnuje letáky, etikety, prospekty a plakáty."},
+{q:'Popiš leták a plakát. Jaké mají formáty a čím se liší? <span class="pill">ústní</span>',h:'Tip: formáty, potisk, sklady letáku, odkud se čtou.',
+ p:[["leták A5, A6, DL",["a5|a6|dl|99"],1,"Leták: A4, A5, A6, DL (99 × 210 mm)."],
+    ["skládaný leták – sklady",["sklad|lom|harmonik|zavinov|okenn"],1,"Sklady: jednolom, zavinovací, Z-sklad, okenní."],
+    ["plakát A2, A1, B1",["a2|a1|b1|a0|a3"],1,"Plakát: A3, A2, A1, B1, A0."],
+    ["plakát jen z jedné strany",["jedn.{0,10}stran|4/0|jednostrann"],0,"Plakát se tiskne 4/0."],
+    ["plakát se čte z dálky – málo textu",["dalk|dalek|malo textu|velk.{0,10}(titul|pism)"],1,"Plakát se čte z dálky – velký titulek, málo textu."],
+    ["leták z ruky, víc textu",["ruk|zblizk|rozdav|schrank"],0,"Leták se čte z ruky, rozdává se, vkládá do schránek."]],
+ e:[],
+ m:"Leták je jeden list papíru s krátkou informací, rozdává se nebo vkládá do schránek. Nejčastější formáty jsou A4, A5, A6 a DL (99 × 210 mm), tiskne se 4/0 nebo 4/4 na křídový papír 115–170 g/m². Může být skládaný – jednolom, zavinovací sklad, Z-sklad nebo okenní sklad. Plakát je velký list potištěný jen z jedné strany (4/0), formáty A3, A2, A1, B1 nebo A0. Plakát se čte z dálky a za chůze, proto má velký titulek, jeden silný obrázek a málo textu. Venkovní plakáty se tisknou na blueback papír."},
+{q:'Uveď příklady velkoformátové reklamy a popiš, jak se vyrábí. <span class="pill">ústní</span>',h:'Tip: aspoň tři druhy s rozměrem, tiskárna, inkousty, materiály, dokončení.',
+ p:[["billboard 5,1 × 2,4 m",["billboard"],1,"Billboard 5,1 × 2,4 m."],
+    ["citylight, banner, roll-up, bigboard",["citylight|banner|roll|bigboard|placht|polep|mesh"],1,"Citylight, bigboard, banner, roll-up, polepy."],
+    ["velkoformátová inkoustová tiskárna",["inkoust|inkjet|trysk|velkoformatov.{0,15}tiskarn"],1,"Tiskne se na velkoformátových inkoustových tiskárnách z role."],
+    ["inkousty solventní, latexové, UV",["solvent|latex|uv"],0,"Inkousty: solventní, ekosolventní, latexové, UV."],
+    ["materiály: papír, PVC plachta, fólie",["pvc|placht|foli|blueback|papir|mesh"],1,"Billboardový papír, PVC plachta, mesh, samolepicí fólie."],
+    ["dokončení: oka, lem, díly, laminace",["oka|okem|ok |lem|dil|lamin|montaz|lepi"],1,"Banner se olemuje a dostane oka, billboard se lepí z dílů."]],
+ e:[["billboard.{0,40}ofset","Billboard se dnes tiskne na velkoformátových inkoustových tiskárnách, ne ofsetem."]],
+ m:"Velkoformátová reklama je například billboard (5,1 × 2,4 m), bigboard (9,6 × 3,6 m), citylight na zastávkách (118,5 × 175 cm), banner z PVC plachty, roll-up a polepy aut a výloh. Tiskne se na velkoformátových inkoustových tiskárnách z role nebo na deskových tiskárnách. Používají se solventní, ekosolventní, latexové nebo UV inkousty. Materiály jsou billboardový papír blueback, PVC plachta, mesh, samolepicí fólie nebo desky. Papírový billboard se tiskne po dílech a lepí se na plochu, banner se ořeže, olemuje a dostane oka asi po 50 cm. Tisk lze laminovat."},
+{q:'Popiš grafický návrh propagační tiskoviny. <span class="pill">ústní · 6 bodů v písemce (akcidenční sazba)</span>',h:'Tip: postup, AIDA, hierarchie, čtení z dálky, data pro tisk.',
+ p:[["zadání (brief)",["zadan|brief|cilov"],1,"Návrh začíná zadáním – co, komu, kde, formát, náklad."],
+    ["skici, sazba, grafika, PDF",["skic|layout|sazb|indesign|photoshop|illustrator|pdf"],1,"Skici → sazba → úprava grafiky → tiskové PDF."],
+    ["AIDA",["aida|pozornost.{0,60}akc|vyzv"],1,"AIDA: upoutat, zaujmout, vzbudit touhu, vyzvat k akci."],
+    ["titulek, obrázek, výzva, logo",["titul|nadpis"],1,"Hierarchie: titulek → obrázek → text → výzva k akci → logo."],
+    ["optický střed, kompozice",["optick|kompozic|asymetr|symetr"],0,"Titulek do optického středu, asymetrická kompozice působí dynamicky."],
+    ["z dálky málo textu",["dalk|dalek|malo textu"],1,"Plakát a billboard se čtou z dálky – málo textu, velké písmo."],
+    ["spadávka, CMYK, 300 ppi",["spadavk|cmyk|300|rozlis"],1,"CMYK, spadávka 3 mm, fotky 300 ppi, logo ve vektoru."],
+    ["schválení náhledu",["schval|nahled|natisk"],0,"Zákazník schválí náhled, případně nátisk."]],
+ e:[["72 ?(ppi|dpi).{0,30}(tisk|letak|plakat)","72 ppi je rozlišení pro obrazovku, na tisk letáku nebo plakátu je málo."]],
+ m:"Grafický návrh začíná zadáním: co propaguji, komu, kde bude tiskovina viset, jaký formát, náklad a rozpočet. Grafik udělá skici, text a obrázky sází v InDesignu, fotky upraví ve Photoshopu a logo má ve vektoru. Propagační tiskovina působí podle AIDA – upoutá pozornost, zaujme, vzbudí touhu a vyzve k akci. Nejvýraznější je titulek, pak obrázek, krátký text, výzva k akci a logo s kontaktem. Titulek se dává do optického středu, asymetrická kompozice působí dynamicky. Plakát a billboard se čtou z dálky, proto mají málo textu, velké písmo a velký kontrast. Data se připraví v CMYK se spadávkou 3 mm, fotky 300 ppi (velkoformát méně), písma v křivkách a z toho tiskové PDF. Nakonec zákazník schválí náhled."},
+{q:'Popište technologický postup výroby pozitivně pracující ofsetové formy technologií CTF. <span class="pill">7 bodů</span>',h:'Tip: deska, zdrsnění, vrstva, film, osvit, vyvolání, co tiskne.',
+ p:[["hliníková deska + světlocitlivá vrstva (UV)",["hlin"],1,"Deska z hliníku se světlocitlivou vrstvou reagující na UV."],
+    ["zdrsnění hliníku",["zdrsn|zrn"],1,"Hliník se zdrsňuje – lepší přilnavost vrstvy a smáčení vodou."],
+    ["kopíruje se pozitivní montáž (film)",["pozitiv|film|montaz"],1,"Na desku se kopíruje pozitivní montáž, čitelně."],
+    ["osvit UV – vrstva se rozruší",["uv|osvit|ozar"],1,"UV světlo vrstvu na netisknoucích místech rozruší."],
+    ["vyvolání v automatu",["vyvol|odplav|vyvojk"],1,"Rozrušená vrstva se odplaví ve vyvolávacím automatu."],
+    ["konzervace a usušení",["konzerv|sus"],0,"Po konzervaci a usušení je forma hotová."],
+    ["vrstva tiskne (oleofilní), hliník netiskne (hydrofilní)",["oleofil|hydrofil|vod"],1,"Neosvícená vrstva = tiskne (oleofilní), hliník = netiskne (hydrofilní)."]],
+ e:[["osvicen.{0,30}(ztvrd|zustan).{0,20}tiskn","U pozitivně pracující desky se osvícená vrstva rozruší a odplaví – tiskne neosvícená vrstva."]],
+ m:"Pro výrobu pozitivně pracující ofsetové formy se používá deska z hliníkové podložky, na které je nanesena světlocitlivá vrstva reagující na UV záření. Hliníková deska se zdrsňuje pro lepší přilnavost vrstvy a lepší smáčení vlhčicím roztokem. Na desku se UV zdrojem kopíruje pozitivní montáž (montáž má vrstvu na nečitelné straně a kopíruje se čitelně na desku). Vlivem UV světla se vrstva na netisknoucích místech rozruší a odplaví se ve vyvolávacím automatu. Po konzervaci a usušení je forma hotová. Neosvícená vrstva tvoří tisknoucí místa (oleofilní), hliníková podložka netisknoucí místa (hydrofilní)."},
+{q:'Rozdělte CTP ofsetové desky a vysvětlete pojmy pozitivně a negativně pracující vrstva. <span class="pill">8 + 4 body</span>',h:'Tip: dva druhy desek a laser, procesní × bezprocesní, co se stane s osvícenou vrstvou.',
+ p:[["světlocitlivé desky – UV laser",["svetlocitl|uv laser|fialov"],1,"Světlocitlivé desky reagují na viditelnou část spektra, nejčastěji UV laser."],
+    ["termocitlivé desky – IR laser",["termo|\\bir\\b|infra|tepl"],1,"Termocitlivé desky reagují na IR laser."],
+    ["procesní – nutné vyvolání",["procesn|vyvol"],1,"Procesní desky se po osvitu vyvolávají."],
+    ["bezprocesní, termoablační",["bezprocesn|abla|odpar"],1,"Bezprocesní desky (např. termoablační) se nevyvolávají."],
+    ["pozitivně pracující – světlem rozpustná",["pozitiv.{0,60}(rozpust|odstran)"],1,"Pozitivně pracující vrstva se ozářením stane rozpustnou a odstraní se."],
+    ["negativně pracující – světlem ztvrdne",["negativ.{0,60}(nerozpust|ztvrd|utvrd|zust)"],1,"Negativně pracující vrstva se ozářením stane nerozpustnou, ozářená místa tisknou."]],
+ e:[["pozitiv.{0,40}(ztvrd|nerozpust)","Pozor: pozitivně pracující vrstva se světlem stává rozpustnou, neztvrdne."]],
+ m:"CTP ofsetové desky jsou světlocitlivé – reagují na viditelnou část spektra, nejčastěji na UV laser, a po osvitu se musí vyvolat (procesní). Termocitlivé desky reagují na IR laser a mohou být procesní (vyžadují vyvolání), nebo bezprocesní (nevyžadují vyvolání) – například termoablační (termoodparné) desky. Pozitivně pracující vrstva se působením UV záření stává rozpustnou ve vývojce – po osvitu a vyvolání se ozářená část odstraní. Negativně pracující vrstva se působením UV záření stává nerozpustnou – ozářená místa se utvrdí a po vyvolání zůstávají jako tisknoucí prvky."},
+{q:'Popiš výrobu tiskové formy pro flexotisk. <span class="pill">ústní</span>',h:'Tip: materiál, štoček × sleeve, negativ, osvity, vymytí, dokončení.',
+ p:[["fotopolymer, pružná forma",["fotopolym|polymer|pruzn"],1,"Forma je pružný fotopolymerní štoček."],
+    ["štoček a sleeve",["stocek|stock|sleeve"],0,"Štoček (plochá deska) nebo sleeve (bezešvá trubka)."],
+    ["negativ",["negativ"],1,"Svítí se přes negativ – motiv je průhledný."],
+    ["UV osvit – osvícené ztvrdne",["uv|osvit"],1,"Zadní osvit a hlavní osvit UV, osvícená místa ztvrdnou."],
+    ["vymytí neosvícených míst",["vymy|vypl|odplav"],1,"Neosvícený polymer se vymyje, vznikne reliéf."],
+    ["sušení, dosvit, nalepení na válec",["sus|dosvit|nalep|valec"],0,"Štoček se usuší, dosvítí a nalepí na formový válec."],
+    ["digitálně laserem",["laser|ctp|mask"],0,"Dnes často laserem – maska nebo přímé gravírování."]],
+ e:[["flexo.{0,60}pozitiv","Flexotiskový štoček se svítí přes negativ, ne přes pozitiv."]],
+ m:"Tisková forma flexotisku je pružný fotopolymerní štoček nebo bezešvý sleeve. Štoček se vyrábí tak, že se fotopolymerní deska nejdřív osvítí zezadu (zadní osvit vytvrdí podklad reliéfu), pak se na ni položí negativ a osvítí se UV světlem. Osvícená místa ztvrdnou, neosvícená se vymyjí a vznikne tisknoucí reliéf. Štoček se usuší, dosvítí a nalepí oboustrannou páskou na formový válec. Dnes se film často nahrazuje laserem – laser vypálí na desce masku, nebo netisknoucí místa přímo vygravíruje."},
+{q:'Popiš sítotiskovou formu a výrobu šablony. Uveď i možnosti osvitu tiskové formy pro flexotisk, hlubotisk a sítotisk. <span class="pill">ústní · 3 body v písemce</span>',h:'Tip: rám, síťovina, šablona; emulze, pozitiv, UV, vymytí vodou; tři možnosti osvitu.',
+ p:[["rám, síťovina, šablona",["ram|sitovin|sablon"],1,"Forma = rám + síťovina + šablona."],
+    ["světlocitlivá emulze",["emulz|svetlocitl|kopirovac"],1,"Síto se natře světlocitlivou emulzí."],
+    ["osvit UV přes pozitiv",["pozitiv|uv|osvit"],1,"Osvit UV přes pozitiv – osvícená emulze ztvrdne."],
+    ["vymytí vodou – otevřená místa",["vymy|vod"],1,"Neosvícená emulze se vymyje vodou, otevřená místa tisknou."],
+    ["flexotisk – fotopolymerní pružné desky",["flexo.{0,60}(fotopolym|polymer|desk)"],1,"Flexotisk – osvit fotopolymerních pružných desek."],
+    ["hlubotisk – laserem se vypaluje válec",["hlubotis.{0,60}(laser|val|vypal)"],1,"Hlubotisk – laserem se vypaluje povrch válce."],
+    ["CtS bez filmu",["cts|computer to screen|primo z pocitac"],0,"Moderně Computer to Screen – bez filmu."]],
+ e:[["sit.{0,60}negativ","Síto se svítí přes pozitiv – motiv na filmu je černý."]],
+ m:"Sítotisková forma je rám (nejčastěji hliníkový) s pevně napnutou síťovinou a šablonou, která zakrývá netisknoucí místa. Šablona se vyrábí tak, že se síťovina napne a odmastí, natře se ve tmě světlocitlivou emulzí a usuší. Pak se na síto položí pozitiv (motiv je černý) a osvítí se UV světlem – osvícená emulze ztvrdne. Neosvícená emulze pod motivem se vymyje vodou a vzniknou otevřená místa, kterými se tiskne. Moderně se motiv svítí přímo z počítače (Computer to Screen). Možnosti osvitu tiskové formy: flexotisk – osvit fotopolymerních pružných desek, hlubotisk – laserem se vypaluje povrch válce, sítotisk – svítí se na síto opatřené světlocitlivou vrstvou."}
+];
+
+/* ---------- hry ---------- */
+const TYP=[ /* 0 leták, 1 plakát, 2 velkoformát */
+["DL ve schránce s nabídkou pizzerie",0,"Malý list do schránky = leták."],
+["B1 na plakátovací ploše",1,"B1 na zdi = plakát."],
+["5,1 × 2,4 m u silnice",2,"Billboard = velkoformátová reklama."],
+["roll-up na veletrhu",2,"Roll-up je velkoformát – stojan s rolovacím tiskem."],
+["A6 kupón u pokladny",0,"Malý list s nabídkou = leták."],
+["citylight na zastávce",2,"Prosvětlená vitrína 118,5 × 175 cm = velkoformát."],
+["A2 ve výloze kina",1,"A2 na zdi nebo ve výloze = plakát."],
+["plachta s oky na plotě stadionu",2,"Banner z PVC plachty = velkoformát."]
+];
+const NAVRH=[ /* 0 dobře, 1 špatně */
+["Na billboard dám 40 slov textu.",1,"Billboard vidí řidič jen pár vteřin – stačí pár slov."],
+["Titulek je největší a nejvýraznější.",0,"Titulek je v hierarchii první."],
+["Fotku z webu (72 ppi, 600 px) dám na plakát A2.",1,"Na A2 při 300 ppi potřebuji asi 5 000 × 7 000 px."],
+["Logo vložím ve vektoru.",0,"Vektor jde zvětšit bez ztráty kvality."],
+["Obrázek sahá do kraje, ale spadávku nedám.",1,"Bez spadávky může po ořezu vzniknout bílý proužek."],
+["Na konec letáku dám výzvu „Přijď!“ a kontakt.",0,"Výzva k akci = poslední A v AIDA."],
+["Tmavě šedý text na černém pozadí billboardu.",1,"Malý kontrast – z dálky se nepřečte."],
+["Data pošlu v CMYK jako tiskové PDF.",0,"Tiskárna chce tiskové PDF v CMYK."]
+];
+const TECH=[ /* 0 digitál, 1 ofset, 2 sítotisk, 3 velkoformát */
+["30 000 letáků A5 do schránek",1,"Velký náklad = ofset."],
+["80 plakátů A3 na zítra",0,"Malý náklad a rychle = digitál."],
+["50 sběratelských plakátů na kartonu",2,"Silná vrstva barvy a karton = sítotisk."],
+["banner 4 × 1 m na plot",3,"Velký rozměr z plachty = velkoformátový inkjet."],
+["200 letáků, každý s jiným jménem",0,"Personalizace = digitál."],
+["katalog v nákladu 10 000 kusů",1,"Velký náklad vícestránkové tiskoviny = ofset."],
+["polep výlohy obchodu",3,"Fólie, velký rozměr = velkoformát."],
+["trička s logem festivalu",2,"Textil = sítotisk."]
+];
+const FORMA=[ /* 0 ofset, 1 flexotisk, 2 sítotisk */
+["Zdrsnění hliníkové desky",0,"Hliník = ofsetová deska."],
+["Napnutí síťoviny na rám",2,"Síťovina v rámu = sítotisk."],
+["Zadní osvit fotopolymerní desky",1,"Fotopolymer a zadní osvit = flexotisk."],
+["Vymytí neosvícené emulze vodou",2,"Emulze na sítu se vymývá vodou."],
+["Osvit IR laserem, termocitlivá vrstva",0,"Termocitlivé desky CtP = ofset."],
+["Nalepení štočku oboustrannou páskou",1,"Štoček se lepí na formový válec flexotisku."],
+["Vyvolávací automat odplaví osvícenou vrstvu",0,"Pozitivně pracující ofsetová deska."],
+["Odšablonování po tisku",2,"Šablona se odstraní a síto se použije znovu."],
+["Osvit UV přes negativ, osvícené ztvrdne a tvoří reliéf",1,"Reliéf = flexotisk."]
+];
+const OG=["Napnutí síťoviny na rám","Odmaštění síta","Nanesení emulze ve tmě","Osvit UV přes pozitiv","Vymytí neosvícené emulze vodou","Sušení a retuš"];
+
+window.MM_T21=MM_T;
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+let lastBranch=null;
+(function buildMap(){
+  const root=document.getElementById('mindmap');
+  const center=document.createElement('div');
+  center.className='mm-center';
+  center.innerHTML=MM_CENTER;
+  const pos={c:[1,1],m:[1,2],y:[3,1],k:[3,2]};
+  [MAP[0],center,MAP[2],MAP[1],MAP[3]].forEach(b=>{
+    if(b===center){root.appendChild(center);return;}
+    const el=document.createElement('div');
+    el.className='mm-branch '+b.k+' '+b.side;
+    el.dataset.k=b.k;el.id='mm-'+b.k;
+    let h='<h4><span class="num">'+b.n+'</span>'+b.t+'</h4><div class="chips">';
+    b.items.forEach((it,i)=>{h+='<button class="chip" aria-expanded="false" data-i="'+i+'">'+it[0]+'</button>';});
+    h+='</div><div class="hint" aria-live="polite"></div><a class="goto" href="'+b.link+'">→ podrobně v souhrnu</a>';
+    el.innerHTML=h;
+    const hint=el.querySelector('.hint');
+    el.querySelectorAll('.chip').forEach(ch=>{
+      ch.addEventListener('click',()=>{
+        const open=ch.getAttribute('aria-expanded')==='true';
+        el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+        if(open){hint.classList.remove('show');return;}
+        ch.setAttribute('aria-expanded','true');
+        const it=b.items[+ch.dataset.i];
+        hint.innerHTML='<b>'+it[0]+'</b>'+it[1];
+        hint.classList.add('show');lastBranch=el;
+      });
+    });
+    el.querySelector('.goto').addEventListener('click',()=>{lastBranch=el;});
+    el._b=b;
+    root.appendChild(el);
+  });
+  function reorder(){
+    const wide=window.matchMedia('(min-width:861px)').matches;
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const k=el.dataset.k;
+      el.style.gridColumn=wide?pos[k][0]:'';el.style.gridRow=wide?pos[k][1]:'';
+      el.style.order=wide?'':({c:1,m:2,y:3,k:4})[k];
+    });
+    center.style.order=wide?'':0;
+  }
+  reorder();window.addEventListener('resize',reorder);
+  document.getElementById('mmOpen').onclick=()=>{
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const b=el._b;const hint=el.querySelector('.hint');
+      hint.innerHTML=b.items.map(it=>'<b>'+it[0]+'</b>'+it[1]).join('<br style="margin-bottom:6px">');
+      hint.classList.add('show');
+      el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','true'));
+    });
+  };
+  document.getElementById('mmClose').onclick=()=>{
+    root.querySelectorAll('.hint').forEach(h=>h.classList.remove('show'));
+    root.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+  };
+})();
+
+
+/* ---------- ŠVP checklist ---------- */
+(function(){
+  const boxes=[...document.querySelectorAll('#svpList input')];
+  const out=document.getElementById('svpCount');
+  let st={};try{st=JSON.parse(store.get('t21-svp','{}'))}catch(e){}
+  function upd(){const n=boxes.filter(b=>b.checked).length;out.textContent='Umím: '+n+' / '+boxes.length+(n===boxes.length?' 🎉 Jsi připraven/a!':'');}
+  boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener('change',()=>{st[b.id]=b.checked;store.set('t21-svp',JSON.stringify(st));upd();});});
+  upd();
+})();
+
+
+/* ---------- KVÍZ ---------- */
+(function(){
+  const box=document.getElementById('quiz'),sc=document.getElementById('score');
+  document.getElementById('qCount').textContent=QUIZ.length;
+  let right=0,done=0;
+  function render(){
+    box.innerHTML='';right=0;done=0;sc.textContent='';
+    QUIZ.forEach((q,qi)=>{
+      const d=document.createElement('div');d.className='q';
+      d.innerHTML='<div class="qt">'+(qi+1)+'. '+q[0]+'</div><div class="opts">'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join('')+'</div><div class="fb"></div>';
+      d.querySelectorAll('.o').forEach(b=>b.addEventListener('click',()=>{
+        if(d.classList.contains('done'))return;
+        d.classList.add('done');done++;
+        const i=+b.dataset.i;
+        d.querySelectorAll('.o')[q[2]].classList.add('right');
+        if(i===q[2]){right++;d.querySelector('.fb').innerHTML='<b style="color:var(--ok)">Správně!</b> '+q[3];}
+        else{b.classList.add('wrong');d.querySelector('.fb').innerHTML='<b style="color:var(--bad)">Tentokrát ne.</b> '+q[3];}
+        if(done===QUIZ.length)sc.textContent='Výsledek: '+right+' / '+QUIZ.length+(right>=QUIZ.length*0.9?' · výborně, jsi připraven/a!':right>=QUIZ.length*0.7?' · dobrý výsledek, projdi si ještě otázky, ve kterých jsi chyboval/a.':' · vrať se k myšlenkové mapě a zkus to znovu.');
+      }));
+      box.appendChild(d);
+    });
+  }
+  render();document.getElementById('quizReset').onclick=render;
+})();
+
+
+/* ---------- plovoucí šipka zpět na mapu ---------- */
+(function(){
+  const fab=document.getElementById('fabMap'),mapa=document.getElementById('mapa');
+  function goBack(e){if(e)e.preventDefault();const t=lastBranch||mapa;t.scrollIntoView({behavior:'smooth',block:lastBranch?'center':'start'});}
+  fab.addEventListener('click',goBack);
+  document.querySelectorAll('[data-ret]').forEach(a=>a.addEventListener('click',goBack));
+  function upd(){fab.classList.toggle('show', mapa.getBoundingClientRect().bottom < 0);}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+
+
+/* ---------- TEST PSANÍM ---------- */
+(function(){
+  const root=document.getElementById('writeTest');
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ');
+  const test=(t,alts)=>alts.some(a=>a.split('&&').every(part=>{try{return new RegExp(part).test(t)}catch(e){return false}}));
+  WT.forEach((w,i)=>{
+    const d=document.createElement('div');d.className='wt';
+    d.innerHTML='<div class="qt">'+(i+1)+'. '+w.q+'</div><div class="qh">'+w.h+'</div>'+
+      '<textarea placeholder="Napiš odpověď vlastními slovy, jako bys psal/a test nebo mluvil/a u zkoušky…" aria-label="Odpověď na otázku '+(i+1)+'"></textarea>'+
+      '<div class="acts"><button class="btn pri" data-a="eval">Vyhodnotit</button><button class="btn" data-a="model">Ukázat vzorovou odpověď</button><button class="btn" data-a="clear">Smazat</button><span class="wc">0 slov</span></div>'+
+      '<div class="out"></div><div class="model"><b class="t">Vzorová odpověď</b>'+w.m+'</div>';
+    const ta=d.querySelector('textarea'),out=d.querySelector('.out'),model=d.querySelector('.model'),wc=d.querySelector('.wc');
+    const key='t21-wt-'+i;
+    ta.value=store.get(key,'');
+    const count=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=n+(n===1?' slovo':n>=2&&n<=4?' slova':' slov');return n;};
+    count();
+    ta.addEventListener('input',()=>{store.set(key,ta.value);count();});
+    d.querySelector('[data-a=eval]').onclick=()=>{
+      const n=count();
+      if(n<10){out.innerHTML='<div class="fbbox fb-miss"><h4>Napiš víc</h4>Na vyhodnocení je to zatím málo (počet slov: '+n+'). Napiš aspoň 3–4 věty.</div>';out.classList.add('show');return;}
+      const t=norm(ta.value);
+      const hit=[],miss=[];
+      w.p.forEach(p=>{(test(t,p[1])?hit:miss).push(p);});
+      const errs=w.e.filter(e=>{try{return new RegExp(e[0]).test(t)}catch(x){return false}});
+      const core=w.p.filter(p=>p[2]),coreHit=hit.filter(p=>p[2]).length;
+      const pct=Math.round(hit.length/w.p.length*100);
+      let v;
+      if(coreHit===core.length&&!errs.length) v='🎉 Výborně! Máš všechny hlavní body'+(miss.length?', přidej ještě bonusy níže.':' i všechny bonusy.');
+      else if(coreHit>=Math.ceil(core.length*0.6)) v='👍 Dobrý základ. Doplň chybějící body a odpověď bude na jedničku.';
+      else v='💪 Zatím chybí dost důležitých věcí. Projdi si souhrn a zkus to znovu.';
+      let h='<div class="verdict">'+v+'</div><div class="meter"><i style="width:'+pct+'%"></i></div><div class="small muted">Zmínil/a jsi '+hit.length+' z '+w.p.length+' bodů · hlavních '+coreHit+' z '+core.length+'</div>';
+      if(hit.length)h+='<div class="fbbox fb-ok"><h4>✔ Zmínil/a jsi</h4><ul>'+hit.map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+p[0]+'</li>').join('')+'</ul></div>';
+      if(miss.length)h+='<div class="fbbox fb-miss"><h4>✚ Chybí ti</h4><ul>'+miss.sort((a,b)=>b[2]-a[2]).map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+'<b>'+p[0]+'</b>: '+p[3]+'</li>').join('')+'</ul></div>';
+      if(errs.length)h+='<div class="fbbox fb-err"><h4>⚠ Zkontroluj, jestli tu nemáš chybu</h4><ul>'+errs.map(e=>'<li>'+e[1]+'</li>').join('')+'</ul></div>';
+      h+='<p class="small muted">Vyhodnocení hledá klíčová slova, takže není dokonalé. Porovnej si svou odpověď se vzorovou.</p>';
+      out.innerHTML=h;out.classList.add('show');model.classList.add('show');
+    };
+    d.querySelector('[data-a=model]').onclick=()=>model.classList.toggle('show');
+    d.querySelector('[data-a=clear]').onclick=()=>{ta.value='';store.set(key,'');count();out.classList.remove('show');model.classList.remove('show');};
+    root.appendChild(d);
+  });
+})();
+function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.innerHTML=IMG[d.dataset.img]();});}
+vyplnObrazky();
+/* ---------- obecná hra „vyber správně“ ---------- */
+function hra(boxId,scoreId,rows){
+  const box=document.getElementById(boxId),sc=document.getElementById(scoreId);let ok=0,done=0;
+  rows.forEach((r,ri)=>{
+    const d=document.createElement('div');d.className='sg-row';
+    const order=shuffle(r.opts.map((o,i)=>i));
+    d.innerHTML='<div class="sg-t">'+(ri+1)+'. '+r.q+'</div><div class="sg-b">'+order.map(i=>'<button type="button" data-i="'+i+'" style="'+(r.style||'')+'">'+r.opts[i]+'</button>').join('')+'</div><div class="sg-f small"></div>';
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(d.classList.contains('done'))return;d.classList.add('done');done++;
+      const i=+b.dataset.i,right=i===r.ok;if(right)ok++;
+      d.querySelector('button[data-i="'+r.ok+'"]').classList.add('right');if(!right)b.classList.add('wrong');
+      d.querySelector('.sg-f').innerHTML=(right?'<b style="color:var(--ok)">Správně!</b> ':'<b style="color:var(--bad)">Tentokrát ne.</b> ')+r.why;
+      sc.textContent='Správně '+ok+' z '+done+(done===rows.length?(ok===rows.length?' · výborně!':' · projdi si ještě vysvětlení u chyb.'):'');
+    });
+    box.appendChild(d);
+  });
+}
+/* ---------- navigace: aktivní sekce ---------- */
+(function(){
+  const links=[...document.querySelectorAll('nav.toc a')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+})();
+
+/* ---------- přepínač motivu ---------- */
+(function(){
+  const btn=document.getElementById('themeBtn'),r=document.documentElement;
+  const t=store.get('t21-theme','');if(t)r.setAttribute('data-theme',t);
+  btn.onclick=()=>{
+    const dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const n=dark?'light':'dark';r.setAttribute('data-theme',n);store.set('t21-theme',n);
+  };
+})();
+
+/* ---------- hra: seřaď výrobu sítotiskové formy ---------- */
+(function(){
+  const pool=document.getElementById('ogPool'),done=document.getElementById('ogDone'),msg=document.getElementById('ogMsg');
+  let n=0;
+  function start(){
+    n=0;done.innerHTML='';msg.textContent='';pool.innerHTML='';
+    shuffle(OG.map((t,i)=>i)).forEach(i=>{
+      const b=document.createElement('button');b.type='button';b.className='og-card';b.textContent=OG[i];
+      b.onclick=()=>{
+        if(i===n){const li=document.createElement('li');li.className=n<4?'m':'k';li.textContent=OG[i];done.appendChild(li);b.remove();n++;
+          msg.innerHTML=n===OG.length?'<b style="color:var(--ok)">🎉 Výborně! Postup máš ve správném pořadí.</b>':'';}
+        else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');msg.innerHTML='Tohle ještě ne. Co přijde po kroku „'+(n?OG[n-1]:'začátek')+'“?';setTimeout(()=>b.classList.remove('shake'),450);}
+      };
+      pool.appendChild(b);
+    });
+  }
+  document.getElementById('ogReset').onclick=start;start();
+})();
+
+
+/* ---------- AIDA: zvýrazni část letáku ---------- */
+(function(){
+  const box=document.getElementById('aidaSvg');if(!box)return;
+  const A=[
+   ['A – Attention: upoutat pozornost','Titulek, velký obrázek a výrazná barva. Člověk si tiskoviny všimne a zastaví se.',[6,4,58,47]],
+   ['I – Interest: zaujmout','Krátce a jasně: co se děje, kdy a kde. Čtenář pochopí, o co jde.',[6,51,58,13]],
+   ['D – Desire: vzbudit touhu','Proč to chci: zážitek, sleva, výhoda. Obrázek ukazuje, jak to bude hezké.',[6,18,58,32]],
+   ['A – Action: vyzvat k akci','„Přijď!“, „Kup teď!“, kupón, QR kód, kontakt a logo. Čtenář ví, co má udělat.',[6,66,58,22]]];
+  function draw(i){
+    const r=A[i][2];
+    box.innerHTML=S('0 0 70 94',letak(4,2,62)+`<rect x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" rx="3" fill="#e6007e" fill-opacity=".14" stroke="#e6007e" stroke-width="1.6" stroke-dasharray="4 2"/>`);
+    document.getElementById('aidaInfo').innerHTML='<b>'+A[i][0]+'</b><p style="margin:.4em 0 0">'+A[i][1]+'</p>';
+    document.querySelectorAll('#aidaBtns button').forEach(b=>b.classList.toggle('on',+b.dataset.a===i));
+  }
+  document.querySelectorAll('#aidaBtns button').forEach(b=>b.onclick=()=>draw(+b.dataset.a));
+  draw(0);
+})();
+
+/* ---------- čtení z dálky: zmenšování plakátu ---------- */
+(function(){
+  const r=document.getElementById('dalkaPosun');if(!r)return;
+  function draw(){
+    const d=+r.value, sc=.55*Math.pow(d,-.75);
+    const w=120*sc,h=170*sc,x=130-w/2,y=95-h;
+    let s=`<rect width="260" height="110" fill="#fff"/><path d="M0 95 H260" stroke="#cbd5e1"/>`;
+    s+=`<g transform="translate(${x} ${y}) scale(${sc})"><rect width="120" height="170" fill="#fff" stroke="#64748b" stroke-width="${Math.min(6,1/sc)}"/>`;
+    s+=`<rect x="8" y="8" width="104" height="30" fill="${FD}"/><text x="60" y="30" font-size="12.5" font-weight="900" fill="#fff" text-anchor="middle" font-family="system-ui,Arial">LÉTO NA ŘECE</text>`;
+    s+=`<rect x="8" y="44" width="104" height="60" fill="#bae6fd"/><circle cx="90" cy="62" r="10" fill="${FO}"/><path d="M8 92 q26 -10 52 0 t52 0 V104 H8Z" fill="${FB}"/>`;
+    s+=`<text x="60" y="122" font-size="10" font-weight="800" fill="#1b1c1f" text-anchor="middle" font-family="system-ui,Arial">12.–14. 7. · Malšovice</text>`;
+    s+=`<text x="60" y="136" font-size="4.1" fill="#334155" text-anchor="middle" font-family="system-ui,Arial">Vstupné 250 Kč, děti do 12 let zdarma, parkování u stadionu,</text><text x="60" y="143" font-size="4.1" fill="#334155" text-anchor="middle" font-family="system-ui,Arial">předprodej v informačním centru a na webu festivalu.</text>`;
+    s+=`<rect x="30" y="150" width="60" height="13" rx="6.5" fill="${FO}"/><text x="60" y="160" font-size="8" font-weight="800" fill="#fff" text-anchor="middle" font-family="system-ui,Arial">PŘIJĎ!</text></g>`;
+    s+=clovek(236,95,22);
+    document.getElementById('dalkaSvg').innerHTML=S('0 0 260 110',s);
+    document.getElementById('oDalka').textContent=d+' m';
+    const t=d<=2?'Ze 1–2 metrů přečteš všechno, i drobný text o vstupném.':d<=6?'Drobný text už nepřečteš. Titulek, datum a obrázek jsou pořád jasné.':d<=15?'Přečteš jen titulek a poznáš obrázek a barvy. Proto má plakát málo textu.':'Z takové dálky vidíš jen obrázek, barvy a největší slova – tak se díváš na billboard z auta.';
+    document.getElementById('dalkaInfo').innerHTML='<b>'+d+' m:</b> '+t;
+  }
+  r.addEventListener('input',draw);draw();
+})();
+
+/* ---------- rozlišení: kolik pixelů ---------- */
+(function(){
+  const sel=document.getElementById('rzTisk');if(!sel)return;
+  const ppi=document.getElementById('rzPpi'),out=document.getElementById('rzOut');
+  const f=(n,d=0)=>n.toLocaleString('cs-CZ',{minimumFractionDigits:d,maximumFractionDigits:d});
+  sel.addEventListener('change',()=>{ppi.value=sel.value.split(',')[2];calc();});
+  function calc(){
+    const [w,h]=sel.value.split(',').map(Number), p=Math.max(1,+ppi.value||0);
+    const wi=w/25.4, hi=h/25.4, wp=Math.round(wi*p), hp=Math.round(hi*p);
+    out.innerHTML=
+     '<div class="st"><span class="n">1</span><div>Rozměr tiskoviny: <span class="eq">'+f(w)+' × '+f(h)+' mm</span>, požadované rozlišení <span class="eq">'+f(p)+' ppi</span> (pixelů na palec).</div></div>'+
+     '<div class="st"><span class="n">2</span><div>Převedu milimetry na palce – vydělím 25,4: <span class="eq">'+f(w)+' : 25,4 ≐ '+f(wi,2)+' palce</span> a <span class="eq">'+f(h)+' : 25,4 ≐ '+f(hi,2)+' palce</span>.</div></div>'+
+     '<div class="st"><span class="n">3</span><div>Palce vynásobím ppi: <span class="eq">'+f(wi,2)+' × '+f(p)+' ≐ '+f(wp)+' px</span> a <span class="eq">'+f(hi,2)+' × '+f(p)+' ≐ '+f(hp)+' px</span>.</div></div>'+
+     '<div class="st"><span class="n">4</span><div>Obrázek přes celou plochu potřebuje <span class="res">'+f(wp)+' × '+f(hp)+' px</span>'+(p<150?' – díky menšímu ppi to u velkoformátu jde i s běžnou fotkou.':'.')+'</div></div>';
+  }
+  document.getElementById('rzGo').onclick=calc;ppi.addEventListener('change',calc);calc();
+})();
+
+/* ---------- porovnání výroby forem (krokovač s přepínačem) ---------- */
+(function(){
+  const st=document.getElementById('xsStage');if(!st)return;
+  const NAME={ofset:'ofset',flexo:'flexotisk',sito:'sítotisk'};
+  let t='ofset',i=0;const dots=document.getElementById('xsDots');
+  function mkDots(){dots.innerHTML='';XS_STEPS[t].forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Krok '+(k+1));b.onclick=()=>{i=k;draw();};dots.appendChild(b);});}
+  function draw(){
+    const L=XS_STEPS[t];
+    st.innerHTML='<svg viewBox="0 0 260 130" xmlns="http://www.w3.org/2000/svg">'+XS[t](i)+'</svg>';
+    document.getElementById('xsNo').textContent='Krok '+(i+1)+' / '+L.length;
+    document.getElementById('xsG').textContent=NAME[t];
+    document.getElementById('xsT').textContent=(i+1)+'. '+L[i][0];
+    document.getElementById('xsD').textContent=L[i][1];
+    document.getElementById('xsPrev').disabled=i===0;document.getElementById('xsNext').disabled=i===L.length-1;
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+    document.querySelectorAll('#xsBtns button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+  }
+  document.querySelectorAll('#xsBtns button').forEach(b=>b.onclick=()=>{t=b.dataset.t;i=0;mkDots();draw();});
+  document.getElementById('xsPrev').onclick=()=>{if(i>0){i--;draw();}};
+  document.getElementById('xsNext').onclick=()=>{if(i<XS_STEPS[t].length-1){i++;draw();}};
+  mkDots();draw();
+})();
+
+hra('typGame','typScore',TYP.map(h=>({q:h[0],opts:['leták','plakát','velkoformát'],ok:h[1],why:h[2]})));
+hra('navrhGame','navrhScore',NAVRH.map(h=>({q:h[0],opts:['dobře','špatně'],ok:h[1],why:h[2]})));
+hra('techGame','techScore',TECH.map(h=>({q:h[0],opts:['digitální tisk','ofset','sítotisk','velkoformátový inkjet'],ok:h[1],why:h[2]})));
+hra('formaGame','formaScore',FORMA.map(h=>({q:h[0],opts:['ofset','flexotisk','sítotisk'],ok:h[1],why:h[2]})));
+
+</script>
+<!-- ===== návrat mezi tématy (tlačítko „Zpět na téma“) ===== -->
+<style>
+.nav-back{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:40;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.92rem;border:0;border-radius:99px;padding:11px 18px 11px 14px;background:#00a3e0;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);max-width:calc(100% - 140px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-back .ar{font-size:1.15rem;line-height:1}
+.nav-back .x{margin-left:6px;opacity:.75;font-weight:800;padding:0 2px}
+@media (max-width:520px){.nav-back{bottom:68px;left:14px;transform:none;max-width:calc(100% - 28px)}}
+@media print{.nav-back{display:none!important}}
+</style>
+<script>
+(function(){
+  const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  const norm=p=>p.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  const here=norm(location.pathname);
+  const badge=document.querySelector('.badge');
+  const m=((badge&&badge.textContent)||document.title).match(/Téma č\. ?(\d+)/);
+  const name=m?'téma č. '+m[1]:'předchozí téma';
+  let st=[];try{st=JSON.parse(ss.get('navBackStack')||'[]')}catch(e){}
+  const save=()=>ss.set('navBackStack',JSON.stringify(st.slice(-10)));
+  /* vrátil/a jsem se sem: obnov místo čtení */
+  let r=null;try{r=JSON.parse(ss.get('navRestore')||'null')}catch(e){}
+  if(r&&r.path===here){
+    ss.set('navRestore','null');
+    const go=()=>window.scrollTo({top:r.y,left:0,behavior:'instant'});
+    go();window.addEventListener('load',()=>{go();setTimeout(go,250);});
+  }
+  /* záznamy, které začínají na této stránce, jsou už vyřízené */
+  while(st.length&&st[st.length-1].path===here)st.pop();
+  save();
+  /* proklik na jiné téma: zapamatuj si, odkud jdu */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    let u;try{u=new URL(a.href,location.href)}catch(x){return}
+    if(u.origin!==location.origin)return;
+    const to=norm(u.pathname);
+    if(to===here||!/\/tema-\d+[^/]*\/$/.test(to))return;
+    st.push({path:here,href:location.href.split('#')[0],y:Math.round(window.scrollY),name:name,to:to});save();
+  },true);
+  /* přišel/přišla jsem odjinud: ukaž tlačítko zpět */
+  const top=st[st.length-1];
+  if(top&&top.to===here){
+    const b=document.createElement('button');
+    b.className='nav-back';b.type='button';
+    b.setAttribute('aria-label','Zpět na '+top.name+' tam, kde jsi četl/a');
+    b.innerHTML='<span class="ar">←</span> Zpět na '+top.name+'<span class="x" title="Skrýt" aria-label="Skrýt">×</span>';
+    b.addEventListener('click',e=>{
+      if(e.target.classList.contains('x')){st.pop();save();b.remove();return;}
+      st.pop();save();
+      ss.set('navRestore',JSON.stringify({path:top.path,y:top.y}));
+      location.href=top.href;
+    });
+    document.body.appendChild(b);
+  }
+})();
+</script>
+<script id="mm-jump">
+/* ---------- skok z pojmu v myšlenkové mapě přímo na jeho podnadpis v souhrnu ----------
+   MM_T: pro každou větev (c, m, y, k) seznam cílů ve stejném pořadí jako pojmy v mapě.
+   Cíl = začátek textu podnadpisu (nebo zvýrazněné položky); "@selektor" = prvek podle CSS. */
+(function(){
+  const MM_T=window.MM_T21;
+  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+  const HEAD='h2,h3,h4,h5,summary';
+  const ANY=HEAD+',.nm,.t,.lbl,dt,th,figcaption,b,strong,li,p,dd,td';
+  const LINKS=new Set([...document.querySelectorAll('.mm-branch .goto')].map(a=>a.getAttribute('href').slice(1)));
+  const END=new Set(['svp','test','kviz','potitko','mapa','cesta']);
+  function scopeOf(sec){
+    const all=[...document.querySelectorAll('section[id]')];let i=all.indexOf(sec);
+    if(i<0)return [sec];const out=[sec];
+    for(i++;i<all.length;i++){const id=all[i].id;if(LINKS.has(id)||END.has(id))break;out.push(all[i]);}
+    return out;
+  }
+  const bad=el=>el.closest('.mm-branch,#mapa,#svp,#test,#kviz');
+  function locate(roots,target){
+    if(target.charAt(0)==='@'){for(const r of roots){const e=r.querySelector(target.slice(1));if(e&&!bad(e))return e;}return null;}
+    const n=norm(target);
+    for(const sel of [HEAD,ANY]){
+      for(const r of roots){
+        const els=[...r.querySelectorAll(sel)].filter(e=>!bad(e));
+        const ex=els.find(e=>norm(e.textContent)===n);if(ex)return ex;
+        const st=els.find(e=>norm(e.textContent).startsWith(n));if(st)return st;
+      }
+    }
+    return null;
+  }
+  function findTarget(br,i){
+    const list=MM_T[br.dataset.k];if(!list||!list[i])return null;
+    const sec=document.querySelector(br.querySelector('.goto').getAttribute('href'));if(!sec)return null;
+    return locate(scopeOf(sec),list[i])||locate([document.body],list[i]);
+  }
+  function reveal(el){
+    if(el.tagName==='SUMMARY'&&el.parentElement.tagName==='DETAILS')el.parentElement.open=true;
+    let d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+  }
+  function blockOf(el){
+    if(/^(H2|H3|H4|H5|SUMMARY)$/.test(el.tagName))return el;
+    return el.closest('li,dt,tr,p,figure,.card,.warn,.mnemo,.oneliner,.step,details')||el;
+  }
+  const css=document.createElement('style');
+  css.textContent='.hint b:not(:first-child){display:inline;margin:0}.mm-branch .hint b{display:block;margin-bottom:2px}.mm-flash{animation:mmflash 2.4s ease-out;border-radius:8px}@keyframes mmflash{0%,35%{box-shadow:0 0 0 4px #ffd400;background:rgba(255,212,0,.28)}100%{box-shadow:0 0 0 4px rgba(255,212,0,0);background:transparent}}';
+  document.head.appendChild(css);
+  document.querySelectorAll('.mm-branch').forEach(br=>{
+    const go=br.querySelector('.goto');if(!go)return;
+    const base=go.textContent;
+    const sel=()=>[...br.querySelectorAll('.chip[aria-expanded="true"]')];
+    const upd=()=>{const ch=sel();go.textContent=ch.length===1?'→ „'+ch[0].textContent+'“ podrobně v souhrnu':base;};
+    br.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setTimeout(upd,0)));
+    ['mmOpen','mmClose'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',()=>setTimeout(upd,0));});
+    go.addEventListener('click',e=>{
+      const ch=sel();if(ch.length!==1)return; /* žádný nebo všechny pojmy → začátek tématu jako dřív */
+      const hit=findTarget(br,+ch[0].dataset.i);if(!hit)return;
+      e.preventDefault();
+      reveal(hit);
+      const blk=blockOf(hit);
+      const top=blk.getBoundingClientRect().top+window.scrollY-80;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+      blk.classList.remove('mm-flash');void blk.offsetWidth;blk.classList.add('mm-flash');
+      setTimeout(()=>blk.classList.remove('mm-flash'),2600);
+    });
+  });
+  window.__mmTarget=findTarget;
+})();
+</script>
+<!-- zpet-v1: tlačítko Zpět na stránku, odkud žák přišel -->
+<a id="zpetBtn" href="#" style="position:fixed;left:14px;bottom:70px;z-index:60;display:none;align-items:center;gap:6px;max-width:calc(100vw - 90px);background:#1d1d24;color:#fff;border-radius:22px;padding:9px 14px;font:600 14px/1.2 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.28)"><span aria-hidden="true">←</span><span id="zpetTxt" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span></a>
+<script>
+(function(){
+  var K='zpetStack', R='zpetRestore', st=[];
+  try{ st=JSON.parse(sessionStorage.getItem(K)||'[]'); }catch(e){ st=[]; }
+  function page(u){ var a=document.createElement('a'); a.href=u; return a.origin+a.pathname.replace(/index\.html$/,''); }
+  function save(){ try{ sessionStorage.setItem(K, JSON.stringify(st.slice(-20))); }catch(e){} }
+  function name(){
+    var t=document.title||'předchozí stránka', m=t.match(/^Téma č\.\s*\d+/);
+    if(m) return m[0]+(/jednoduše|výluh/i.test(t)||/jednoduse/.test(location.pathname)?' (jednoduše)':'');
+    if(/25 okruhů/.test(t)) return 'Rozcestník';
+    return t.split(/\s[·|–]\s/)[0].slice(0,40);
+  }
+  var here=page(location.href);
+  while(st.length && page(st[st.length-1].u)===here){ st.pop(); }
+  save();
+  try{
+    var r=JSON.parse(sessionStorage.getItem(R)||'null');
+    if(r && page(r.u)===here){ sessionStorage.removeItem(R); window.addEventListener('load',function(){ setTimeout(function(){ window.scrollTo(0,r.y); },60); }); }
+  }catch(e){}
+  var btn=document.getElementById('zpetBtn');
+  if(st.length){
+    var top=st[st.length-1];
+    document.getElementById('zpetTxt').textContent='Zpět: '+top.t;
+    btn.title='Zpět na: '+top.t;
+    btn.style.display='inline-flex';
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); var t=st.pop(); save();
+      try{ sessionStorage.setItem(R, JSON.stringify(t)); }catch(x){}
+      location.href=t.u.split('#')[0];
+    });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]');
+    if(!a || a.id==='zpetBtn') return;
+    var h=a.getAttribute('href'); if(!h || h.charAt(0)==='#' || /^(mailto|tel|javascript):/i.test(h)) return;
+    var u; try{ u=new URL(a.href, location.href); }catch(x){ return; }
+    var same = (u.origin===location.origin && location.protocol!=='file:') || (location.protocol==='file:' && u.protocol==='file:');
+    if(!same || page(u.href)===here) return;
+    if(location.hostname.indexOf('github.io')>-1 && u.pathname.split('/')[1]!==location.pathname.split('/')[1]) return;
+    a.removeAttribute('target');
+    st.push({u:location.href.split('#')[0], y:window.scrollY, t:name()}); save();
+  }, true);
+})();
+</script>
+<!-- /zpet-v1 -->
+</body>
+</html>
