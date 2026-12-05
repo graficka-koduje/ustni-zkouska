@@ -406,7 +406,7 @@ details.rozsir-vypocet[open]>summary{margin-bottom:8px}
 <li>Chyby <b>opravím</b> ve zdrojovém souboru a pošlu nové PDF.</li>
 <li>Zákazník schválí <b>náhled nebo nátisk</b> (imprimatur) → teprve pak se tiskne.</li>
 </ul>
-<p>Kontrola tiskových dat, náhled a nátisk: <a class="proklik" data-tema="5" data-kotva="kontrola" href="#">Téma č. 5 – kontrola tiskových dat ›</a> <a class="proklik" data-tema="22" href="#">Téma č. 22 – náhled a nátisk ›</a></p>
+<p>Kontrola tiskových dat, náhled a nátisk: <a class="proklik" data-tema="5" data-kotva="kontrola" href="#">Téma č. 5 – kontrola tiskových dat ›</a> <a class="proklik" data-tema="22" data-kotva="pojmy" href="#">Téma č. 22 – náhled a nátisk ›</a></p>
 <div class="klic">Chybu opravím v InDesignu a PDF vyexportuji znovu. Před tiskem se s tiskárnou domluvím na parametrech.</div>
 
 <div class="cast b">Část 2 · Výroba vláknin</div>
@@ -747,7 +747,7 @@ function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.in
 
 /* ===== Prokliky na jiná témata =====
    Název složky doplň podle rozcestníku. Prázdné '' = odkaz vede na rozcestník. */
-const SLOZKY={1:'tema-01-pismo-a-papir',4:'tema-04-software-a-cena-tisku',5:'tema-05-archova-montaz',10:'tema-10-color-management',13:'tema-13-bitmapova-a-vektorova-grafika',15:'tema-15-predlohy-a-papirovina',22:'',25:''};
+const SLOZKY={1:'tema-01-pismo-a-papir',4:'tema-04-software-a-cena-tisku',5:'tema-05-archova-montaz',10:'tema-10-color-management',13:'tema-13-bitmapova-a-vektorova-grafika',15:'tema-15-predlohy-a-papirovina',22:'tema-22-nahled-a-natisk',25:''};
 document.querySelectorAll('a.proklik[data-tema]').forEach((a,i)=>{
  if(!a.id)a.id='proklik'+i;
  const s=SLOZKY[a.dataset.tema];

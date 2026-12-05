@@ -463,7 +463,7 @@ details.rozsir-vypocet[open]>summary{margin-bottom:8px}
   <div class="grid2">
     <div>
       <ol>
-        <li><b>Nátisk na tiskovém stroji</b> (klasický, „mokrý“): z tiskové formy, na stejný papír, stejnými barvami. Nejlepší, ale <b>velmi drahý</b>. Dnes jen v hlubotisku a flexotisku.</li>
+        <li><b>Klasický nátisk</b> (na tiskovém stroji, „mokrý“): z tiskové formy, na stejný papír, stejnými barvami. Nejlepší, ale <b>velmi drahý</b>. Dnes jen v hlubotisku a flexotisku.</li>
         <li><b>Fotochemický (analogový)</b>: z filmových výtažků s práškovými pigmenty (Cromalin, Eurosprint). Dnes se téměř nepoužívá, ale dodnes se říká „udělejte mi kromalin“.</li>
         <li><b>Digitální</b>: z PDF na kalibrovaném plotru se správou barev (ICC), simuluje i přímé barvy. <b>Rychlý, levný</b>, dá se opravit ještě před výrobou desek.</li>
         <li><b>Certifikovaný digitální</b>: digitální nátisk proměřený <b>spektrofotometrem</b> na kontrolní škále (Fogra Media Wedge). Když barvy sedí, dostane certifikát podle <b>ISO 12647-7</b>.</li>
@@ -1186,7 +1186,7 @@ const WT=[
    ['Preflight = kontrola dat před osvitem',['preflight|predletov|predtiskov\\w* kontrol'],1,'Vysvětli preflight: automatická „předletová“ kontrola PDF před výrobou desek (Acrobat Pro, InDesign).'],
    ['Náhled (na monitoru / tištěný)',['nahled|soft ?proof'],1,'Zmiň náhled: kontrola na zkalibrovaném monitoru nebo tištěný náhled, rychlý a levný, ne závazný.'],
    ['Nátisk = závazný vzor barev',['natisk'],1,'Nátisk je fyzický zkušební výtisk, který simuluje tisk. Zákazník ho schválí jako závazný vzor barev.'],
-   ['Druhy nátisku',['cromalin|kromalin|digitaln\\w* natisk|certifik|12647|analog|na tiskovem stroji'],0,'Bonus: druhy nátisku: na stroji, analogový (Cromalin), digitální, certifikovaný podle ISO 12647-7.'],
+   ['Druhy nátisku',['cromalin|kromalin|digitaln\\w* natisk|certifik|12647|analog|klasick|na tiskovem stroji'],0,'Bonus: druhy nátisku: klasický (na tiskovém stroji), analogový (Cromalin), digitální, certifikovaný podle ISO 12647-7.'],
    ['Měření barev',['denzitometr|spektrofotometr|lab\\b'],0,'Bonus: denzitometr (optická hustota) × spektrofotometr (L*a*b*, ΔE).'],
    ['Vstupní / mezioperační / výstupní kontrola',['vstupn|mezioperac|vystupn'],0,'Bonus: kontrola se dělá na vstupu, mezioperačně a na výstupu.']
   ],
@@ -1197,7 +1197,7 @@ const WT=[
    ['pdf ?/ ?a\\b[^.,;]{0,25}tisk','PDF/A je archivní formát. Pro tisk se používá PDF/X.'],
    ['maket\\w*[^.,;]{0,30}(kontrol|schval)\\w* barev','Maketa neslouží ke kontrole barev, na to je nátisk.']
   ],
-  m:'Tisková data se kontrolují <b>na vstupu</b>, <b>mezioperačně</b> a <b>na výstupu</b>. Tiskárna chce <b>tiskové PDF/X</b>, nejčastěji PDF/X-1a: barvy v <b>CMYK</b> s profilem <b>Coated FOGRA39</b>, obrázky v rozlišení <b>300 dpi</b>, <b>vložená písma</b>, sloučenou průhlednost, <b>spadávku 3 mm</b> a <b>ořezové značky</b> mimo čistý formát. Na vstupu se dělá <b>preflight</b>, „předletová kontrola“ v Acrobatu Pro nebo v InDesignu. Odhalí RGB, chybějící písma, nízké rozlišení, registrační černou nebo velké krytí barvou dřív, než se vyrobí desky. Pak následuje <b>náhled</b>: kontrola na zkalibrovaném monitoru (soft proof) nebo tištěný náhled. Je rychlý a levný, ale pro barvy není závazný. <b>Nátisk</b> je fyzický zkušební výtisk, který simuluje výsledný tisk. Zákazník ho podepíše a tiskař podle něj tiskne. Nátisk může být na tiskovém stroji, analogový (Cromalin), digitální nebo <b>certifikovaný</b> podle ISO 12647-7, proměřený spektrofotometrem. Na výstupu se barvy měří <b>denzitometrem</b> a <b>spektrofotometrem</b>.'},
+  m:'Tisková data se kontrolují <b>na vstupu</b>, <b>mezioperačně</b> a <b>na výstupu</b>. Tiskárna chce <b>tiskové PDF/X</b>, nejčastěji PDF/X-1a: barvy v <b>CMYK</b> s profilem <b>Coated FOGRA39</b>, obrázky v rozlišení <b>300 dpi</b>, <b>vložená písma</b>, sloučenou průhlednost, <b>spadávku 3 mm</b> a <b>ořezové značky</b> mimo čistý formát. Na vstupu se dělá <b>preflight</b>, „předletová kontrola“ v Acrobatu Pro nebo v InDesignu. Odhalí RGB, chybějící písma, nízké rozlišení, registrační černou nebo velké krytí barvou dřív, než se vyrobí desky. Pak následuje <b>náhled</b>: kontrola na zkalibrovaném monitoru (soft proof) nebo tištěný náhled. Je rychlý a levný, ale pro barvy není závazný. <b>Nátisk</b> je fyzický zkušební výtisk, který simuluje výsledný tisk. Zákazník ho podepíše a tiskař podle něj tiskne. Nátisk může být klasický (na tiskovém stroji), analogový (Cromalin), digitální nebo <b>certifikovaný</b> podle ISO 12647-7, proměřený spektrofotometrem. Na výstupu se barvy měří <b>denzitometrem</b> a <b>spektrofotometrem</b>.'},
  {q:'Co je archová montáž? Co musím vědět, než začnu montovat, a jaké značky patří na tiskový arch?',
   h:'Tip: definice, 5–6 věcí, které potřebuji znát, formáty, značky, software.',
   p:[

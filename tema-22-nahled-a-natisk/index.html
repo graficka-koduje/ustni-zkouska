@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téma č. 22 – Náhled, nátisk – jak probíhá kontrola tiskových dat; pojmy náhled, nátisk, certifikovaný digitální nátisk · Měkké knižní vazby – dělení, využití, zhotovení vazby V1 a V2</title>
+<meta name="description" content="Příprava k ústní zkoušce, obor reprodukční grafik: kontrola tiskových dat (příjem dat, preflight, korektury, imprimatur), náhled, tištěný náhled, nátisk a jeho druhy, certifikovaný digitální nátisk (Fogra Media Wedge, spektrofotometr, ISO 12647-7); měkké knižní vazby V1–V4 – dělení, využití, zhotovení vazby V1 a V2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f4; --surface:#ffffff; --surface2:#f0f0ec; --ink:#1b1c1f; --muted:#5d6068; --line:#dcdcd6;
+  --c:#00a3e0; --c-soft:#e3f5fc; --c-ink:#006e98;
+  --m:#e6007e; --m-soft:#fde6f2; --m-ink:#a8005c;
+  --y:#f2c500; --y-soft:#fff8d6; --y-ink:#806600;
+  --k:#1b1c1f; --k-soft:#ececea; --k-ink:#1b1c1f;
+  --ok:#1f8a4c; --bad:#c62828;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+    --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+    --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+  --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+  --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block;border-radius:10px;margin:0 auto}
+figure.pic img{max-height:420px;width:auto}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.45rem,4vw,2rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .9em}
+ul{padding-left:1.2em;margin:.3em 0 1em} li{margin:.2em 0}
+b,strong{font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+
+/* registrační proužek */
+.cmyk-bar{height:6px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,#1b1c1f 75%)}
+
+/* hero */
+header.hero{padding:34px 0 26px;background:var(--surface);border-bottom:1px solid var(--line)}
+.back{display:inline-block;font-size:.9rem;color:var(--muted);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+.badge{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--bg);padding:4px 10px;border-radius:99px}
+.hero h1{font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .3em}
+.hero h1 .sep{color:var(--m)}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:720px;margin:0}
+.reg{display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px}
+
+/* nav */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none}
+nav.toc .wrap::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line)}
+nav.toc a.active{background:var(--k);color:var(--bg);border-color:var(--k)}
+
+section{padding:44px 0 10px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.dot{width:16px;height:16px;border-radius:50%;flex:0 0 auto}
+.dot.c{background:var(--c)} .dot.m{background:var(--m)} .dot.y{background:var(--y)} .dot.k{background:var(--k)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);margin:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.grid2>.card,.grid3>.card{margin:0}
+
+.oneliner{border-left:6px solid var(--k);background:var(--surface);padding:14px 18px;border-radius:0 12px 12px 0;font-size:1.05rem;margin:14px 0;box-shadow:var(--shadow)}
+.oneliner .lbl{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.oneliner.c{border-color:var(--c)} .oneliner.m{border-color:var(--m)} .oneliner.y{border-color:var(--y)} .oneliner.k{border-color:var(--k)}
+
+.tip,.warn,.say{border-radius:12px;padding:12px 16px;margin:14px 0;font-size:.97rem}
+.tip{background:var(--c-soft)} .warn{background:var(--m-soft)} .say{background:var(--y-soft)}
+.tip b.t,.warn b.t,.say b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.tip b.t{color:var(--c-ink)} .warn b.t{color:var(--m-ink)} .say b.t{color:var(--y-ink)}
+
+figure{margin:14px 0}
+figure.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:6px;padding:0 4px}
+figure.pic figcaption{color:#5d6068}
+.svgfig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.svgfig svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tablewrap table{min-width:640px}
+
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+details.qa summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;position:relative;padding-right:40px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";position:absolute;right:16px;top:9px;font-size:1.3rem;color:var(--muted)}
+details.qa[open] summary::after{content:"–"}
+details.qa .ans{padding:0 16px 14px;color:var(--ink)}
+
+/* MYŠLENKOVÁ MAPA */
+.mm-tools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+button.btn{font:inherit;font-weight:600;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:7px 14px;cursor:pointer}
+button.btn:hover{border-color:var(--ink)}
+.mindmap{display:grid;grid-template-columns:1fr 240px 1fr;grid-template-rows:auto auto;gap:18px 34px;align-items:start;position:relative}
+.mm-center{grid-column:2;grid-row:1 / span 2;align-self:center;text-align:center;background:var(--k);color:var(--bg);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:26px;position:relative;z-index:2}
+.mm-center .n{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.mm-center .t{font-weight:800;font-size:1.12rem;line-height:1.25;margin:6px 0}
+.mm-center .s{font-size:.8rem;opacity:.85}
+.mm-branch{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 14px 12px;position:relative;box-shadow:var(--shadow)}
+.mm-branch.c{border-color:var(--c)} .mm-branch.m{border-color:var(--m)} .mm-branch.y{border-color:var(--y)} .mm-branch.k{border-color:var(--k)}
+.mm-branch::after{content:"";position:absolute;top:50%;width:34px;height:3px}
+.mm-branch.left::after{right:-36px} .mm-branch.right::after{left:-36px}
+.mm-branch.c::after{background:var(--c)} .mm-branch.m::after{background:var(--m)} .mm-branch.y::after{background:var(--y)} .mm-branch.k::after{background:var(--k)}
+.mm-branch h4{display:flex;align-items:center;gap:8px;font-size:1.02rem;margin:0 0 10px}
+.mm-branch h4 .num{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;color:#fff;flex:0 0 auto}
+.mm-branch.c .num{background:var(--c)} .mm-branch.m .num{background:var(--m)} .mm-branch.y .num{background:var(--y);color:#1b1c1f} .mm-branch.k .num{background:#1b1c1f}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:.85rem;font-weight:600;border-radius:99px;padding:5px 11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;text-align:left}
+.mm-branch.c .chip[aria-expanded="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.mm-branch.m .chip[aria-expanded="true"]{background:var(--m);color:#fff;border-color:var(--m)}
+.mm-branch.y .chip[aria-expanded="true"]{background:var(--y);color:#1b1c1f;border-color:var(--y)}
+.mm-branch.k .chip[aria-expanded="true"]{background:#1b1c1f;color:#fff;border-color:#1b1c1f}
+.hint{font-size:.9rem;margin-top:10px;padding:9px 11px;border-radius:10px;background:var(--surface2);display:none}
+.hint.show{display:block}
+.hint b{display:block;margin-bottom:2px}
+.mm-branch .goto{display:inline-block;margin-top:10px;font-size:.84rem;font-weight:600;color:var(--muted)}
+@media (max-width:860px){
+  .mindmap{grid-template-columns:1fr;gap:14px;padding-left:18px}
+  .mindmap::before{content:"";position:absolute;left:4px;top:40px;bottom:30px;width:3px;background:linear-gradient(var(--k),var(--c),var(--m),var(--y),var(--k));border-radius:3px}
+  .mm-center{grid-column:1;grid-row:auto;border-radius:18px;aspect-ratio:auto;padding:18px}
+  .mm-branch.left::after,.mm-branch.right::after{left:-16px;right:auto;width:14px}
+}
+
+/* cesta zakázky */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.step{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--k);border-radius:12px;padding:10px 12px;position:relative}
+.step .no{font-size:.72rem;font-weight:800;color:var(--muted)}
+.step .nm{font-weight:800;font-size:1rem}
+.step .ds{font-size:.82rem;color:var(--muted);line-height:1.35}
+.step.c{border-top-color:var(--c)} .step.m{border-top-color:var(--m)} .step.y{border-top-color:var(--y)} .step.k{border-top-color:var(--k)}
+.mnemo{font-size:1.15rem;font-weight:700;background:var(--surface);border:2px dashed var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+.mnemo span.L{font-size:1.4rem;font-weight:800}
+
+/* timeline potítko */
+.timeline{list-style:none;padding:0;margin:10px 0}
+.timeline li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline .tm{font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;margin:6px 0 2px}
+.bar i{display:block;height:100%}
+
+/* checklist */
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--m);flex:0 0 auto}
+
+/* kvíz */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.q .qt{font-weight:700;margin-bottom:10px}
+.q .opts{display:grid;gap:7px}
+.q button.o{font:inherit;text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.q button.o.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.q button.o.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.q .fb{display:none;margin-top:10px;font-size:.93rem}
+.q.done .fb{display:block}
+.score{font-weight:800;font-size:1.1rem}
+
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);margin:2px 2px 2px 0}
+.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+audio{width:100%;margin-top:8px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:.86rem}
+.theme-toggle{position:fixed;right:14px;bottom:14px;z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow)}
+@media print{nav.toc,.theme-toggle,.mm-tools{display:none} .hint{display:block} details.qa .ans{display:block}}
+
+/* ===== doplňky pro téma 2 ===== */
+.fab-map{position:fixed;left:14px;bottom:14px;z-index:30;display:none;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.9rem;border:0;border-radius:99px;padding:11px 16px 11px 13px;background:var(--m);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fab-map.show{display:inline-flex}
+.fab-map .ar{font-size:1.15rem;line-height:1}
+.ret{display:inline-block;margin:6px 0 0;font-size:.85rem;font-weight:600;color:var(--m-ink);text-decoration:none}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.calc .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.calc .st:last-child{border-bottom:0}
+.calc .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.calc .res{font-weight:800;background:var(--y-soft);padding:2px 8px;border-radius:6px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;background:var(--surface2);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.sim-ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.sim-ctrl button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;cursor:pointer}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.sheet .h{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sheet .row{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:.82rem}
+.sheet .row .lb{width:30px;color:var(--muted);font-weight:700}
+.sheet .pg{flex:1;display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.sheet .pg span{flex:1;text-align:center;font-weight:800;padding:5px 0}
+.sheet .pg span:first-child{border-right:1.5px dashed var(--m)}
+.sheet .sum{font-size:.75rem;color:var(--muted);margin-top:4px}
+.inline-in{font:inherit;font-weight:700;width:90px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+/* test psaním */
+.wt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.wt .qt{font-weight:800;font-size:1.05rem;margin-bottom:4px}
+.wt .qh{font-size:.88rem;color:var(--muted);margin-bottom:10px}
+.wt textarea{width:100%;min-height:150px;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.wt textarea:focus{outline:none;border-color:var(--m)}
+.wt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wt .acts .wc{font-size:.82rem;color:var(--muted);margin-left:auto}
+button.btn.pri{background:var(--m);border-color:var(--m);color:#fff}
+.wt .out{display:none;margin-top:14px}
+.wt .out.show{display:block}
+.meter{height:12px;border-radius:99px;background:var(--surface2);overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--m));border-radius:99px;transition:width .5s}
+.verdict{font-weight:800;font-size:1.02rem}
+.fbbox{border-radius:12px;padding:10px 14px;margin:10px 0}
+.fbbox h4{margin:0 0 6px;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.fbbox ul{margin:0;padding-left:1.1em}
+.fbbox li{margin:.3em 0;font-size:.94rem}
+.fb-ok{background:color-mix(in srgb,var(--ok) 12%,transparent)} .fb-ok h4{color:var(--ok)}
+.fb-miss{background:var(--y-soft)} .fb-miss h4{color:var(--y-ink)}
+.fb-err{background:var(--m-soft)} .fb-err h4{color:var(--m-ink)}
+.star{color:var(--m);font-weight:800}
+.model{display:none;border-left:5px solid var(--c);background:var(--c-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:10px;font-size:.96rem}
+.model.show{display:block}
+.model b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--c-ink);margin-bottom:4px}
+.svgfig text{font-family:Inter,system-ui,sans-serif}
+.legend-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--muted);margin-top:6px}
+@media print{.fab-map{display:none!important}}
+
+.svgfig.wide{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){.svgfig.wide svg{min-width:640px}.svgfig.wide::after{content:"↔ obrázek posuň do strany";display:block;font-size:.78rem;color:var(--muted);margin-top:4px;position:sticky;left:0}}
+
+
+.check li{flex-wrap:wrap}.check li label{flex:1 1 220px}
+.svp-go{margin-left:auto;align-self:center;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--m-ink);text-decoration:none;padding:2px 0 2px 30px}
+/* ===== doplňky pro téma 6 ===== */
+.ctrl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 12px}
+.ctrl label{font-size:.9rem;font-weight:600}
+.ctrl input[type=range]{flex:1 1 200px;accent-color:var(--m)}
+.ctrl output{font-weight:800;min-width:70px}
+canvas.demo{width:100%;height:auto;display:block;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.bits{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.04em}
+.bits i{font-style:normal;display:inline-block;min-width:1.05em;text-align:center;border-radius:4px;margin:1px}
+.bits i.b1{background:#1b1c1f;color:#fff}.bits i.b0{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.pxgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;max-width:260px;margin:6px auto}
+.pxgrid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;font-weight:700;border:1px solid #c9ccd1}
+.steps-bar{display:flex;height:46px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.steps-bar i{flex:1;display:block}
+.big{font-size:1.5rem;font-weight:800}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.vs{grid-template-columns:1fr}}
+.pro{color:var(--ok);font-weight:700}.con{color:var(--bad);font-weight:700}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.15)}
+.calc,.card{overflow-wrap:anywhere}
+@media (max-width:560px){.eq{white-space:normal}}
+.angle-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.angle-row .a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
+.angle-row .a b{display:block;font-size:1.25rem}
+.angle-row svg{width:56px;height:56px;display:block;margin:0 auto 4px}
+@media (max-width:420px){.angle-row{grid-template-columns:repeat(2,1fr)}}
+/* ===== doplňky pro téma 7 ===== */
+.photo-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.photo-strip figure{margin:0}
+.photo-strip img{aspect-ratio:4/3;object-fit:cover;width:100%;max-height:none}
+@media (max-width:860px){.photo-strip{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
+figure.pic img{max-height:340px}
+.game{background:var(--surface);border:2px dashed var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}
+.game-h{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.og-done{margin:0 0 10px;padding-left:1.6em;display:grid;gap:4px}
+.og-done li{font-weight:600;font-size:.92rem;padding:4px 10px;border-radius:8px;background:var(--surface2);border-left:5px solid var(--k)}
+.og-done li.c{border-left-color:var(--c)} .og-done li.m{border-left-color:var(--m)} .og-done li.k{border-left-color:#1b1c1f}
+.og-pool{display:flex;flex-wrap:wrap;gap:8px}
+.og-card{font:inherit;font-weight:600;font-size:.9rem;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.og-card:hover{border-color:var(--ink)}
+.shake{animation:shake .4s;background:#c62828!important;color:#fff!important;border-color:#c62828!important}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sg-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.sg-t{font-weight:600;font-size:.95rem}
+.sg-b{display:flex;gap:5px;flex-wrap:wrap}
+.sg-b button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.sg-b button.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.sg-b button.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.sg-f{grid-column:1 / -1;display:none}
+.sg-row.done .sg-f{display:block}
+@media (max-width:560px){.sg-row{grid-template-columns:1fr}}
+#ppiOut .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+#ppiOut .st:last-child{border-bottom:0}
+#ppiOut .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+h4{font-size:1.02rem;margin-top:1.3em}
+/* ===== doplňky pro téma 8 ===== */
+select.inline-in{width:auto}
+.svgfig svg circle[role=button]:focus{outline:none;stroke:#888;stroke-width:3}
+#sepSvg,#regSvg{max-height:360px}
+.castStep:focus{outline:none}
+.mir{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0;min-height:52px}
+.mir span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:46px;border-radius:4px;font:700 1.5rem/1 Georgia,serif}
+.mir:not(.print) span{background:#8fb8a3;color:#5b3d12;border:1px solid #3f6b55}
+.mir:not(.print) span i{font-style:normal;display:inline-block;transform:scaleX(-1)}
+.mir.print span{background:#fff;color:#1b1c1f;border:1px dashed var(--line);width:28px}
+.timeline.evo li{grid-template-columns:96px 1fr}
+@media (max-width:480px){.timeline.evo li{grid-template-columns:1fr;gap:2px}}
+#fpSvg [data-p]{transition:opacity .3s}
+
+/* ===== doplňky pro téma 15 ===== */
+figure.pic>div>svg,figure.pic>div{display:block;width:100%}
+figure.pic svg{width:100%;height:auto;display:block;max-height:340px}
+#obrStroj svg{max-height:none}
+@media (max-width:700px){figure.svgfig.wide #obrStroj svg{min-width:560px}}
+figure.pic.svgfig{background:#fff}
+.pisemka{border:2px solid #1f8a4c;background:color-mix(in srgb,#1f8a4c 9%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.pisemka .stitek{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1f8a4c;margin-bottom:4px}
+:root[data-theme="dark"] .pisemka .stitek{color:#5fd38d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pisemka .stitek{color:#5fd38d}}
+.pro{color:var(--ok)} .con{color:var(--bad)}
+.sim-ctrl{justify-content:center}
+h4[id]{margin-top:1.2em;font-size:1.02rem}
+.am-in{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.am-in label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700;color:var(--muted);gap:4px}
+@media(max-width:600px){.am-in{grid-template-columns:1fr}}
+.tablewrap[style] table{min-width:var(--mw)}
+
+/* ===== doplňky pro téma 16 ===== */
+/* krokovač */
+.stepper{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0;box-shadow:var(--shadow)}
+.sp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sp-g{padding:2px 9px;border-radius:99px;background:var(--surface2)}
+.sp-g.blok{background:var(--c-soft);color:var(--c-ink)}.sp-g.desky{background:var(--y-soft);color:var(--y-ink)}.sp-g.spojeni{background:var(--m-soft);color:var(--m-ink)}
+.sp-stage{background:#fff;border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px;touch-action:pan-y}
+.sp-stage svg{display:block;width:100%;height:auto;max-height:340px}
+.sp-stage svg text{font-family:Inter,system-ui,sans-serif}
+.sp-t{font-size:1.15rem;margin:.2em 0 .3em}
+.sp-d{min-height:4.8em}
+.sp-nav{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sp-nav .btn:disabled{opacity:.4;cursor:default}
+.sp-dots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;flex:1 1 140px}
+.sp-dots button{width:12px;height:12px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
+.sp-dots button.on{background:var(--m);transform:scale(1.25)}
+.sp-all{margin-top:12px;font-size:.92rem}
+.sp-all summary{cursor:pointer;font-weight:700;color:var(--muted)}
+.sp-all li{margin:.35em 0}
+.sim-ctrl button{margin:0}
+#ptSvg svg,#obSvg svg{display:block;width:100%;height:auto}
+@media (max-width:700px){#ptSvg svg{min-width:560px}}
+.form label span{font-weight:600;color:var(--ink)}
+@media print{.sp-nav,.sp-dots{display:none}.sp-all{display:block}}
+.sp-g:empty{display:none}
+@media (max-width:560px){.sp-dots{order:-1;flex-basis:100%;margin-bottom:6px}}
+.mixbox svg{display:block;width:100%;height:auto;border-radius:10px}
+#mixAddBtns button.on,#mixSubBtns button.on{background:var(--bc);border-color:var(--bc);color:#fff}
+#mixSubBtns button.on[data-k="Y"],#mixAddBtns button.on[data-k="G"]{color:#1b1c1f}
+.sim-ctrl{justify-content:center}
+.labout{display:flex;gap:12px;align-items:center;margin-top:6px}
+.labsw{flex:0 0 72px;height:72px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+#sepSvg svg{display:block;margin:0 auto;width:100%;max-width:420px;height:auto}
+.ctrl label{min-width:150px}
+
+/* ===== doplňky pro téma 17 ===== */
+.sg-b button{white-space:normal;line-height:1.25}
+.game .sg-t{font-size:.98rem}
+#drGame .sg-t span{display:inline-block;margin-top:4px;color:var(--ink)}
+.ctrl label{min-width:150px}
+/* ===== doplňky pro téma 18 ===== */
+.soon{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:99px;background:#e5e7eb;color:#4b5563;border:1px solid #d1d5db;vertical-align:1px;white-space:nowrap}
+details.qa summary .soon{margin-left:6px}
+.og-done li.m{border-left-color:var(--m)}
+.flow .step .nm{font-size:.95rem}
+figure.pic img{max-height:560px;width:auto}
+.galrow{margin:10px 0;border-left:6px solid var(--line);padding-left:10px}
+.galrow.c{border-color:var(--c)}.galrow.m{border-color:var(--m)}.galrow.y{border-color:var(--y)}.galrow.k{border-color:#1b1c1f}.galrow.p{border-color:#0f766e}
+.galh{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.tile{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center}
+.tile img{height:110px;width:100%;object-fit:contain;border-radius:6px}
+.tile figcaption{font-size:.78rem;color:#3f434a;margin-top:4px;line-height:1.25}
+#zarGame .sg-t{display:flex;align-items:center}
+.top3{background:#1d1d24;color:#fff;border-radius:14px;padding:12px 16px;margin:12px 0}
+.top3 h4{margin:.1em 0 .5em;color:var(--y);font-size:1.1em}
+.top3 ol{margin:0;padding-left:1.3em}
+.top3 b{color:#fff}
+#tpStage svg{max-height:300px}
+/* ===== doplňky pro téma 20 ===== */
+#varSvg svg,#zonaSvg svg,#fxStage svg{display:block;width:100%;height:auto}
+#fxStage svg{max-height:300px}
+.uhk{border:2px solid #00a3e0;background:color-mix(in srgb,#00a3e0 7%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0}
+.uhk-l{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#006e98;margin-bottom:4px}
+.uhk .pic img{max-height:none;width:100%}
+.uhk-src{font-size:.75rem;color:var(--muted);margin:6px 0 0}
+/* ===== doplňky pro téma 21 a 22 ===== */
+#merSvg svg,#krStage svg{display:block;width:100%;height:auto}
+#krStage svg{max-height:320px}
+#merSvg{max-width:620px;margin:0 auto}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.flow .step .no{font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="cmyk-bar"></div>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../">← zpět na rozcestník</a><br>
+    <span class="badge">Ústní zkouška · Téma č. 22</span>
+    <h1>Náhled, nátisk – jak probíhá kontrola tiskových dat; pojmy náhled, nátisk, certifikovaný digitální nátisk <span class="sep">/</span> Měkké knižní vazby – dělení, využití, zhotovení vazby V1 a V2</h1>
+    <p class="lead">Všechno, co potřebuješ, abys u zkoušky 15 minut mluvil/a v souvislostech a ne v heslech. Nejdřív si přečti, o čem otázka je, pak si projdi myšlenkovou mapu, potom souhrn a nakonec se vyzkoušej.</p>
+    <a class="easy-link" href="jednoduse.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:#e6007e;color:#fff;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:12px;font-size:1.02rem">⚡ Jednoduše: jen to hlavní (obrázky, hesla, samozkoušení)</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Obsah">
+  <div class="wrap">
+    <a href="jednoduse.html">⚡ Jednoduše</a>
+    <a href="#potitko">Jak na potítko</a>
+    <a href="#mapa">Myšlenková mapa</a>
+    <a href="#cesta">Cesta zakázky</a>
+    <a href="#kontrola">Kontrola dat</a>
+    <a href="#pojmy">Náhled a nátisk</a>
+    <a href="#mekke">Dělení a využití</a>
+    <a href="#vyroba">Výroba V1 a V2</a>
+    <a href="#svp">Co musím umět</a>
+    <a href="#test">Test psaním</a>
+    <a href="#kviz">Kvíz</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ POTÍTKO ============ -->
+<section id="potitko">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Než začneš</span></div>
+  <h2>Jak o otázce přemýšlet na potítku</h2>
+  <p>Otázka má dvě části a spojuje je <b>jedna zakázka</b> – třeba katalog. Než se katalog vytiskne, musí se <b>zkontrolovat tisková data</b>: tiskárna data přijme, projde je <b>preflightem</b>, zákazník schválí korektury a pak se výsledek ukazuje na <b>náhledu</b> (na monitoru) a na <b>nátisku</b> (na papíře). Nejpřesnější je <b>certifikovaný digitální nátisk</b> – jeho barvy někdo <b>změřil</b> a potvrdil, že odpovídají normě. Až je vše schválené, katalog se vytiskne a <b>sváže</b>. Tenký katalog dostane <b>vazbu V1</b> (sešitou drátem), silný <b>vazbu V2</b> (lepenou).</p>
+  <p>Začni tím, <b>proč se data kontrolují</b> a <b>jak kontrola probíhá</b> – krok za krokem. Pak vysvětli tři pojmy: <b>náhled</b> = vidím na monitoru, <b>nátisk</b> = držím v ruce zkušební výtisk, <b>certifikovaný digitální nátisk</b> = nátisk, který je změřený a má štítek. Ve druhé části řekni, co je <b>měkká vazba</b>, jak se měkké vazby <b>dělí</b> (V1–V4) a <b>k čemu se používají</b>. Nakonec popiš <b>výrobu V1 a V2</b> v pořadí, jak jdou operace za sebou.</p>
+  <div class="tip"><b class="t">Část otázky už znáš</b>Kontrolu dat a druhy nátisku máš v <a href="../tema-05-archova-montaz/#kontrola">tématu 5</a>, náhled na monitoru a ověřený nátisk v <a href="../tema-10-color-management/#a-nahled">tématu 10</a>, preflight v <a href="../tema-14-pdf-pro-tisk/#a9">tématu 14</a>, korektury a imprimatur v <a href="../tema-07-polygrafie-a-dokoncovani/#korektury">tématu 7</a>, pravidla V1 a V2 v <a href="../tema-03-dtp-studio-a-knizni-vazba/#v1">tématu 3</a> a vazby časopisů v <a href="../tema-19-casopis/#v4">tématu 19</a>. Tady najdeš <b>krátká shrnutí a prokliky</b>. <b>Nové</b> je hlavně: <a href="#k2">celý postup kontroly</a>, <a href="#n1c">softproof – vzdálený náhled</a>, <a href="#n1b">tištěný náhled</a>, <a href="#n4">certifikovaný digitální nátisk</a>, <a href="#d2">dělení měkkých vazeb</a> a <a href="#z2">postup výroby V1</a> a <a href="#z4">V2</a> s animací.</div>
+
+  <div class="oneliner k"><span class="lbl">Tvoje úvodní věta</span>„Než se zakázka vytiskne, musí se <b>zkontrolovat tisková data</b>, protože chyba na monitoru stojí pár minut, ale chyba ve vytištěném nákladu celou zakázku. K tomu slouží <b>náhled</b> – kontrola na obrazovce – a <b>nátisk</b> – zkušební výtisk na papíře. Nejspolehlivější je <b>certifikovaný digitální nátisk</b>, jehož barvy jsou změřené podle normy. Schválená zakázka se pak vytiskne a sváže, u brožur nejčastěji <b>měkkou vazbou V1 – sešitovou</b>, nebo <b>V2 – lepenou</b>.“</div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Co si načrtnout na papír (5 minut)</h3>
+      <ol>
+        <li><b>Kontrola dat:</b> příjem → preflight → korektury → náhled → nátisk → imprimatur → CtP → tisk.</li>
+        <li><b>Pojmy:</b> náhled = monitor (softproof, i na dálku) · nátisk = papír · certifikovaný = změřený proužek + štítek (ISO 12647-7).</li>
+        <li><b>Dělení:</b> V1 sešitová · V2 lepená · V3 bloková · V4 šitá. Blok + kartonová obálka.</li>
+        <li><b>Výroba:</b> V1 = do sebe, 1 rýha, skobky, ořez. V2 = na sebe, fréza, lepidlo, 4 rýhy, ořez.</li>
+      </ol>
+      <p class="muted small">Náčrtek je tvůj tahák: když se zasekneš, podíváš se na něj a pokračuješ dál.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Rozvrh 15 minut mluvení</h3>
+      <div class="bar" aria-hidden="true"><i style="flex:1;background:#888"></i><i style="flex:3;background:var(--c)"></i><i style="flex:4;background:var(--m)"></i><i style="flex:3;background:var(--y)"></i><i style="flex:3;background:#1b1c1f"></i><i style="flex:1;background:#888"></i></div>
+      <ul class="timeline">
+        <li><span class="tm">0–1</span><span>Úvod: proč se data kontrolují</span></li>
+        <li><span class="tm">1–4</span><span><b>Kontrola dat</b> (C): postup, příjem dat, preflight, korektury, imprimatur</span></li>
+        <li><span class="tm">4–8</span><span><b>Pojmy</b> (M): náhled, tištěný náhled, nátisk a jeho druhy, certifikovaný nátisk</span></li>
+        <li><span class="tm">8–11</span><span><b>Měkké vazby</b> (Y): části, dělení V1–V4, využití</span></li>
+        <li><span class="tm">11–14</span><span><b>Výroba V1 a V2</b> (K): snášení, postup, stroje, obálka</span></li>
+        <li><span class="tm">14–15</span><span>Závěr: V1 × V2 – kdy kterou vazbu zvolím</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA ============ -->
+<section id="mapa">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">1 · Myšlenková mapa</span></div>
+  <h2>Mapa otázky ve čtyřech barvách CMYK</h2>
+  <p>Každá větev má jednu tiskovou barvu a <b>mluv v pořadí C → M → Y → K</b>, stejně jako se barvy tisknou. Klepni na heslo a uvidíš, co k němu říct. Když je vybrané jedno heslo, odkaz pod větví tě pošle přímo na jeho podnadpis v souhrnu.</p>
+  <div class="mm-tools">
+    <button class="btn" id="mmOpen">Rozbalit všechna hesla</button>
+    <button class="btn" id="mmClose">Sbalit</button>
+  </div>
+  <div class="mindmap" id="mindmap"></div>
+</section>
+
+<!-- ============ CESTA ============ -->
+<section id="cesta">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Červená nit otázky</span></div>
+  <h2>Cesta zakázky: od kontroly dat k hotové brožuře</h2>
+  <figure class="pic"><div data-img="cesta"></div><figcaption>Data se zkontrolují, zákazník schválí náhled a nátisk, zakázka se vytiskne a sváže měkkou vazbou.</figcaption></figure>
+  <p>Firma si objedná dva tiskové výrobky: <b>katalog o 32 stranách</b> a <b>ročenku o 240 stranách</b>. Grafik pošle tiskové PDF. V tiskárně se data <b>zkontrolují</b> (preflight), zákazník schválí opravy a <b>náhled</b> na monitoru. Protože jde o barevné fotky výrobků, tiskárna udělá i <b>certifikovaný digitální nátisk</b>. Zákazník ho podepíše a podle něj se tiskne. Katalog je tenký – sváže se <b>sešitovou vazbou V1</b>. Ročenka je silná – dostane <b>lepenou vazbu V2</b> s potištěným hřbetem.</p>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Krok</th><th>Co se děje</th><th>Kdo</th></tr>
+    <tr><td>kontrola dat</td><td>příjem dat, preflight, korektury</td><td>DTP operátor, grafik, zákazník</td></tr>
+    <tr><td><b>náhled</b></td><td>kontrola na kalibrovaném monitoru nebo kontrolní výtisk</td><td>zákazník, grafik</td></tr>
+    <tr><td><b>nátisk</b></td><td>zkušební výtisk – barvy; zákazník ho podepíše</td><td>tiskárna → zákazník</td></tr>
+    <tr><td>tisk</td><td>tiskař tiskne podle podepsaného nátisku</td><td>tiskař</td></tr>
+    <tr><td><b>vazba</b></td><td>katalog V1 (sešitová), ročenka V2 (lepená)</td><td>knihárna</td></tr>
+  </table></div>
+</section>
+
+<!-- ============ C: KONTROLA DAT ============ -->
+<section id="kontrola">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">2 · Souhrn · větev C</span></div>
+  <h2>Náhled, nátisk – jak probíhá kontrola tiskových dat</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Data se kontrolují <b>před výrobou tiskových forem</b> – chyba na monitoru stojí minuty, chyba ve vytištěném nákladu celou zakázku.</li>
+      <li>Postup: <b>příjem dat → preflight → korektury a imprimatur → náhled → nátisk → schválení</b> → archová montáž, RIP, CtP → kontrola při tisku.</li>
+      <li><b>Náhled a nátisk</b> slouží zadavateli (zákazníkovi) i zpracovateli (tiskárně) ke kontrole dat ještě <b>před produkčním tiskem</b>.</li>
+    </ol>
+  </div>
+
+  <h3 id="k1">Proč se tisková data kontrolují</h3>
+  <figure class="pic"><div data-img="cenaChyby"></div></figure>
+  <ul>
+    <li>Každá chyba, která projde až do tisku, se <b>vytiskne v celém nákladu</b> – tisíce kusů do sběru.</li>
+    <li>Čím <b>dřív</b> chybu najdu, tím je oprava <b>levnější a rychlejší</b>: v datech ji opraví grafik za pár minut, po výrobě desek se musí desky osvítit znovu, po tisku se tiskne celá zakázka znovu.</li>
+    <li>Kontroluje se <b>obsah</b> (texty, obrázky, pořadí stran) i <b>technická stránka</b> (barvy, rozlišení, písma, spadávka) a nakonec <b>barevnost</b>.</li>
+  </ul>
+
+  <h3 id="k2">Kontrola tiskových dat krok za krokem</h3>
+  <div class="flow">
+    <div class="step c"><div class="no">1</div><div class="nm">Příjem dat</div><div class="ds">nosič, FTP, e-mail; skenování předloh</div></div>
+    <div class="step m"><div class="no">2</div><div class="nm">Preflight</div><div class="ds">kontrola tiskového PDF</div></div>
+    <div class="step y"><div class="no">3</div><div class="nm">Korektury</div><div class="ds">opravy textu a obrázků</div></div>
+    <div class="step k"><div class="no">4</div><div class="nm">Náhled</div><div class="ds">monitor, kontrolní výtisk</div></div>
+    <div class="step c"><div class="no">5</div><div class="nm">Nátisk</div><div class="ds">zkušební výtisk – barvy</div></div>
+    <div class="step m"><div class="no">6</div><div class="nm">Imprimatur</div><div class="ds">zákazník podepíše „tiskněte“</div></div>
+    <div class="step y"><div class="no">7</div><div class="nm">Montáž, RIP, CtP</div><div class="ds">mezioperační kontrola, výroba desek</div></div>
+    <div class="step k"><div class="no">8</div><div class="nm">Kontrola při tisku</div><div class="ds">škála, denzitometr, podle nátisku</div></div>
+  </div>
+  <p>Kroky 1 a 2 kontrolují, jestli jsou data <b>technicky v pořádku</b>. Kroky 3 až 6 ukazují zákazníkovi, <b>jak bude výrobek vypadat</b>, a zákazník ho <b>schválí</b>. Teprve potom se vyrábějí tiskové desky a tiskne se. Pořadí náhledu a korektur se v praxi může prolínat – korektury se dělají právě na náhledu (v PDF).</p>
+  <p class="small">Archová montáž a RIP: <a href="../tema-05-archova-montaz/#montaz">téma 5</a> · CtP: <a href="../tema-11-ctf-ctp-ctpr-cts/">téma 11</a> · celá cesta zakázky prepressem: <a href="../tema-07-polygrafie-a-dokoncovani/#prepress">téma 7</a>.</p>
+
+  <h3 id="k3">Příjem a kontrola dat</h3>
+  <figure class="pic"><div data-img="prijem"></div></figure>
+  <ul>
+    <li>Podklady přicházejí v <b>digitální podobě</b> na datových nosičích nebo <b>vzdáleným přenosem</b> – nahrají se na <b>FTP server</b> nebo přes úložiště.</li>
+    <li>Když zákazník dodá <b>analogovou předlohu</b> (fotku, kresbu), musí se <b>naskenovat</b> v potřebné kvalitě – <b>300 dpi</b>.</li>
+    <li>Nejčastější formáty: obrázky <b>JPEG, TIFF</b>, text <b>DOC</b>. Pro tisk tiskárna nejraději přijímá <b>tiskové PDF</b>.</li>
+    <li>Hned při příjmu se zkontroluje, jestli dorazilo <b>všechno</b>: všechny strany, obrázky, písma a objednávka (formát, náklad, papír, vazba).</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Příjem a kontrola dat (4 body):</b> podklady se přijímají v digitální podobě na datových nosičích, případně vzdáleným přenosem a uložením na <b>FTP server</b>. Analogové obrazové předlohy se musí naskenovat v kvalitě <b>300 dpi</b>. Formáty dat: obrazová data <b>JPEG, TIFF</b>, textová data <b>DOC</b>. Stejný úkol u vizitky: <a href="../tema-18-akcidencni-tiskovina/#p1">téma 18</a>.</div>
+
+  <h3 id="k4">Preflight – předtisková kontrola PDF</h3>
+  <figure class="pic"><div data-img="preflight"></div></figure>
+  <p><b>Krátké shrnutí</b> – podrobně je preflight v <a href="../tema-14-pdf-pro-tisk/#a9">tématu 14</a> a <a href="../tema-05-archova-montaz/#kontrola">tématu 5</a>.</p>
+  <ul>
+    <li><b>Preflight</b> (z angličtiny „kontrola před letem“) = kontrola tiskových dat <b>před osvitem</b>. Jako pilot před startem projde seznam kontrol, tak DTP operátor projde PDF.</li>
+    <li>Kontroluje se: barvy v <b>CMYK</b> s ICC profilem tisku, <b>přímé barvy</b> (navíc deska), obrázky aspoň <b>300 ppi</b>, <b>vložená písma</b>, <b>spadávka 3 mm</b>, text dost daleko od ořezu, formát stránky, počet stran.</li>
+    <li>Dělá se v <b>Adobe Acrobat Pro</b> (Předtisková kontrola, Náhled výstupu), v <b>InDesignu</b> (panel Předtisková kontrola) nebo automaticky v tiskovém workflow.</li>
+    <li>Chybu opraví grafik v <b>původním souboru</b> (InDesign) a PDF vyexportuje znovu.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>JDF, preflighting (4 body) – část preflighting:</b> preflighting (z angl. „kontrola a příprava pro osvit“) zajišťuje <b>bezchybné dodání souboru PDF</b> nebo originálního dokumentu předtiskové přípravy do tiskárny. Zabrání problémům, které by se mohly objevit později a způsobit <b>zdržení zakázky nebo vyšší náklady</b>. JDF (elektronický zakázkový list): <a href="../tema-07-polygrafie-a-dokoncovani/#jdf">téma 7</a>.</div>
+  <h4 id="k4g">🧪 Vyzkoušej si: projde preflightem?</h4>
+  <div class="game"><div id="pfGame"></div><p class="score small" id="pfScore"></p></div>
+
+  <h3 id="k5">Korektury a imprimatur</h3>
+  <figure class="pic"><div data-img="imprimatur"></div></figure>
+  <p><b>Krátké shrnutí</b> – podrobně v <a href="../tema-07-polygrafie-a-dokoncovani/#korektury">tématu 7</a>.</p>
+  <ul>
+    <li><b>Korektura</b> = oprava chyb. Zákazník vyznačí opravy přímo v PDF (Adobe Acrobat) nebo korekturními značkami na výtisku.</li>
+    <li>Grafik opravy zanese do <b>zdrojového souboru</b> a pošle nové PDF. Kolečko se opakuje, dokud je vše v pořádku.</li>
+    <li><b>Imprimatur</b> (latinsky „ať se tiskne“) = <b>písemné schválení</b> zákazníkem. Od té chvíle za obsah odpovídá zákazník.</li>
+  </ul>
+  <p class="small">Korekturní značky: <a href="../tema-19-casopis/#p5">téma 19</a>.</p>
+
+  <h3 id="k6">Kontrola při tisku</h3>
+  <figure class="pic"><div data-img="skala"></div></figure>
+  <ul>
+    <li>Kontrola nekončí schválením. Tiskař porovnává tiskové archy s <b>podepsaným nátiskem</b>.</li>
+    <li>Na každém tiskovém archu je <b>škála (měrný proužek)</b> po celé šířce na výběhové straně. Měří se <b>denzitometrem</b> (nebo spektrofotometrem). Na <b>soutiskových značkách</b> se kontroluje, jestli barvy sedí na sobě.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Kontrola kvality tisku (2 body):</b> parametry kvality tisku se měří na políčkách <b>měrného proužku (škály)</b> denzitometrem. Proužek je po celé šířce tiskového archu na výběhové straně. Na plných políčkách se měří plošná vyrovnanost, tiskový kontrast, nárůst tiskového bodu a smyk, na soutiskových znaménkách se kontroluje soutisk. Podrobně: <a href="../tema-10-color-management/#b-standard">téma 10</a>.</div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Tisková data se kontrolují dřív, než se vyrobí tiskové desky, protože chyba ve vytištěném nákladu znamená tisk celé zakázky znovu. Nejdřív tiskárna data přijme – na nosiči nebo přes FTP server – a analogové předlohy naskenuje ve 300 dpi. Potom DTP operátor udělá preflight: zkontroluje, jestli jsou barvy v CMYK, obrázky mají 300 ppi, písma jsou vložená a je tam spadávka. Zákazník vyznačí korektury, grafik je opraví. Pak zákazník zkontroluje náhled na monitoru a u barevných zakázek i nátisk. Když souhlasí, podepíše imprimatur. Teprve potom se dělá archová montáž, RIP a osvit desek. Při tisku tiskař porovnává archy s nátiskem a měří škálu denzitometrem.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ M: POJMY ============ -->
+<section id="pojmy">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">2 · Souhrn · větev M</span></div>
+  <h2>Pojmy náhled, nátisk, certifikovaný digitální nátisk</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Náhled</b> = vizuální kontrola tiskových informací <b>na obrazovce</b> (případně kontrolní výtisk). Pro barvy je jen <b>orientační</b>.</li>
+      <li><b>Nátisk</b> = <b>zkušební otisk</b> před tiskem nákladu – stejný papír, stejné barvy, stejná technika. Na rozdíl od náhledu vznikne <b>fyzická kopie</b>.</li>
+      <li><b>Certifikovaný digitální nátisk</b> = digitální nátisk s <b>kontrolním proužkem</b>, který se <b>změří spektrofotometrem</b> podle normy <b>ISO 12647-7</b>. Má štítek s výsledkem a je <b>závazný</b>.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 <span class="L">Náhled</span> = VIDÍM (monitor) · <span class="L">Nátisk</span> = DRŽÍM (papír) · <span class="L">Certifikovaný</span> = ZMĚŘENÝ (proužek + štítek)</div>
+
+  <h3 id="n1">Náhled</h3>
+  <figure class="pic"><div data-img="nahled"></div></figure>
+  <ul>
+    <li><b>Náhled</b> slouží k <b>vizuální kontrole tiskových informací na obrazovce</b>. Zákazník a grafik vidí, jak bude tiskovina vypadat – texty, obrázky, rozmístění, pořadí stran.</li>
+    <li>U většiny programů platí, že co je vidět, to se víceméně vytiskne. U <b>barev</b> ale počítej s tím, že na papíře budou <b>spíš méně zářivé</b>: monitor svítí (RGB), papír světlo jen odráží (CMYK).</li>
+  </ul>
+  <h4 id="n1a">Náhled na monitoru (soft proof)</h4>
+  <ul>
+    <li>Aby náhled barev dával smysl, musí být monitor <b>kalibrovaný</b> (kalibrační sondou) a program musí použít <b>ICC profil tisku</b>.</li>
+    <li>Photoshop: <b>Zobrazení → Nátisk barev</b> (<span class="kbd">Ctrl</span> + <span class="kbd">Y</span>), varování gamutu označí barvy, které se nevytisknou. InDesign a Acrobat: <b>Náhled výstupu</b>, náhled výtažků.</li>
+  </ul>
+  <p class="small">Podrobně – kalibrace a soft proof: <a href="../tema-10-color-management/#a-nahled">téma 10</a> · kalibrační sonda: <a href="../tema-05-archova-montaz/#sonda">téma 5</a>.</p>
+  <h4 id="n1c">Softproof – vzdálený náhled</h4>
+  <figure class="pic"><div data-img="softproof"></div></figure>
+  <ul>
+    <li><b>Softproof</b> (anglicky <i>soft proof</i>, „měkký nátisk“) je <b>náhled na monitoru</b>, který co nejvěrněji <b>napodobí vzhled tisku</b> – barvy, papír, tiskové podmínky. Je to „nátisk bez papíru“.</li>
+    <li><b>Vzdálený softproof (vzdálený náhled)</b>: tiskárna pošle zákazníkovi data přes internet – PDF nebo odkaz na svůj webový portál – a zákazník je <b>zkontroluje a schválí na svém monitoru</b>. Nemusí jezdit do tiskárny a nečeká na poštu.</li>
+    <li>Podmínky: <b>monitor u zákazníka i v tiskárně je kalibrovaný</b> (sondou), program používá <b>ICC profil tisku</b> a monitor stojí ve vhodném světle. Profesionální softproofové systémy mají ověřené monitory podle normy ISO 14861.</li>
+  </ul>
+  <div class="vs">
+    <div class="card"><p class="pro">+ výhody</p><ul><li>rychlé – schválení během pár minut</li><li>levné, bez papíru a dopravy</li><li>zákazník může schvalovat odkudkoli</li></ul></div>
+    <div class="card"><p class="con">− nevýhody</p><ul><li>monitor svítí, papír světlo odráží – nikdy úplně stejné</li><li>nekalibrovaný monitor zákazníka ukáže barvy špatně</li><li>pro závazné barvy je lepší certifikovaný nátisk</li></ul></div>
+  </div>
+  <h4 id="n1b">Tištěný náhled</h4>
+  <figure class="pic"><div data-img="tistNahled"></div></figure>
+  <ul>
+    <li><b>Tištěný (kontrolní) náhled</b> je výtisk na <b>laserové nebo inkoustové tiskárně</b>, ne na tiskovém stroji.</li>
+    <li>Slouží ke kontrole <b>obsahu</b>: překlepy, chybějící obrázky, pořadí stran, vyřazení. <b>Barvy</b> podle něj posuzovat <b>nelze</b>.</li>
+    <li>V DTP studiu na to slouží <b>náhledová tiskárna</b> (<a href="../tema-03-dtp-studio-a-knizni-vazba/#nahledy-ctp">téma 3</a>).</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Náhled (4 body):</b> náhled slouží k <b>vizuální kontrole tiskových informací na obrazovce</b>. U většiny programů se předpokládá, že to, co je vidět, bude víceméně vytištěno. U <b>barev</b> je třeba počítat s tím, že vytištěno bude <b>spíše méně</b>.</div>
+
+  <h3 id="n2">Nátisk</h3>
+  <figure class="pic"><div data-img="natisk"></div></figure>
+  <ul>
+    <li><b>Nátisk</b> (anglicky <i>proof</i>) je <b>zkušební otisk</b> – hlavně obrazových částí – ve více barvách, <b>před tiskem vlastního nákladu</b>.</li>
+    <li>Slouží <b>tiskárně i zákazníkovi</b> k posouzení <b>grafického účinku</b> a u barvotisku k přezkoušení barev z jednotlivých tiskových forem.</li>
+    <li>Podmínky nátisku jsou v <b>ČSN</b> a mají <b>technický i právní význam</b>: nátisk musí být na <b>stejném papíru</b>, <b>stejnými barvami</b>, <b>stejnou technikou</b> tisku a ve stanoveném počtu výtisků. U barvotisku je závazný i postupný soutisk barev.</li>
+    <li>Dnes se nátisk dělá hlavně na <b>nátiskových zařízeních</b> (většinou plotrech), která se dají <b>kalibrovat</b>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Nátisk (5 bodů):</b> nátisk je <b>zkušební otisk tiskové formy</b>, zejména ilustrační, ve více barvách <b>před tiskem vlastního nákladu</b>. Slouží zpracovateli (tiskárně) i zadavateli k posouzení grafického účinku nebo u barvotisku k přezkoušení barev z dílčích forem. Podmínky nátisku jsou v <b>ČSN</b> a mají <b>technický i právní význam</b> – nátisk musí být na stejném papíru, stejnými barvami, stejnou technikou tisku, ve stanoveném počtu výtisků. U barvotisku je závazný i postupný soutisk dílčích barev. Nátisk lze udělat na <b>nátiskových zařízeních</b> (většinou plotrech), která jsou kalibrovatelná.</div>
+  <h4 id="n2a">Druhy nátisku</h4>
+  <figure class="pic"><div data-img="druhy"></div></figure>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th>Druh</th><th>Jak vznikne</th><th>Dnes</th></tr>
+    <tr><td><b>klasický</b> (na tiskovém stroji, „mokrý“)</td><td>z tiskové formy, na stejný papír, stejnými barvami – nejvěrnější</td><td>velmi drahý (desky, seřízení stroje); jen výjimečně, např. v hlubotisku a flexotisku</td></tr>
+    <tr><td><b>analogový</b> (fotochemický)</td><td>z filmových výtažků s práškovými pigmenty – např. <b>Cromalin</b></td><td>skoro se nepoužívá, ale říká se dodnes „udělejte mi kromalin“</td></tr>
+    <tr><td><b>digitální</b></td><td>z PDF na <b>kalibrovaném inkoustovém plotru</b> se správou barev (ICC); napodobí i přímé barvy</td><td>nejčastější – rychlý, levný, dá se udělat <b>před výrobou desek</b></td></tr>
+  </table></div>
+  <p class="small">Druhy nátisku jsou i v <a href="../tema-05-archova-montaz/#kontrola">tématu 5</a>.</p>
+
+  <h3 id="n3">Náhled × nátisk – v čem se liší</h3>
+  <div class="tablewrap" style="--mw:620px"><table>
+    <tr><th></th><th>Náhled</th><th>Nátisk</th><th>Certifikovaný digitální nátisk</th></tr>
+    <tr><td>kde ho vidím</td><td>na monitoru – softproof, i na dálku (nebo kontrolní výtisk)</td><td>zkušební výtisk na papíře</td><td>zkušební výtisk s kontrolním proužkem</td></tr>
+    <tr><td>co kontroluji</td><td>obsah, rozložení, orientačně barvy</td><td>barvy a celkový vzhled</td><td>barvy – ověřené měřením</td></tr>
+    <tr><td>fyzická kopie</td><td>ne (u tištěného náhledu ano, ale ne pro barvy)</td><td><b>ano</b></td><td><b>ano</b></td></tr>
+    <tr><td>závaznost</td><td>nezávazný</td><td>podle dohody</td><td><b>závazný</b> – smluvní vzor barev</td></tr>
+  </table></div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Nástroje kontroly tisku (1 bod):</b> pomocí <b>náhledu a nátisku</b> kontrolují zadavatel i zpracovatel digitální podklady <b>ještě před produkčním tiskem</b>. Při nátisku se na rozdíl od náhledu zhotoví <b>fyzická kopie</b> podkladu.</div>
+  <details class="qa"><summary>➕ Rozšiřující učivo: maketa – podrobně patří k tématu č. 2</summary><div class="ans"><b>Maketa</b> je model tiskoviny (rozměr, počet stran, pořadí, vazba). Neslouží ke kontrole barev. Podrobně: <a href="../tema-02-polygraficka-montaz-a-knihy/#maketa">téma 2</a>.</div></details>
+
+  <h3 id="n4">Certifikovaný digitální nátisk</h3>
+  <figure class="pic"><div data-img="cert"></div></figure>
+  <ul>
+    <li><b>Certifikovaný digitální nátisk</b> je digitální nátisk, u kterého je <b>měřením ověřeno</b>, že barvy odpovídají standardu tisku. Proto se mu říká i <b>ověřený (verifikovaný)</b> nebo <b>smluvní</b> nátisk.</li>
+    <li>Vytiskne se na <b>kalibrované nátiskové tiskárně</b> s RIPem podle <b>standardního profilu tisku</b> (např. FOGRA39 nebo FOGRA51 pro ofset na natíraný papír) a na certifikovaný nátiskový papír.</li>
+    <li>Na okraji je <b>kontrolní proužek</b> – <b>Ugra/Fogra Media Wedge</b> (políčka C, M, Y, K, jejich odstíny a směsi).</li>
+    <li>Proužek se změří <b>spektrofotometrem</b>. Program porovná naměřené barvy se vzorem a spočítá odchylku <b>ΔE</b> (delta E).</li>
+    <li>Když jsou odchylky v toleranci normy <b>ISO 12647-7</b>, dostane nátisk <b>štítek</b> s výsledkem: profil, datum, naměřené hodnoty a „vyhovuje“.</li>
+    <li>Jen takový nátisk je <b>závazný vzor barevnosti</b>: zákazník ho podepíše, tiskař podle něj tiskne a podle něj se posuzují i <b>reklamace</b>.</li>
+  </ul>
+  <div class="warn"><b class="t">Pozor na rozdíl</b>Nátisk, který vypadá hezky, ale <b>nikdo ho nezměřil</b>, není certifikovaný. Bez proužku a štítku je to jen obyčejný nátisk.</div>
+  <div class="tip"><b class="t">Co je ΔE</b>ΔE (delta E) je číslo, které říká, <b>o kolik se změřená barva liší od správné</b>. Čím menší číslo, tím přesnější barva. Rozdíl kolem 1 člověk skoro nepozná, rozdíl 5 a víc už je vidět. Měří se v barevném prostoru <b>CIELAB</b> (<a href="../tema-10-color-management/#a-lab">téma 10</a>).</div>
+  <h4 id="n4m">🧪 Vyzkoušej si: změř nátisk spektrofotometrem</h4>
+  <p class="small">Vyber nátisk a klepni na <b>Změřit proužek</b>. Hranice tolerance je v ukázce zjednodušená.</p>
+  <div class="sim-ctrl" id="merBtns" role="group" aria-label="Který nátisk">
+    <button type="button" data-n="0">Nátisk A – kalibrovaná tiskárna</button><button type="button" data-n="1">Nátisk B – tiskárna bez kalibrace</button>
+  </div>
+  <div class="svgfig" id="merSvg"></div>
+  <div class="sim-ctrl"><button class="btn pri" type="button" id="merGo">📏 Změřit proužek</button></div>
+  <div id="merOut" aria-live="polite"></div>
+  <p class="small">Ověřený nátisk a jeho štítek: <a href="../tema-10-color-management/#a-natisk">téma 10</a> · spektrofotometr a měření barev: <a href="../tema-09-teorie-barevnosti/#a-mereni">téma 9</a>.</p>
+
+  <h3 id="n5">Hodnocení a schválení nátisku</h3>
+  <figure class="pic"><div data-img="box"></div></figure>
+  <ul>
+    <li>Nátisk a tiskové archy se porovnávají v <b>prohlížecím boxu</b> nebo u prohlížecího stolu u stroje – při normovaném světle <b>D50 (5 000 K)</b>, v neutrálně šedém okolí (norma ISO 3664).</li>
+    <li>Při jiném světle (žárovka, okno) by barvy vypadaly jinak.</li>
+    <li>Zákazník nátisk <b>podepíše</b> (imprimatur) – od té chvíle je nátisk <b>vzorem pro tiskaře</b>.</li>
+  </ul>
+  <p class="small">Proč právě D50: <a href="../tema-10-color-management/#a-prohlizeni">téma 10</a> · osvětlení a vnímání barev: <a href="../tema-09-teorie-barevnosti/#a-osvetleni">téma 9</a>.</p>
+  <h4 id="n5g">🧪 Vyzkoušej si: náhled, nebo nátisk?</h4>
+  <div class="game"><div id="nnGame"></div><p class="score small" id="nnScore"></p></div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Náhled slouží k vizuální kontrole tiskových informací na obrazovce. Aby náhled barev dával smysl, musí být monitor kalibrovaný a program musí použít ICC profil tisku. Barvy jsou na papíře spíš méně zářivé, proto je náhled pro barvy jen orientační. Náhled na kalibrovaném monitoru je softproof – zákazník ho může schválit i na dálku, to je vzdálený náhled. Tištěný náhled z laserové tiskárny slouží ke kontrole textu a pořadí stran, ne barev. Nátisk je zkušební otisk před tiskem nákladu – na stejném papíru, stejnými barvami a stejnou technikou. Na rozdíl od náhledu vznikne fyzická kopie. Nátisk může být klasický, na tiskovém stroji, analogový, jako Cromalin, nebo digitální. Certifikovaný digitální nátisk má kontrolní proužek Fogra Media Wedge, který se změří spektrofotometrem. Když jsou odchylky v toleranci normy ISO 12647-7, dostane štítek. Je závazný – zákazník ho podepíše a tiskař podle něj tiskne. Nátisky se hodnotí při světle D50.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ Y: MĚKKÉ VAZBY ============ -->
+<section id="mekke">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">2 · Souhrn · větev Y</span></div>
+  <h2>Měkké knižní vazby – dělení, využití</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Měkká vazba (brožura, paperback) má dvě části: <b>knižní blok</b> a <b>kartonovou (papírovou) obálku</b>.</li>
+      <li>Dělení: <b>V1 sešitová</b> (drát), <b>V2 lepená</b> (lepidlo), <b>V3 bloková</b> (drát shora), <b>V4 šitá</b> (nit).</li>
+      <li>Využití: V1 <b>časopisy, katalogy, programy</b>; V2 <b>paperbacky, silné katalogy, ročenky</b>; V4 odolné knihy a příručky.</li>
+    </ol>
+  </div>
+
+  <h3 id="d1">Co je měkká vazba</h3>
+  <figure class="pic"><div data-img="casti"></div></figure>
+  <ul>
+    <li><b>Knižní vazba</b> je postup, kterým se ze složek nebo listů udělá pevný celek – <b>knižní blok</b> – a obal, který ho chrání.</li>
+    <li><b>Měkká vazba</b> má <b>měkkou obálku</b> – papírovou nebo kartonovou, často lakovanou nebo laminovanou. Výrobek se jmenuje <b>brožura</b> (anglicky <i>paperback</i>).</li>
+    <li>Základní části: <b>knižní blok + kartonová obálka</b>. Tuhé desky nemá.</li>
+    <li>Měkké vazby jsou <b>levnější a rychlejší</b> než tuhé, proto se používají nejčastěji.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Části měkké vazby (2 body):</b> <b>knižní blok</b> · <b>kartonová obálka</b>.</div>
+
+  <h3 id="d2">Dělení měkkých vazeb</h3>
+  <figure class="pic"><div data-img="deleni"></div><figcaption>Pohled na hlavu brožury: hřbet je vlevo. Růžová čára = obálka, žlutá = lepidlo, červená = nit.</figcaption></figure>
+  <div class="tablewrap" style="--mw:640px"><table>
+    <tr><th>Vazba</th><th>Název</th><th>Jak drží blok pohromadě</th><th>Obálka</th></tr>
+    <tr><td><b>V1</b></td><td><b>sešitová měkká vazba</b> (sešitová brožura)</td><td>složky <b>vložené do sebe</b>, ve hřbetním lomu sešité <b>drátěnými skobkami</b> (nebo nití)</td><td>1× rýhovaná, sešitá spolu s blokem</td></tr>
+    <tr><td><b>V2</b></td><td><b>lepená měkká vazba</b> (lepená brožura)</td><td>složky <b>na sebe</b>, hřbet <b>odfrézovaný</b>, listy drží <b>lepidlo</b></td><td>4× rýhovaná, přilepená na hřbet</td></tr>
+    <tr><td>V3</td><td>bloková měkká vazba (bloková brožura)</td><td>blok sešitý <b>drátěnými skobkami shora</b> – napříč blokem, kousek od hřbetu</td><td>4× rýhovaná, zavěšená</td></tr>
+    <tr><td>V4</td><td>šitá měkká vazba (šitá brožura)</td><td>složky sešité <b>nití</b> na niťovce, hřbet zaklížený</td><td>4× rýhovaná, zavěšená</td></tr>
+  </table></div>
+  <ul>
+    <li>Podle spojení bloku: <b>šité drátem</b> (V1, V3), <b>lepené</b> (V2), <b>šité nití</b> (V4).</li>
+    <li>Varianty: <b>V2a</b> a <b>V3a</b> – <b>oblepované</b> (obálka přesahuje blok).</li>
+    <li>Měkké vazby jsou <b>V1 až V4</b>, polotuhé V5 a V6, tuhé V7 až V9. Pomůcka: <b>čím vyšší číslo, tím pevnější a dražší vazba</b>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazba V3 (4 body):</b> bloková měkká vazba – sešití drátěnými skobkami shora (napříč knižním blokem), zavěšení do 4× rýhované obálky, ořez ze tří stran. <b>Vazba V4 (4 body):</b> šitá měkká vazba – šití knižního bloku na niťovce nití bez gázu (nebo šití složek ve hřbetu tavnou nití při skládání), zaklížení a zalisování hřbetu, zavěšení do 4× rýhované obálky, ořez ze tří stran.</div>
+  <p class="small">Přehled všech vazeb V1–V9 s fotkami: <a href="../tema-03-dtp-studio-a-knizni-vazba/#tabulka-vazeb">téma 3</a> · tuhé vazby a V8: <a href="../tema-16-barvove-prostory-a-vazby/#b1">téma 16</a> · polotuhé vazby a leporelo: <span class="soon">Téma 24 (připravuje se)</span>.</p>
+
+  <h3 id="d3">Využití měkkých vazeb</h3>
+  <figure class="pic"><div data-img="vyuziti"></div></figure>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Vazba</th><th>Kdy ji volím</th><th>Příklady</th></tr>
+    <tr><td><b>V1 sešitová</b></td><td>tenké tiskoviny, počet stran dělitelný 4, levně a rychle</td><td>časopisy, katalogy, programy, školní sešity, menší brožury, kalendáře</td></tr>
+    <tr><td><b>V2 lepená</b></td><td>silnější publikace, potištěný hřbet</td><td>paperbacky (romány), silné časopisy a katalogy, ročenky, učebnice, diplomové práce</td></tr>
+    <tr><td>V3 bloková</td><td>silnější brožura sešitá drátem; špatně se otevírá</td><td>silné sešity a bloky, starší ceníky, návody</td></tr>
+    <tr><td>V4 šitá</td><td>publikace, které se často otevírají a mají vydržet – nejpevnější měkká vazba</td><td>kvalitní paperbacky, odborné příručky, slovníky</td></tr>
+  </table></div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazby pro časopisy (4 body):</b> <b>sešitová měkká vazba V1</b> – pro časopisy s menším rozsahem stran: složky se snesou vkládáním (do sebe), vloží do 1× rýhované obálky, ve hřbetu sešijí drátěnými skobkami a oříznou ze tří stran. <b>Lepená měkká vazba V2</b> – pro objemnější časopisy: listy nebo složky jsou ve hřbetu slepené lepidlem, blok je zavěšený do 4× rýhované obálky a oříznutý ze tří stran. Podrobně u časopisu: <a href="../tema-19-casopis/#v4">téma 19</a>.</div>
+  <h4 id="d3g">🧪 Vyzkoušej si: která vazba se hodí?</h4>
+  <div class="game"><div id="vzGame"></div><p class="score small" id="vzScore"></p></div>
+
+  <h3 id="d4">Výhody a nevýhody měkkých vazeb</h3>
+  <div class="vs">
+    <div class="card"><p class="pro">+ výhody</p><ul><li>levná a rychlá výroba na automatických linkách</li><li>lehké, tenké – dobře se posílají poštou</li><li>V2 má plochý hřbet, dá se potisknout (název, číslo)</li></ul></div>
+    <div class="card"><p class="con">− nevýhody</p><ul><li>méně odolné než tuhé vazby, obálka se ohne a odře</li><li>V1 jen omezený počet stran (do sebe se vejde jen pár složek), hřbet se nepotiskne</li><li>V2 se špatně otevírá naplocho, lepidlo může časem povolit</li></ul></div>
+  </div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Měkká vazba má dvě části – knižní blok a kartonovou obálku. Výrobek se jmenuje brožura. Měkké vazby jsou V1 až V4. V1 je sešitová měkká vazba: složky jsou vložené do sebe a ve hřbetu sešité drátěnými skobkami. V2 je lepená měkká vazba: složky jsou na sebe, hřbet se odfrézuje a listy drží lepidlo. V3 je bloková – blok je sešitý skobkami shora. V4 je šitá – složky jsou sešité nití a je nejpevnější. V1 se používá pro tenké časopisy, katalogy a programy, V2 pro paperbacky, silné katalogy a ročenky. Měkké vazby jsou levné a rychlé, ale méně odolné než tuhé.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ K: VÝROBA V1 a V2 ============ -->
+<section id="vyroba">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">2 · Souhrn · větev K</span></div>
+  <h2>Měkké knižní vazby – zhotovení vazby V1 a V2</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>V1</b>: snesení složek <b>vkládáním (do sebe)</b> → vložení do <b>1× rýhované obálky</b> → sešití <b>drátěnými skobkami</b> (2–4) na drátošicím stroji → <b>ořez ze tří stran</b>.</li>
+      <li><b>V2</b>: snesení složek <b>na sebe</b> → <b>odfrézování</b> hřbetních lomů → <b>zdrsnění a kartáčování</b> → <b>lepidlo</b> na hřbet a boky (5 mm) → zavěšení a zalisování do <b>4× rýhované obálky</b> → <b>ořez ze tří stran</b>.</li>
+    </ol>
+  </div>
+
+  <h3 id="z1">Snášení – do sebe, nebo na sebe</h3>
+  <figure class="pic"><div data-img="snaseni"></div></figure>
+  <ul>
+    <li><b>Snášení</b> = z listů nebo složek vznikne <b>komplet</b> (knižní blok) ve správném pořadí. Před snášením se tiskové archy <b>skládají</b> na složky.</li>
+    <li><b>Do sebe (vkládáním, „na stříšku“)</b> – složky se rozevřou a vkládají jedna do druhé. Používá se u <b>V1</b>.</li>
+    <li><b>Na sebe (za sebou)</b> – složky leží jedna za druhou. Používá se u <b>V2</b>, V4 a tuhých vazeb.</li>
+    <li>Snášecí stroje jsou <b>listové</b> (horizontální a vertikální) a <b>složkové</b>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Snášení a snášecí stroje (5 bodů):</b> snášením listů nebo složek vzniká <b>komplet</b> (pohlednice, letáky, složky knižních bloků). Typy snášení: <b>na sebe (za sebou)</b> a <b>vkládáním (do sebe, na stříšku)</b>. Snášecí stroje: <b>listové</b> (horizontální, vertikální) a <b>složkové</b>. Skládání a snášení: <a href="../tema-07-polygrafie-a-dokoncovani/#skladani">téma 7</a>.</div>
+
+  <h3 id="z2">Zhotovení vazby V1</h3>
+  <figure class="pic"><div data-img="v1ikon"></div></figure>
+  <ol>
+    <li><b>Snesení knižních složek vkládáním do sebe.</b></li>
+    <li><b>Vložení knižního bloku do jedenkrát rýhované obálky.</b> Obálka se často snáší rovnou s blokem jako poslední (vnější) složka.</li>
+    <li><b>Sešití kompletu drátěnými skobkami</b> na <b>drátošicím stroji</b> – 2 až 4 skobky podle formátu brožury. Méně často se šije <b>nití</b> po celé délce hřbetu.</li>
+    <li><b>Ořez ze tří stran</b> (trojřez) – hlava, pata a přední strana.</li>
+  </ol>
+  <p class="small">Kroky s prokliky: skládání archu do složky <a href="../tema-05-archova-montaz/#am-skladani">téma 5</a> · vyřazení stran pro V1 <a href="../tema-02-polygraficka-montaz-a-knihy/#am-v1">téma 2</a> · trojřez <a href="../tema-07-polygrafie-a-dokoncovani/#rezani">téma 7</a>.</p>
+  <ul>
+    <li>Počet stran musí být <b>dělitelný 4</b> (jeden dvoulist = 4 strany).</li>
+    <li>V1 má <b>omezený počet stran</b> – silnější brožura by se špatně zavírala a vnitřní listy by se vysouvaly. Pravidla (počet listů podle gramáže, počet skobek): <a href="../tema-03-dtp-studio-a-knizni-vazba/#v1">téma 3</a>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazba V1 (5 bodů):</b> název – <b>sešitová měkká vazba (sešitová brožura)</b>. Postup: <b>snesení knižních složek vkládáním do sebe</b> · <b>vložení knižního bloku do jedenkrát rýhované obálky</b> · <b>sešití kompletu drátěnými skobkami na drátošicím stroji</b> (2–4 skobky podle formátu brožury) nebo nitěmi na šicím stroji po celé délce hřbetu · <b>ořez ze tří stran</b>.</div>
+
+  <h3 id="z3">Snášecí drátošicí stroj</h3>
+  <figure class="pic"><div data-img="linka"></div></figure>
+  <ul>
+    <li>Je to <b>celá výrobní linka na vazbu V1</b>.</li>
+    <li>Několik <b>snášecích stanic</b> vytahuje složky ze zásobníků, rozevře je a pokládá rozevřené na <b>snášecí řetěz</b> („na stříšku“) – tak se snášejí <b>vkládáním</b>.</li>
+    <li>Z poslední stanice se na blok naloží <b>jednou rýhovaná obálka</b>.</li>
+    <li>V <b>šicí části</b> se blok i s obálkou prošije <b>kovovými skobkami</b>.</li>
+    <li>Na konci linky se brožura <b>ořízne ze tří stran</b> – vyjede hotová sešitová brožura.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Snášecí drátošicí stroj (5 bodů):</b> ucelená výrobní linka na vazbu V1. Snášecí stanice snášejí složky <b>vkládáním</b> – složky se vyvedou ze zásobníku, otevřou a v otevřeném stavu uloží na snášecí řetěz. Z poslední stanice se naloží <b>jednou rýhovaná obálka</b>. V šicí části se blok i s obálkou prošije <b>kovovými skobičkami</b>, pak se <b>ořízne ze tří stran</b>. Z linky vystupuje hotová sešitová brožura.</div>
+
+  <h3 id="z4">Zhotovení vazby V2</h3>
+  <figure class="pic"><div data-img="v2ikon"></div></figure>
+  <ol>
+    <li><b>Snesení složek na sebe.</b></li>
+    <li><b>Odfrézování hřbetních lomů</b> – z každé složky vzniknou jednotlivé listy.</li>
+    <li><b>Zdrsnění a kartáčování hřbetu</b> – lepidlo lépe vnikne mezi vlákna.</li>
+    <li><b>Nanesení lepidla</b> – disperzního nebo tavného – na hřbet a na boky bloku v šíři asi <b>5 mm</b>.</li>
+    <li><b>Zavěšení a zalisování bloku do 4× rýhované obálky.</b></li>
+    <li><b>Ořez ze tří stran.</b></li>
+  </ol>
+  <ul>
+    <li>Všechno udělá <b>lepicí linka (lepička)</b> – snášecí stroj, frézovací a lepicí stanice, přívod obálek a trojřez za sebou.</li>
+    <li>Vlákno papíru musí vést <b>rovnoběžně se hřbetem</b>, jinak se listy vlní. Montáž přidává u hřbetu <b>frézovací přídavek</b> (asi 3 mm), protože se frézováním ubere. Pravidla: <a href="../tema-03-dtp-studio-a-knizni-vazba/#v2">téma 3</a>.</li>
+    <li>V2 má <b>plochý hřbet</b> – dá se na něj natisknout název, číslo a ročník.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazba V2 (5 bodů):</b> název – <b>lepená měkká vazba (lepená brožura)</b>. Postup na výrobní lince: <b>snesení složek na sebe</b> · <b>odfrézování hřbetních lomů</b> · <b>zdrsňování a kartáčování hřbetu</b> · <b>nanášení disperzního nebo tavného lepidla na hřbet a boční strany bloku v šíři 5 mm</b> · <b>zavěšení a zalisování bloku do 4× rýhované obálky</b> · <b>ořez ze tří stran</b>.</div>
+
+  <h3 id="z5">Obálka a bigování</h3>
+  <figure class="pic"><div data-img="obalka"></div></figure>
+  <ul>
+    <li><b>Bigování (rýhování)</b> = vytvoření rýhy, aby se silnější materiál (karton) dal složit <b>bez vrásnění a praskání</b>.</li>
+    <li>Obálka <b>V1</b> má <b>1 rýhu</b> – ve hřbetním lomu.</li>
+    <li>Obálka <b>V2</b> má <b>4 rýhy</b>: 2 rýhy na hranách hřbetu (podle tloušťky hřbetu) a 2 souběžné rýhy asi <b>4–6 mm</b> od nich – kloubové, aby se obálka dobře otvírala.</li>
+    <li>Obálky se často <b>zušlechťují</b> – lak, laminace, ražba (<a href="../tema-07-polygrafie-a-dokoncovani/#zuslechtovani">téma 7</a>).</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Bigování (3 body):</b> vytvoření <b>rýhy pro snazší skládání bez vrásnění</b>. Dělá se u silnějších materiálů (kartonů, lepenek), které se budou skládat nebo tvarovat. Využití: krabičky, <b>obálky měkkých vazeb</b>, pozvánky. Rýhování a perforace: <a href="../tema-07-polygrafie-a-dokoncovani/#perforace">téma 7</a>.</div>
+
+  <h3 id="z6">🧪 Projdi výrobu V1 a V2 krok za krokem</h3>
+  <p class="small">Obrázky ukazují brožuru shora – na hlavu. Hřbet je vlevo.</p>
+  <div class="sim-ctrl" id="krBtns" role="group" aria-label="Vazba">
+    <button type="button" data-t="v1">V1 – sešitová</button><button type="button" data-t="v2">V2 – lepená</button>
+  </div>
+  <div class="stepper" id="krStep">
+    <div class="sp-top"><span id="krNo">Krok 1 / 6</span><span class="sp-g" id="krG"></span></div>
+    <div class="sp-stage" id="krStage"></div>
+    <h4 class="sp-t" id="krT"></h4>
+    <p class="sp-d" id="krD"></p>
+    <div class="sp-nav"><button class="btn" id="krPrev" type="button">← Zpět</button><div class="sp-dots" id="krDots"></div><button class="btn" id="krNext" type="button">Dál →</button></div>
+  </div>
+
+  <h3 id="z7">V1 × V2 – porovnání</h3>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th></th><th>V1 – sešitová</th><th>V2 – lepená</th></tr>
+    <tr><td>snášení</td><td><b>do sebe</b> (vkládáním)</td><td><b>na sebe</b> (za sebou)</td></tr>
+    <tr><td>spojení bloku</td><td><b>drátěné skobky</b> ve hřbetním lomu</td><td><b>frézování + lepidlo</b></td></tr>
+    <tr><td>obálka</td><td>rýhovaná <b>1×</b></td><td>rýhovaná <b>4×</b></td></tr>
+    <tr><td>stroj</td><td>snášecí drátošicí stroj</td><td>lepicí linka</td></tr>
+    <tr><td>tloušťka</td><td>tenké brožury</td><td>silné brožury</td></tr>
+    <tr><td>hřbet</td><td>lom – nepotiskuje se</td><td>plochý – dá se potisknout</td></tr>
+  </table></div>
+  <div class="game" id="orderGame">
+    <div class="game-h"><b>Hra: seřaď výrobu vazby V2</b><span class="small muted" id="ogInfo">Klepej na kroky v pořadí, v jakém následují.</span></div>
+    <ol class="og-done" id="ogDone"></ol>
+    <div class="og-pool" id="ogPool"></div>
+    <p class="small" id="ogMsg" aria-live="polite"></p>
+    <button class="btn" id="ogReset">Zamíchat znovu</button>
+  </div>
+  <details class="qa"><summary>➕ Rozšiřující učivo: vyřazení stran a výpočty pro brožuru V1 – patří k písemné zkoušce</summary><div class="ans">Jak se vyřadí strany brožury V1 na tiskové archy, jak se spočítá užitek papíru a spotřeba archů, procvičíš krok za krokem v části <a href="../pisemka-pocetni-ulohy/">Písemná zkouška – početní úlohy</a>. Vyřazování stran: <a href="../tema-02-polygraficka-montaz-a-knihy/#vyrazovani">téma 2</a>.</div></details>
+  <details class="qa"><summary>➕ Rozšiřující učivo: kalkulačka V1 a obálky V2, posun stran – patří k tématu č. 3</summary><div class="ans">Kalkulačka, jestli jde brožuru svázat ve V1, výpočet šířky hřbetu a obálky V2 a vysvětlení, proč se u silné V1 vnitřní listy vysouvají: <a href="../tema-03-dtp-studio-a-knizni-vazba/#v1">téma 3 – V1</a> · <a href="../tema-03-dtp-studio-a-knizni-vazba/#obalkaV2">téma 3 – obálka V2</a>.</div></details>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Vazba V1 je sešitová měkká vazba. Vytištěné archy se složí na složky, složky se snesou vkládáním do sebe, blok se vloží do jedenkrát rýhované obálky, komplet se na drátošicím stroji sešije dvěma až čtyřmi drátěnými skobkami a nakonec se ořízne ze tří stran. Všechno udělá snášecí drátošicí stroj, celá linka. Vazba V2 je lepená měkká vazba. Složky se snesou na sebe, hřbetní lomy se odfrézují, takže vzniknou jednotlivé listy. Hřbet se zdrsní a okartáčuje, nanese se disperzní nebo tavné lepidlo na hřbet a boky v šíři asi pěti milimetrů a blok se zavěsí a zalisuje do čtyřikrát rýhované obálky. Nakonec se ořízne ze tří stran. Rýhování obálky se jmenuje bigování – karton se pak ohne bez praskání.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ ŠVP ============ -->
+<section id="svp">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">Podle ŠVP</span></div>
+  <h2>Co musíš umět (odškrtej si)</h2>
+  <p class="muted">Technologie 2. roč. (standardizace – náhled na monitoru a tištěný, nátisk a verifikovaný nátisk, náhledová a nátisková zařízení, kalibrace, normy) a 3. roč. (výstupní periferie – kontrolní náhled a verifikovaný nátisk), Odborný výcvik (příjem a kontrola podkladů, korektury, náhledy; náhled, nátisk, správa barev; verifikovaný nátisk, mezioperační kontroly; programy pro kontrolu dokumentu; kontrola kvality tisku – náhledová a nátisková zařízení, spektrofotometr), Všeobecná polygrafie 3. roč. (knihařská výroba – operace, knižní vazby, materiály; dokončovací zpracování).</p>
+  <ul class="check" id="svpList">
+    <li><input type="checkbox" id="s1"><label for="s1">Vysvětlím, <b>proč se tisková data kontrolují</b>.</label><a class="svp-go" href="#k1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s2"><label for="s2">Popíšu <b>postup kontroly tiskových dat</b> krok za krokem.</label><a class="svp-go" href="#k2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s3"><label for="s3">Popíšu <b>příjem a kontrolu dat</b> a formáty dat.</label><a class="svp-go" href="#k3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s4"><label for="s4">Vysvětlím <b>preflight</b> a řeknu, co se kontroluje.</label><a class="svp-go" href="#k4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s5"><label for="s5">Vysvětlím <b>korektury a imprimatur</b>.</label><a class="svp-go" href="#k5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s6"><label for="s6">Vysvětlím, co je <b>náhled</b>, a popíšu náhled na monitoru.</label><a class="svp-go" href="#n1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s19"><label for="s19">Vysvětlím <b>softproof – vzdálený náhled</b>.</label><a class="svp-go" href="#n1c">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s7"><label for="s7">Řeknu, k čemu slouží <b>tištěný náhled</b>.</label><a class="svp-go" href="#n1b">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s8"><label for="s8">Vysvětlím, co je <b>nátisk</b>, a vyjmenuji jeho <b>druhy</b>.</label><a class="svp-go" href="#n2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s9"><label for="s9">Řeknu, v čem se liší <b>náhled a nátisk</b>.</label><a class="svp-go" href="#n3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s10"><label for="s10">Vysvětlím <b>certifikovaný digitální nátisk</b> (proužek, spektrofotometr, ISO 12647-7, štítek).</label><a class="svp-go" href="#n4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s11"><label for="s11">Řeknu, jak se nátisk <b>hodnotí a schvaluje</b> (D50).</label><a class="svp-go" href="#n5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s12"><label for="s12">Vyjmenuji <b>části měkké vazby</b>.</label><a class="svp-go" href="#d1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s13"><label for="s13">Rozdělím <b>měkké vazby V1–V4</b> a pojmenuji je.</label><a class="svp-go" href="#d2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s14"><label for="s14">Uvedu <b>využití</b> měkkých vazeb a vazby pro časopisy.</label><a class="svp-go" href="#d3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s15"><label for="s15">Vysvětlím <b>snášení</b> do sebe a na sebe.</label><a class="svp-go" href="#z1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s16"><label for="s16">Popíšu <b>zhotovení vazby V1</b> a snášecí drátošicí stroj.</label><a class="svp-go" href="#z2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s17"><label for="s17">Popíšu <b>zhotovení vazby V2</b> na lince.</label><a class="svp-go" href="#z4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s18"><label for="s18">Vysvětlím <b>bigování</b> obálky.</label><a class="svp-go" href="#z5">→ kde to najdu</a></li>
+  </ul>
+  <p class="small muted" id="svpCount"></p>
+</section>
+
+<!-- ============ TEST PSANÍM ============ -->
+<section id="test">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">Ověř se · 1</span></div>
+  <h2>Test psaním: odpověz vlastními slovy</h2>
+  <p>Otázky odpovídají <b>písemnému testu</b> a ústní zkoušce. Napiš odpověď a klepni na <b>Vyhodnotit</b>. Uvidíš, co jsi zmínil/a ✔, co ti chybí, případné chyby a vzorovou odpověď. Body označené <span class="star">★</span> jsou nejdůležitější.</p>
+  <div class="tip"><b class="t">Jak na to</b>Piš celé věty, klidně s chybami v pravopisu. Test hledá <b>odborné pojmy a souvislosti</b>. Odpověď se průběžně ukládá v tomto prohlížeči.</div>
+  <div id="writeTest"></div>
+</section>
+
+<!-- ============ KVÍZ ============ -->
+<section id="kviz">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Ověř se · 2</span></div>
+  <h2>Rychlý kvíz</h2>
+  <p><span id="qCount"></span> otázek. Klepni na odpověď a hned uvidíš vysvětlení.</p>
+  <div id="quiz"></div>
+  <p class="score" id="score"></p>
+  <button class="btn" id="quizReset">Zkusit znovu</button>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cmyk-bar" style="margin-bottom:14px;border-radius:3px"></div>
+    Ústní zkouška · obor Reprodukční grafik (34-53-H/01) · Téma č. 22.<br>
+    Zpracováno z podkladů vyučující k písemné a ústní zkoušce a podle ŠVP. Schémata jsou zjednodušená, barvy na monitoru jsou jen přibližné. Hranice tolerance v ukázce měření nátisku je zjednodušená, skutečné tolerance určuje norma ISO 12647-7.
+    <br><a class="back" href="../" style="margin-top:10px">← zpět na rozcestník</a>
+  </div>
+</footer>
+
+<button class="fab-map" id="fabMap" aria-label="Zpět na myšlenkovou mapu"><span class="ar">↑</span> Zpět na mapu</button>
+<button class="theme-toggle" id="themeBtn" aria-label="Přepnout světlý / tmavý režim">◐</button>
+<script>
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+/* ===== Obrázky pro téma 22 (podrobná lekce i výluh) ===== */
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-size="${o.s||9}" font-weight="${o.w||700}" fill="${o.f||'#1f2937'}" text-anchor="${o.a||'middle'}" font-family="${o.fam||'system-ui,Arial,sans-serif'}"${o.k?' class="keep"':''}${o.it?' font-style="italic"':''}${o.r?` transform="rotate(${o.r} ${x} ${y})"`:''}>${t}</text>`;
+const SIP=(id,b)=>`<defs><marker id="${id}" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="${b}"/></marker></defs>`;
+const S=(vb,obsah)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${obsah}</svg>`;
+const SIPKA=(x1,y1,x2,y2,id,b='#334155',w=1.8)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${b}" stroke-width="${w}" fill="none" marker-end="url(#${id})"/>`;
+const PRUH=(t)=>`<rect x="20" y="104" width="180" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,112,t,{s:7.5,f:'#334155'});
+const radky=(x,y,w,n,gap,col='#94a3b8',last=0.6,h=2.2)=>{let s='';for(let i=0;i<n;i++){const ww=i===n-1?w*last:w;s+=`<rect x="${x}" y="${y+i*gap}" width="${ww}" height="${h}" rx="${h/2}" fill="${col}"/>`;}return s;};
+const KRIZ=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c62828"/><path d="M${x-r*.45} ${y-r*.45} L${x+r*.45} ${y+r*.45} M${x+r*.45} ${y-r*.45} L${x-r*.45} ${y+r*.45}" stroke="#fff" stroke-width="${r*.28}" stroke-linecap="round"/>`;
+const FAJF=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1f8a4c"/><path d="M${x-r*.45} ${y} L${x-r*.1} ${y+r*.4} L${x+r*.5} ${y-r*.35}" stroke="#fff" stroke-width="${r*.28}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+/* fotka (krajinka) */
+const fotka=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#bae6fd"/><circle cx="${x+w*.75}" cy="${y+h*.32}" r="${Math.min(w,h)*.16}" fill="#f59e0b"/><path d="M${x} ${y+h} L${x+w*.3} ${y+h*.42} L${x+w*.55} ${y+h*.78} L${x+w*.72} ${y+h*.56} L${x+w} ${y+h}Z" fill="#16a34a"/>`;
+/* stránka tiskoviny: titulek, fotka, řádky */
+const strana=(x,y,w,h,o={})=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff" stroke="${o.st||'#94a3b8'}" stroke-width="${o.sw||.8}"/>`+
+ `<rect x="${x+w*.1}" y="${y+h*.07}" width="${w*.62}" height="${h*.08}" rx="1" fill="${o.tc||'#0c4a6e'}"/>`+fotka(x+w*.1,y+h*.2,w*.8,h*.38)+
+ radky(x+w*.1,y+h*.65,w*.8,o.n||4,h*.075,'#cbd5e1',.55,Math.max(.8,h*.025));
+/* monitor */
+const monitor=(x,y,w,h,inner='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#1f2937"/><rect x="${x+3}" y="${y+3}" width="${w-6}" height="${h-7}" rx="1" fill="#f8fafc"/>${inner}<path d="M${x+w/2-5} ${y+h} L${x+w/2-9} ${y+h+9} H${x+w/2+9} L${x+w/2+5} ${y+h}Z" fill="#475569"/><rect x="${x+w/2-14}" y="${y+h+8}" width="28" height="3" rx="1.5" fill="#475569"/>`;
+/* kontrolní proužek (mediaklín) */
+const KLIN=['#00a3e0','#e6007e','#f2c500','#1b1c1f','#66c8ec','#f066b2','#f7dc66','#76777a','#00704a','#c62828','#1e3a8a','#b9babc'];
+const klin=(x,y,w,h,n=12)=>{let s='';const pw=w/n;for(let i=0;i<n;i++)s+=`<rect x="${x+i*pw}" y="${y}" width="${pw}" height="${h}" fill="${KLIN[i%KLIN.length]}" stroke="#fff" stroke-width=".4"/>`;return s;};
+/* spektrofotometr (ruční) */
+const spektro=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-11" y="-26" width="22" height="30" rx="6" fill="#334155"/><rect x="-7" y="-21" width="14" height="9" rx="1.5" fill="#a7f3d0"/><rect x="-6" y="-19" width="8" height="1.6" fill="#065f46"/><rect x="-6" y="-16" width="11" height="1.6" fill="#065f46"/><rect x="-6" y="-8" width="12" height="4" rx="2" fill="#e6007e"/><path d="M-8 4 H8 L5 9 H-5Z" fill="#1f2937"/><circle cx="0" cy="8" r="1.6" fill="#facc15"/></g>`;
+/* kancelářská tiskárna */
+const tiskarna=(x,y,w=44)=>{const h=w*.55;return `<rect x="${x+w*.1}" y="${y-h*.35}" width="${w*.8}" height="${h*.4}" fill="#fff" stroke="#94a3b8"/>${radky(x+w*.2,y-h*.27,w*.5,2,h*.11,'#cbd5e1',.6,1.2)}<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="#475569"/><rect x="${x+w*.1}" y="${y+h*.55}" width="${w*.8}" height="${h*.12}" rx="1" fill="#1f2937"/><circle cx="${x+w*.85}" cy="${y+h*.25}" r="${w*.035}" fill="#22c55e"/>`;};
+/* složka viděná shora (hlavou): lom vlevo; x,y = lom, d = délka, v = rozevření */
+const slozka=(x,y,d,v,c='#64748b',w=1.3)=>`<path d="M${x+d} ${y-v} L${x} ${y} L${x+d} ${y+v}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linejoin="round"/>`;
+/* list viděný shora */
+const list=(x,y,d,c='#64748b',w=1.3)=>`<path d="M${x} ${y} H${x+d}" stroke="${c}" stroke-width="${w}"/>`;
+/* obálka ve tvaru [ (měkká obálka kolem bloku) */
+const obal=(x,y1,y2,d,c='#e6007e',w=2.2)=>`<path d="M${x+d} ${y1} H${x} V${y2} H${x+d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linejoin="round"/>`;
+/* otevřená brožura V1 se skobkami */
+const brozV1=(x,y,w,h)=>`<path d="M${x} ${y+3} Q${x+w/4} ${y} ${x+w/2} ${y+3} Q${x+w*3/4} ${y} ${x+w} ${y+3} V${y+h} Q${x+w*3/4} ${y+h-3} ${x+w/2} ${y+h} Q${x+w/4} ${y+h-3} ${x} ${y+h}Z" fill="#fff" stroke="#94a3b8"/>`+
+ `<path d="M${x+w/2} ${y+3} V${y+h}" stroke="#94a3b8" stroke-dasharray="2 1.5"/>`+
+ radky(x+w*.07,y+h*.2,w*.36,4,h*.13,'#cbd5e1',.6,Math.max(1,h*.035))+fotka(x+w*.57,y+h*.18,w*.36,h*.38)+radky(x+w*.57,y+h*.66,w*.36,2,h*.12,'#cbd5e1',.6,Math.max(1,h*.035))+
+ `<rect x="${x+w/2-1.4}" y="${y+h*.24}" width="2.8" height="${h*.13}" rx="1" fill="#475569"/><rect x="${x+w/2-1.4}" y="${y+h*.66}" width="2.8" height="${h*.13}" rx="1" fill="#475569"/>`;
+/* kniha V2 viděná šikmo – hřbet a lepidlo */
+const knihaV2=(x,y,w,h,t)=>`<path d="M${x} ${y} L${x+t} ${y-t*.6} H${x+t+w} L${x+w} ${y}Z" fill="#f1f5f9" stroke="#64748b" stroke-width=".8"/>`+
+ `<path d="M${x+w} ${y} L${x+t+w} ${y-t*.6} V${y+h-t*.6} L${x+w} ${y+h}Z" fill="#e2e8f0" stroke="#64748b" stroke-width=".8"/>`+
+ `${Array.from({length:6},(_,i)=>`<path d="M${x+w+2} ${y+h*(i+1)/7} L${x+w+t-1} ${y+h*(i+1)/7-t*.6}" stroke="#cbd5e1" stroke-width=".6"/>`).join('')}`+
+ `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#e6007e" stroke="#9d174d" stroke-width=".8"/><rect x="${x}" y="${y}" width="${t*.55}" height="${h}" fill="#be185d"/>`+
+ `<rect x="${x+t*.9}" y="${y+h*.15}" width="${w-t*1.6}" height="${h*.12}" rx="1" fill="#fff"/>`;
+
+/* řezy měkkými vazbami – pohled na hlavu, hřbet vlevo, počátek = střed výšky u hřbetu */
+const XV={
+ v1:()=>{let r='';for(let i=0;i<5;i++)r+=slozka(i*2.5,0,30-i*2.5,22-i*4.2,i===0?'#e6007e':'#64748b',i===0?2:1.2);return r+`<rect x="-2" y="-1.4" width="14" height="2.8" rx="1" fill="#1f2937"/>`;},
+ v2:()=>{let r='';for(let i=0;i<9;i++)r+=list(6,-20+i*5,28,'#64748b',1);return r+`<rect x="2" y="-23" width="4" height="46" fill="#facc15"/>`+obal(0,-25,25,32);},
+ v3:()=>{let r='';for(let i=0;i<9;i++)r+=list(4,-20+i*5,28,'#64748b',1);return r+`<path d="M10 -24 V24" stroke="#1f2937" stroke-width="2.4"/><path d="M7 -24 H13 M7 24 H13" stroke="#1f2937" stroke-width="1.6"/>`+obal(0,-27,27,32);},
+ v4:()=>{let r='';for(let i=0;i<4;i++){r+=slozka(8,-18+i*12,24,4.6);r+=`<path d="M8 ${-18+i*12} h5" stroke="#c62828" stroke-width="1.6"/>`;}return r+`<path d="M6 -20 V22" stroke="#c62828" stroke-width="1" stroke-dasharray="2 1.5"/><rect x="2" y="-22" width="4" height="46" fill="#facc15"/>`+obal(0,-25,27,34);}
+};
+const IMG={
+/* ===== červená nit ===== */
+cesta:()=>S('0 0 220 118',SIP('aC','#334155')+
+ `<rect x="6" y="20" width="30" height="40" fill="#fff" stroke="#94a3b8"/>`+T(21,44,'PDF',{s:9,f:'#c62828',w:800})+
+ SIPKA(38,40,48,40,'aC')+
+ monitor(50,18,40,30,fotka(56,24,28,17))+
+ SIPKA(92,40,102,40,'aC')+
+ strana(104,16,28,40)+`<rect x="104" y="57" width="28" height="4" fill="none"/>`+klin(104,52,28,4,7)+
+ SIPKA(134,40,144,40,'aC')+
+ brozV1(146,24,32,24)+
+ knihaV2(184,22,20,32,6)+
+ T(21,72,'data',{s:7})+T(70,72,'náhled',{s:7})+T(118,72,'nátisk',{s:7})+T(162,58,'V1',{s:7})+T(194,66,'V2',{s:7})+
+ T(21,82,'preflight',{s:6.3,w:600,f:'#64748b'})+T(70,82,'na monitoru',{s:6.3,w:600,f:'#64748b'})+T(118,82,'na papíře',{s:6.3,w:600,f:'#64748b'})+T(178,82,'měkká vazba',{s:6.3,w:600,f:'#64748b'})+
+ PRUH('od kontroly dat k hotové brožuře')),
+
+/* ===== C – kontrola tiskových dat ===== */
+cenaChyby:()=>S('0 0 220 118',
+ monitor(18,10,62,46,strana(38,15,22,34,{n:3})+`<circle cx="52" cy="44" r="7" fill="none" stroke="#c62828" stroke-width="1.6"/>`)+
+ FAJF(84,18,7)+
+ `${Array.from({length:7},(_,i)=>`<rect x="${134-i*1.2}" y="${50-i*5}" width="54" height="34" fill="#fff" stroke="#94a3b8" stroke-width=".7" transform="skewX(-14)"/>`).join('')}`+
+ `<circle cx="168" cy="38" r="5" fill="none" stroke="#c62828" stroke-width="1.4"/>`+KRIZ(200,18,7)+
+ T(49,80,'chyba na monitoru',{s:7})+T(49,90,'oprava za pár minut',{s:6.3,w:600,f:'#1f8a4c'})+
+ T(160,92,'chyba ve vytištěném nákladu',{s:7})+T(160,101,'tisk celé zakázky znovu',{s:6.3,w:600,f:'#c62828'})),
+
+prijem:()=>S('0 0 220 118',SIP('aP','#64748b')+
+ /* USB */`<rect x="14" y="16" width="26" height="12" rx="3" fill="#334155"/><rect x="40" y="19" width="8" height="6" fill="#94a3b8"/>`+
+ /* cloud FTP */`<path d="M16 56 a8 8 0 0 1 4-15 a10 10 0 0 1 19-2 a7 7 0 0 1 6 13Z" fill="#e0f2fe" stroke="#0ea5e9"/>`+T(31,51,'FTP',{s:7,f:'#0369a1'})+
+ /* skener */`<rect x="10" y="72" width="40" height="14" rx="2" fill="#475569"/><rect x="13" y="69" width="34" height="4" rx="1" fill="#94a3b8"/><rect x="14" y="78" width="32" height="2" fill="#38bdf8"/>`+
+ SIPKA(52,22,82,40,'aP','#64748b',1.3)+SIPKA(50,48,82,46,'aP','#64748b',1.3)+SIPKA(52,78,82,54,'aP','#64748b',1.3)+
+ monitor(86,26,52,36,strana(98,30,14,24,{n:2})+`<rect x="116" y="31" width="16" height="22" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`)+
+ SIPKA(142,44,156,44,'aP','#64748b',1.3)+
+ `<rect x="160" y="18" width="22" height="26" rx="2" fill="#fff" stroke="#0ea5e9"/>`+fotka(163,22,16,12)+T(171,41,'JPEG',{s:5.5,f:'#0369a1'})+
+ `<rect x="186" y="18" width="22" height="26" rx="2" fill="#fff" stroke="#0ea5e9"/>`+fotka(189,22,16,12)+T(197,41,'TIFF',{s:5.5,f:'#0369a1'})+
+ `<rect x="172" y="50" width="22" height="26" rx="2" fill="#fff" stroke="#2563eb"/>`+radky(176,55,14,4,4,'#93c5fd',.6,1.4)+T(183,73,'DOC',{s:5.5,f:'#1d4ed8'})+
+ T(30,97,'skenovat 300 dpi',{s:6.3,w:600,f:'#64748b'})+T(112,82,'příjem dat',{s:7})+T(184,88,'obrázky a text',{s:6.3,w:600,f:'#64748b'})),
+
+preflight:()=>S('0 0 220 118',
+ `<rect x="84" y="10" width="52" height="72" fill="#fff" stroke="#94a3b8"/>`+fotka(91,20,38,24)+radky(91,50,38,4,6,'#cbd5e1',.6,1.6)+
+ `<rect x="81" y="7" width="58" height="78" fill="none" stroke="#e6007e" stroke-width=".7" stroke-dasharray="3 2"/>`+
+ `<circle cx="118" cy="60" r="10" fill="#fff" fill-opacity=".5" stroke="#334155" stroke-width="2.4"/><path d="M125 67 L133 75" stroke="#334155" stroke-width="4" stroke-linecap="round"/>`+
+ FAJF(14,22,6)+T(23,25,'barvy CMYK',{s:6.8,a:'start'})+
+ FAJF(14,46,6)+T(23,49,'obrázky 300 ppi',{s:6.8,a:'start'})+
+ FAJF(150,22,6)+T(159,25,'vložená písma',{s:6.8,a:'start'})+
+ FAJF(150,46,6)+T(159,49,'spadávka 3 mm',{s:6.8,a:'start'})+
+ KRIZ(14,70,6)+T(23,73,'RGB, 72 ppi',{s:6.8,a:'start',f:'#c62828'})+
+ KRIZ(150,70,6)+T(159,73,'chybí písmo',{s:6.8,a:'start',f:'#c62828'})+
+ PRUH('předtisková kontrola tiskového PDF')),
+
+imprimatur:()=>S('0 0 220 118',SIP('aI','#334155')+
+ `<rect x="20" y="10" width="56" height="78" fill="#fff" stroke="#94a3b8"/>`+fotka(28,18,40,22)+radky(28,46,40,6,6,'#cbd5e1',.6,1.6)+
+ `<path d="M44 52 q4 -4 8 0" stroke="#c62828" stroke-width="1.3" fill="none"/><path d="M56 57 L66 49" stroke="#c62828" stroke-width="1.3"/><circle cx="36" cy="64" r="4" fill="none" stroke="#c62828" stroke-width="1.2"/><path d="M78 50 h6" stroke="#c62828" stroke-width="1.2"/>`+
+ SIPKA(90,49,118,49,'aI')+T(104,42,'opravy',{s:6.3,w:600,f:'#64748b'})+
+ `<rect x="130" y="10" width="56" height="78" fill="#fff" stroke="#94a3b8"/>`+fotka(138,18,40,22)+radky(138,46,40,4,6,'#cbd5e1',.6,1.6)+
+ `<g transform="rotate(-12 160 74)"><rect x="140" y="66" width="44" height="15" rx="2" fill="none" stroke="#1f8a4c" stroke-width="1.8"/>`+T(162,77,'IMPRIMATUR',{s:6.6,f:'#1f8a4c',w:800})+`</g>`+
+ `<path d="M140 92 q6 -6 10 0 t10 0 t8 -2" stroke="#1e3a8a" stroke-width="1.3" fill="none"/>`+
+ T(48,100,'korektury',{s:7})+T(166,106,'podpis zákazníka',{s:7})),
+
+skala:()=>S('0 0 220 118',
+ `<rect x="16" y="10" width="132" height="84" fill="#fff" stroke="#94a3b8"/>`+
+ `${[0,1,2,3].map(i=>`<rect x="${24+(i%2)*62}" y="${16+Math.floor(i/2)*36}" width="56" height="30" fill="#fff" stroke="#cbd5e1"/>`+fotka(28+(i%2)*62,19+Math.floor(i/2)*36,48,15)+radky(28+(i%2)*62,38+Math.floor(i/2)*36,48,2,4,'#cbd5e1',.6,1.2)).join('')}`+
+ klin(16,86,132,8,22)+
+ `<path d="M150 90 h10" stroke="#64748b"/>`+T(186,82,'škála',{s:7})+T(186,91,'po celé šířce',{s:6,w:600,f:'#64748b'})+T(186,99,'na výběhu archu',{s:6,w:600,f:'#64748b'})+
+ spektro(186,48,1.3)+T(186,70,'denzitometr',{s:6.3,w:600,f:'#64748b'})),
+
+/* ===== M – pojmy ===== */
+nahled:()=>S('0 0 220 118',
+ monitor(50,8,100,66,strana(84,13,32,52,{n:3})+`<path d="M128 22 l7 12 h-14z" fill="#facc15" stroke="#a16207" stroke-width=".8"/><rect x="127.4" y="26" width="1.3" height="4.5" fill="#713f12"/><circle cx="128" cy="32.2" r=".8" fill="#713f12"/>`)+
+ /* kalibrační sonda */`<path d="M150 14 q14 6 10 26" stroke="#334155" stroke-width="1.2" fill="none"/><circle cx="140" cy="46" r="7" fill="#1f2937"/><circle cx="140" cy="46" r="3" fill="#0ea5e9"/><path d="M147 46 h7" stroke="#334155" stroke-width="1.2"/>`+
+ `<rect x="14" y="30" width="26" height="12" rx="2" fill="#f1f5f9" stroke="#94a3b8"/>`+T(27,39,'Ctrl+Y',{s:6.5,f:'#334155'})+
+ T(100,96,'kontrola na kalibrovaném monitoru',{s:7})+T(100,104,'s ICC profilem tisku',{s:6.3,w:600,f:'#64748b'})),
+
+softproof:()=>S('0 0 220 118',SIP('aS','#0369a1')+
+ monitor(8,14,64,44,strana(30,18,20,32,{n:3}))+
+ `<path d="M86 30 a7 7 0 0 1 4-13 a9 9 0 0 1 17-2 a7 7 0 0 1 8 12 a6 6 0 0 1-3 11 H90 a6 6 0 0 1-4-8Z" fill="#e0f2fe" stroke="#0ea5e9"/>`+
+ SIPKA(74,36,88,36,'aS','#0369a1',1.4)+SIPKA(118,36,134,36,'aS','#0369a1',1.4)+
+ monitor(138,14,64,44,strana(160,18,20,32,{n:3}))+
+ `<path d="M202 18 q10 4 6 18" stroke="#334155" stroke-width="1.1" fill="none"/><circle cx="194" cy="42" r="5.5" fill="#1f2937"/><circle cx="194" cy="42" r="2.3" fill="#0ea5e9"/>`+
+ `<path d="M72 18 q8 4 4 16" stroke="#334155" stroke-width="1.1" fill="none"/><circle cx="64" cy="40" r="5.5" fill="#1f2937"/><circle cx="64" cy="40" r="2.3" fill="#0ea5e9"/>`+
+ FAJF(206,70,7)+
+ T(40,82,'tiskárna',{s:7})+T(102,56,'internet',{s:6.5,f:'#0369a1'})+T(170,82,'zákazník',{s:7})+T(170,91,'schválí na dálku',{s:6.2,w:600,f:'#64748b'})+T(40,91,'pošle náhled',{s:6.2,w:600,f:'#64748b'})+
+ PRUH('softproof – náhled na kalibrovaném monitoru, i na dálku')),
+
+tistNahled:()=>S('0 0 220 118',
+ tiskarna(22,52,64)+
+ `<rect x="116" y="8" width="58" height="80" fill="#fff" stroke="#94a3b8"/>`+`<rect x="124" y="16" width="42" height="22" fill="#e5e7eb"/>`+radky(124,44,42,6,6,'#9ca3af',.6,1.6)+
+ `<path d="M140 63 h16" stroke="#c62828" stroke-width="1.2"/><path d="M140 64.5 q2 2 4 0 t4 0 t4 0 t4 0" stroke="#c62828" stroke-width=".8" fill="none"/>`+
+ `<circle cx="152" cy="62" r="11" fill="none" stroke="#334155" stroke-width="2.2"/><path d="M160 70 L170 80" stroke="#334155" stroke-width="3.6" stroke-linecap="round"/>`+
+ FAJF(196,30,7)+T(196,46,'text',{s:6.5})+KRIZ(196,64,7)+T(196,80,'barvy',{s:6.5})+
+ T(54,96,'tištěný náhled',{s:7})+T(145,100,'kontrola obsahu',{s:6.3,w:600,f:'#64748b'})),
+
+natisk:()=>S('0 0 220 118',
+ `<rect x="40" y="6" width="96" height="88" fill="#fff" stroke="#64748b"/>`+fotka(48,13,80,46)+radky(48,64,80,2,6,'#cbd5e1',.6,1.8)+klin(48,78,80,7,12)+
+ `<path d="M150 64 q10 -18 26 -26" stroke="#334155" stroke-width="1.2" fill="none"/>`+
+ `<g transform="rotate(30 172 50)"><rect x="168" y="30" width="7" height="34" rx="2" fill="#1e3a8a"/><path d="M168 64 L171.5 72 L175 64Z" fill="#334155"/></g>`+
+ `<path d="M98 100 q6 -5 10 0 t10 0 t10 -2" stroke="#1e3a8a" stroke-width="1.2" fill="none"/>`+
+ T(188,88,'zkušební',{s:6.5})+T(188,96,'výtisk',{s:6.5})),
+
+druhy:()=>S('0 0 220 118',
+ /* na stroji */`<rect x="8" y="18" width="62" height="54" rx="6" fill="#f1f5f9" stroke="#94a3b8"/><circle cx="28" cy="38" r="10" fill="#cbd5e1" stroke="#475569"/><circle cx="50" cy="38" r="10" fill="#cbd5e1" stroke="#475569"/><circle cx="39" cy="58" r="10" fill="#cbd5e1" stroke="#475569"/><path d="M8 66 H70" stroke="#e6007e" stroke-width="2"/>`+
+ /* analog */`<rect x="82" y="18" width="56" height="54" rx="6" fill="#f1f5f9" stroke="#94a3b8"/><rect x="90" y="26" width="24" height="30" fill="#334155" opacity=".85"/><rect x="94" y="30" width="16" height="10" fill="#94a3b8"/><path d="M124 30 l6 14 h-12z" fill="#e6007e"/><circle cx="121" cy="54" r="1.4" fill="#e6007e"/><circle cx="126" cy="58" r="1.2" fill="#e6007e"/><circle cx="130" cy="52" r="1" fill="#e6007e"/>`+
+ /* digital */`<rect x="150" y="18" width="62" height="54" rx="6" fill="#f1f5f9" stroke="#94a3b8"/><rect x="156" y="30" width="50" height="14" rx="3" fill="#475569"/><rect x="164" y="44" width="34" height="22" fill="#fff" stroke="#94a3b8"/>`+fotka(167,46,28,10)+klin(167,59,28,4,7)+
+ T(39,84,'klasický',{s:6.6})+T(110,84,'analogový',{s:6.6})+T(181,84,'digitální',{s:6.6})+
+ T(39,93,'na tiskovém stroji',{s:6,w:600,f:'#64748b'})+T(110,93,'Cromalin',{s:6,w:600,f:'#64748b'})+T(181,93,'kalibrovaný plotr',{s:6,w:600,f:'#64748b'})+
+ PRUH('druhy nátisku')),
+
+cert:()=>S('0 0 220 118',
+ `<rect x="14" y="6" width="104" height="92" fill="#fff" stroke="#64748b"/>`+fotka(22,13,88,44)+klin(22,64,88,8,12)+
+ spektro(70,64,1.05)+
+ `<rect x="22" y="78" width="88" height="14" rx="2" fill="#f8fafc" stroke="#cbd5e1"/>`+radky(26,82,54,2,4.5,'#94a3b8',.7,1.4)+FAJF(100,85,5)+
+ `<rect x="134" y="14" width="76" height="62" rx="6" fill="#ecfdf5" stroke="#1f8a4c" stroke-width="1.4"/>`+
+ T(172,28,'ISO 12647-7',{s:7.5,f:'#065f46'})+T(172,40,'profil FOGRA51',{s:6.3,w:600,f:'#334155'})+T(172,50,'změřeno: ΔE v toleranci',{s:6,w:600,f:'#334155'})+FAJF(172,64,7)+
+ T(172,90,'štítek s výsledkem',{s:6.3,w:600,f:'#64748b'})),
+
+box:()=>S('0 0 220 118',
+ `<path d="M40 14 H180 L194 84 H26Z" fill="#d1d5db" stroke="#6b7280"/><path d="M52 24 H168 L178 80 H42Z" fill="#9ca3af"/>`+
+ `<rect x="58" y="12" width="104" height="8" rx="3" fill="#fef9c3" stroke="#a16207" stroke-width=".7"/>`+
+ `${[70,90,110,130,150].map(x=>`<path d="M${x} 21 L${x-6} 38" stroke="#fde68a" stroke-width="1.4" opacity=".8"/>`).join('')}`+
+ `<rect x="62" y="46" width="42" height="28" fill="#fff" stroke="#64748b"/>`+fotka(66,50,34,14)+
+ `<rect x="116" y="46" width="42" height="28" fill="#fff" stroke="#64748b"/>`+fotka(120,50,34,14)+
+ T(110,10,'D50 · 5 000 K',{s:7,f:'#713f12'})+T(83,94,'nátisk',{s:6.6})+T(137,94,'tiskový arch',{s:6.6})+
+ PRUH('prohlížecí box: normované světlo, šedé okolí')),
+
+/* ===== Y – měkké vazby ===== */
+casti:()=>S('0 0 220 118',SIP('aM','#64748b')+
+ /* obálka rozevřená */`<path d="M18 30 L60 22 L60 86 L18 94Z" fill="#fce7f3" stroke="#e6007e"/><path d="M60 22 L66 22 L66 86 L60 86Z" fill="#f9a8d4" stroke="#e6007e"/><path d="M66 22 L108 30 L108 94 L66 86Z" fill="#fce7f3" stroke="#e6007e"/>`+
+ `<rect x="74" y="38" width="26" height="6" rx="1" fill="#e6007e"/>`+
+ SIPKA(116,58,134,58,'aM','#64748b',1.4)+
+ /* blok */`${Array.from({length:7},(_,i)=>`<rect x="${144+i*1.6}" y="${26-i*1.4}" width="52" height="66" fill="#fff" stroke="#94a3b8" stroke-width=".7"/>`).join('')}`+radky(160,36,36,6,7,'#cbd5e1',.6,1.6)+
+ T(63,104,'kartonová obálka',{s:7})+T(175,104,'knižní blok',{s:7})),
+
+deleni:()=>{let s='';
+ const col=(cx,title,sub,k)=>`<rect x="${cx-25}" y="6" width="50" height="70" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>`+`<g transform="translate(${cx-24} 40)">${XV[k]()}</g>`+T(cx,88,title,{s:8.5,w:800})+T(cx,98,sub,{s:6.2,w:600,f:'#64748b'});
+ s+=col(30,'V1','sešitová','v1')+col(84,'V2','lepená','v2')+col(138,'V3','bloková','v3')+col(192,'V4','šitá nití','v4');
+ return S('0 0 220 118',s+PRUH('měkké vazby – pohled na hlavu brožury'));},
+
+vyuziti:()=>{let s='';
+ /* výrobky (bez naznačení vazby) */
+ const casopis=(x,y)=>`<rect x="${x}" y="${y}" width="30" height="38" fill="#fff" stroke="#94a3b8"/>`+fotka(x+2,y+8,26,22)+`<rect x="${x+2}" y="${y+2}" width="26" height="5" fill="#c62828"/>`+radky(x+3,y+32,18,2,2.6,'#334155',.6,1.2);
+ const roman=(x,y)=>`<rect x="${x}" y="${y}" width="30" height="38" fill="#1e3a8a" stroke="#1e3a8a"/><rect x="${x+5}" y="${y+7}" width="20" height="3" fill="#fde68a"/><rect x="${x+8}" y="${y+12}" width="14" height="2" fill="#fde68a"/><circle cx="${x+15}" cy="${y+25}" r="5" fill="none" stroke="#fde68a" stroke-width="1.2"/><rect x="${x+9}" y="${y+33}" width="12" height="1.6" fill="#fde68a"/>`;
+ const blok=(x,y)=>`${[3,2,1].map(i=>`<rect x="${x+i}" y="${y+i*1.5}" width="30" height="36" fill="#fff" stroke="#cbd5e1"/>`).join('')}<rect x="${x}" y="${y}" width="30" height="36" fill="#fef9c3" stroke="#a16207"/>`+radky(x+3,y+5,24,7,4.4,'#93c5fd',1,0.8);
+ const prirucka=(x,y)=>`<rect x="${x}" y="${y}" width="30" height="38" fill="#0f766e" stroke="#0f766e"/><circle cx="${x+15}" cy="${y+17}" r="8" fill="#fff"/><rect x="${x+14}" y="${y+15}" width="2.2" height="7" fill="#0f766e"/><circle cx="${x+15.1}" cy="${y+12.3}" r="1.3" fill="#0f766e"/><rect x="${x+6}" y="${y+30}" width="18" height="2" fill="#ccfbf1"/>`;
+ const cols=[[30,casopis,'časopis','v1','V1'],[84,roman,'paperback','v2','V2'],[138,blok,'silný sešit','v3','V3'],[192,prirucka,'odolná kniha','v4','V4']];
+ cols.forEach(([cx,f,t,k,v])=>{s+=f(cx-15,4)+T(cx,51,t,{s:6.3})+`<g transform="translate(${cx-17} 74) scale(.7)">${XV[k]()}</g>`+T(cx+21,77,v,{s:7.5,f:'#e6007e',w:800});});
+ return S('0 0 220 118',s+PRUH('využití měkkých vazeb'));},
+
+/* ===== K – zhotovení ===== */
+snaseni:()=>{let s='';
+ for(let i=0;i<5;i++)s+=slozka(24+i*3,48,48-i*3,30-i*5.6,['#00a3e0','#e6007e','#d4a800','#1b1c1f','#16a34a'][i],1.6);
+ for(let i=0;i<5;i++)s+=slozka(130,18+i*13,50,5.2,['#00a3e0','#e6007e','#d4a800','#1b1c1f','#16a34a'][i],1.6);
+ return S('0 0 220 118',`<path d="M110 8 V92" stroke="#e2e8f0" stroke-width="1.2"/>`+s+
+ T(50,92,'do sebe (vkládáním)',{s:7})+T(50,101,'V1',{s:6.6,f:'#e6007e'})+T(160,92,'na sebe (za sebou)',{s:7})+T(160,101,'V2',{s:6.6,f:'#e6007e'}));},
+
+v1ikon:()=>S('0 0 220 118',brozV1(30,14,160,76)+
+ `<path d="M110 8 V14" stroke="#475569" stroke-width="1.2"/>`+T(110,104,'skobky ve hřbetním lomu',{s:7})),
+
+linka:()=>S('0 0 220 118',SIP('aL','#334155')+
+ `<path d="M8 66 H156" stroke="#334155" stroke-width="2.4"/>`+
+ `${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${14+i*18} 66 l6 -8 l6 8" stroke="#94a3b8" stroke-width="1.2" fill="none"/>`).join('')}`+
+ `${[0,1,2].map(i=>`<rect x="${12+i*34}" y="20" width="26" height="24" rx="3" fill="#e0f2fe" stroke="#0ea5e9"/>`+slozka(18+i*34,32,14,7,'#0369a1',1.3)+SIPKA(25+i*34,46,25+i*34,56,'aL','#0369a1',1.2)).join('')}`+
+ `<rect x="114" y="20" width="26" height="24" rx="3" fill="#fce7f3" stroke="#e6007e"/>`+slozka(120,32,14,7,'#e6007e',1.8)+SIPKA(127,46,127,56,'aL','#e6007e',1.2)+
+ `<rect x="160" y="40" width="22" height="20" rx="3" fill="#475569"/><rect x="168" y="60" width="6" height="6" fill="#1f2937"/>`+
+ SIPKA(158,66,186,66,'aL')+
+ `<rect x="188" y="52" width="24" height="20" fill="#fff" stroke="#64748b"/><path d="M188 52 h24 M212 52 v20 M188 72 h24" stroke="#c62828" stroke-dasharray="2 1.5"/>`+
+ T(43,14,'snášecí stanice',{s:6.6})+T(127,14,'obálka',{s:6.6})+T(171,34,'šití',{s:6.6})+T(200,46,'trojřez',{s:6.6})+
+ T(80,80,'řetěz – složky leží rozevřené „na stříšce“',{s:6.2,w:600,f:'#64748b'})+
+ PRUH('snášecí drátošicí stroj – linka na V1')),
+
+v2ikon:()=>S('0 0 220 118',
+ `${Array.from({length:10},(_,i)=>`<path d="M60 ${18+i*6.5} H170" stroke="#64748b" stroke-width="1.2"/>`).join('')}`+
+ `<path d="M60 16 V82" stroke="#facc15" stroke-width="6"/>`+
+ `<path d="M60 16 h10 M60 82 h10" stroke="#facc15" stroke-width="3"/>`+
+ obal(52,10,88,128,'#e6007e',3)+
+ `<circle cx="34" cy="49" r="13" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>${Array.from({length:10},(_,i)=>{const a=i*Math.PI/5;return `<path d="M${34+Math.cos(a)*13} ${49+Math.sin(a)*13} L${34+Math.cos(a+.25)*16} ${49+Math.sin(a+.25)*16}" stroke="#475569" stroke-width="1.6"/>`;}).join('')}<circle cx="34" cy="49" r="3" fill="#475569"/>`+
+ T(34,76,'fréza',{s:6.6})+T(110,98,'odfrézovaný hřbet + lepidlo + obálka',{s:7})),
+
+obalka:()=>S('0 0 220 118',
+ /* V1 */`<rect x="20" y="10" width="78" height="44" fill="#fce7f3" stroke="#e6007e"/><path d="M59 10 V54" stroke="#9d174d" stroke-width="1.2" stroke-dasharray="3 2"/>`+
+ `<rect x="66" y="18" width="24" height="5" rx="1" fill="#e6007e"/>`+
+ /* V2 */`<rect x="112" y="10" width="92" height="44" fill="#fce7f3" stroke="#e6007e"/><rect x="153" y="10" width="10" height="44" fill="#f9a8d4"/>`+
+ `${[147,153,163,169].map(x=>`<path d="M${x} 10 V54" stroke="#9d174d" stroke-width="1.2" stroke-dasharray="3 2"/>`).join('')}`+
+ `<rect x="176" y="18" width="22" height="5" rx="1" fill="#e6007e"/>`+
+ T(59,66,'obálka V1',{s:7})+T(59,75,'1 rýha ve hřbetu',{s:6.3,w:600,f:'#64748b'})+
+ T(158,66,'obálka V2',{s:7})+T(158,75,'4 rýhy: hřbet + 2 kloubové',{s:6.3,w:600,f:'#64748b'})+
+ T(158,4.5,'hřbet',{s:5.6,w:600,f:'#9d174d'})+
+ PRUH('bigování – rýha, aby karton praskal jen v ohybu'))
+};
+
+/* ===== krokovač „Jak se vyrábí V1 a V2“ (řez – pohled na hlavu brožury) ===== */
+const KR={
+ v1:(k)=>{let s=`<rect width="260" height="130" fill="#fff"/>`+SIP('kA','#334155');
+  const cols=['#00a3e0','#d4a800','#16a34a'];
+  if(k===0){ /* tisk a skládání */
+   s+=`<rect x="20" y="24" width="80" height="58" fill="#fff" stroke="#94a3b8"/>`;for(let i=0;i<8;i++)s+=`<rect x="${24+(i%4)*19}" y="${28+Math.floor(i/4)*26}" width="16" height="22" fill="#f1f5f9" stroke="#cbd5e1"/>`;
+   s+=`<path d="M60 24 V82 M20 53 H100" stroke="#e6007e" stroke-dasharray="3 2"/>`+SIPKA(108,53,134,53,'kA');
+   for(let i=0;i<3;i++)s+=slozka(150+i*30,53,22,22,cols[i],1.8);
+   s+=T(60,98,'vytištěný arch',{s:8})+T(190,98,'složky (dvoulisty)',{s:8});}
+  if(k===1){ /* snesení do sebe */
+   for(let i=0;i<3;i++)s+=slozka(100+i*4,62,70-i*4,40-i*10,cols[i],2);
+   s+=SIPKA(200,22,150,46,'kA')+T(205,16,'vkládání',{s:8,a:'start'});
+   s+=T(130,118,'složky se vkládají jedna do druhé',{s:8});}
+  if(k===2){ /* obálka */
+   s+=slozka(96,62,78,48,'#e6007e',3);for(let i=0;i<3;i++)s+=slozka(100+i*4,62,70-i*4,40-i*10,cols[i],2);
+   s+=`<circle cx="96" cy="62" r="5" fill="none" stroke="#9d174d" stroke-dasharray="2 1.4"/>`+T(84,52,'rýha',{s:8,f:'#9d174d',a:'end'});
+   s+=T(130,124,'obálka rýhovaná 1× ve hřbetu',{s:8});}
+  if(k===3){ /* šití drátem */
+   s+=slozka(96,62,78,48,'#e6007e',3);for(let i=0;i<3;i++)s+=slozka(100+i*4,62,70-i*4,40-i*10,cols[i],2);
+   s+=`<rect x="20" y="52" width="40" height="20" rx="3" fill="#475569"/>`+T(40,46,'šicí hlava',{s:8});
+   s+=`<rect x="62" y="60" width="44" height="4" rx="1.5" fill="#1f2937"/>`;
+   s+=T(130,124,'drátěné skobky ve hřbetním lomu („na stříšku“)',{s:8});}
+  if(k===4){ /* trojřez */
+   s+=`<rect x="70" y="18" width="110" height="88" fill="#fce7f3" stroke="#e6007e" stroke-width="2"/><rect x="70" y="18" width="4" height="88" fill="#e6007e"/>`;
+   s+=T(56,62,'hřbet',{s:7,f:'#9d174d',a:'end'});
+   s+=`<path d="M64 14 H190 M184 12 V112 M64 110 H190" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 3"/>`;
+   s+=T(222,62,'nůž',{s:8,f:'#c62828'})+T(127,124,'ořez ze tří stran: hlava, pata, přední strana',{s:8});}
+  if(k===5){ /* hotovo */
+   s+=brozV1(55,22,150,80)+T(130,120,'hotová sešitová brožura V1',{s:8});}
+  return s;},
+ v2:(k)=>{let s=`<rect width="260" height="130" fill="#fff"/>`+SIP('kB','#334155');
+  const cols=['#00a3e0','#e6007e','#d4a800','#1b1c1f','#16a34a'];
+  const listy=(x0)=>{let r='';for(let i=0;i<5;i++)for(let j=0;j<2;j++)r+=list(x0,30+i*16+j*7,110,cols[i],1.5);return r;};
+  if(k===0){for(let i=0;i<5;i++)s+=slozka(80,33+i*16,110,3.5,cols[i],1.8);s+=SIPKA(220,14,192,30,'kB')+T(130,124,'složky se snesou na sebe (za sebou)',{s:8});}
+  if(k===1){for(let i=0;i<5;i++)s+=slozka(80,33+i*16,110,3.5,cols[i],1.8);
+   s+=`<rect x="76" y="22" width="9" height="90" fill="#fecaca" fill-opacity=".7"/><path d="M85 22 V112" stroke="#c62828" stroke-dasharray="3 2"/>`;
+   s+=`<circle cx="52" cy="66" r="18" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>${Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<path d="M${52+Math.cos(a)*18} ${66+Math.sin(a)*18} L${52+Math.cos(a+.22)*22} ${66+Math.sin(a+.22)*22}" stroke="#475569" stroke-width="2"/>`;}).join('')}<circle cx="52" cy="66" r="4" fill="#475569"/>`;
+   s+=T(52,100,'fréza',{s:8})+T(160,124,'lomy se odfrézují → vzniknou jednotlivé listy',{s:8});}
+  if(k===2){s+=listy(86);s+=`<path d="M86 24 ${Array.from({length:22},(_,i)=>`L${i%2?83:86} ${24+i*4}`).join(' ')}" stroke="#475569" fill="none"/>`;
+   s+=`<rect x="44" y="40" width="24" height="52" rx="3" fill="#a16207"/>${Array.from({length:12},(_,i)=>`<path d="M68 ${42+i*4.2} h12" stroke="#78350f" stroke-width="1.2"/>`).join('')}`;
+   s+=T(56,104,'kartáč',{s:8})+T(160,124,'hřbet se zdrsní a okartáčuje',{s:8});}
+  if(k===3){s+=listy(86);s+=`<rect x="80" y="26" width="6" height="84" fill="#facc15"/><path d="M86 26 h10 M86 110 h10" stroke="#facc15" stroke-width="3"/>`;
+   s+=`<circle cx="60" cy="60" r="14" fill="#fde047" stroke="#a16207" stroke-width="1.4"/><rect x="34" y="78" width="40" height="18" rx="3" fill="#fef3c7" stroke="#a16207"/>`;
+   s+=T(54,112,'lepidlo',{s:8})+T(176,124,'lepidlo na hřbet a boky (asi 5 mm)',{s:8});}
+  if(k===4){s+=listy(86);s+=`<rect x="80" y="26" width="6" height="84" fill="#facc15"/>`+obal(74,20,116,130,'#e6007e',3);
+   s+=`${[74,80].map(x=>`<circle cx="${x}" cy="20" r="2.6" fill="none" stroke="#9d174d"/><circle cx="${x}" cy="116" r="2.6" fill="none" stroke="#9d174d"/>`).join('')}`;
+   s+=SIPKA(130,6,130,18,'kB')+SIPKA(130,128,130,119,'kB')+T(40,70,'obálka',{s:8,f:'#e6007e'})+T(40,80,'rýhovaná 4×',{s:7,f:'#9d174d'});}
+  if(k===5){s+=knihaV2(80,30,80,74,18)+`<path d="M74 24 H190 M186 22 V112 M74 108 H190" stroke="#c62828" stroke-width="1.6" stroke-dasharray="5 3"/>`+T(130,124,'ořez ze tří stran – hotová lepená brožura V2',{s:8});}
+  return s;}
+};
+const KR_STEPS={
+ v1:[["Tisk a skládání","Vytištěné archy se na skládacím stroji přeloží na složky – dvoulisty (4 strany na jeden dvoulist)."],
+     ["Snesení vkládáním (do sebe)","Složky se rozevřou a vkládají jedna do druhé – „na stříšku“. Vznikne knižní blok."],
+     ["Vložení do obálky","Blok se vloží do obálky, která je ve hřbetním lomu jedenkrát rýhovaná. Obálka bývá ze silnějšího papíru."],
+     ["Sešití drátem","Drátošicí stroj sešije komplet (blok i obálku) ve hřbetním lomu drátěnými skobkami – 2 až 4 skobky podle formátu. Někdy se šije nití po celé délce hřbetu."],
+     ["Ořez ze tří stran","Brožura se v trojřezu ořízne na hlavě, patě a na přední straně. Tím se otevřou lomy a vyrovnají okraje."],
+     ["Hotová brožura V1","Sešitová měkká vazba (sešitová brožura): časopisy, katalogy, programy, menší brožury. Hřbet nemá plochu, nedá se potisknout."]],
+ v2:[["Snesení na sebe","Složky se snesou na sebe – jedna za druhou. Tlustý blok by do sebe vložit nešel."],
+     ["Odfrézování hřbetních lomů","Fréza odřízne hřbetní lomy. Ze složek vzniknou jednotlivé listy."],
+     ["Zdrsnění a kartáčování","Hřbet se zdrsní a okartáčuje, aby lepidlo lépe vniklo mezi vlákna papíru a list drželo."],
+     ["Nanesení lepidla","Na hřbet a na boky bloku (v šíři asi 5 mm) se nanese disperzní nebo tavné lepidlo."],
+     ["Zavěšení do obálky","Blok se zavěsí do obálky rýhované čtyřikrát a zalisuje se – obálka se přitiskne k hřbetu a bokům."],
+     ["Ořez ze tří stran","Po zaschnutí lepidla se brožura ořízne ze tří stran. Hotová lepená měkká vazba V2 – hřbet je plochý a dá se potisknout."]]
+};
+
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+const MAP=[
+{k:"c",side:"left",n:"C",t:"Kontrola tiskových dat",link:"#kontrola",items:[
+ ["Proč kontrolovat","Chyba na monitoru = pár minut. Chyba ve vytištěném nákladu = tisk celé zakázky znovu."],
+ ["Postup kontroly","Příjem dat → preflight → korektury → náhled → nátisk → imprimatur → montáž, RIP, CtP → kontrola při tisku."],
+ ["Příjem dat","Datové nosiče, FTP server. Analogové předlohy naskenovat ve 300 dpi. Obrázky JPEG, TIFF, text DOC."],
+ ["Preflight","Kontrola PDF před osvitem: CMYK a ICC profil, 300 ppi, vložená písma, spadávka 3 mm, přímé barvy."],
+ ["Korektury, imprimatur","Zákazník vyznačí opravy, grafik je zanese do zdrojového souboru. Imprimatur = „ať se tiskne“, podpis."],
+ ["Kontrola při tisku","Škála (měrný proužek) na výběhu archu, denzitometr, soutiskové značky, porovnání s nátiskem."]]},
+{k:"m",side:"left",n:"M",t:"Náhled a nátisk",link:"#pojmy",items:[
+ ["Náhled","Vizuální kontrola tiskových informací na obrazovce. Kalibrovaný monitor + ICC profil. Barvy jen orientačně."],
+ ["Softproof","Náhled na kalibrovaném monitoru, který napodobí tisk. Vzdálený náhled: zákazník schválí data na dálku přes internet."],
+ ["Tištěný náhled","Kontrolní výtisk na laserové nebo inkoustové tiskárně – obsah, překlepy, pořadí stran. Ne barvy."],
+ ["Nátisk","Zkušební otisk před tiskem nákladu. Stejný papír, barvy a technika. ČSN – technický i právní význam."],
+ ["Druhy nátisku","Klasický (na tiskovém stroji, „mokrý“), analogový (Cromalin), digitální (kalibrovaný plotr)."],
+ ["Náhled × nátisk","Obojí kontroluje data před produkčním tiskem. U nátisku vznikne fyzická kopie."],
+ ["Certifikovaný nátisk","Digitální nátisk s proužkem Fogra Media Wedge, změřený spektrofotometrem, ISO 12647-7, štítek. Závazný."],
+ ["Hodnocení","Prohlížecí box se světlem D50 (5 000 K), šedé okolí. Zákazník podepíše → vzor pro tiskaře."]]},
+{k:"y",side:"right",n:"Y",t:"Měkké vazby – dělení, využití",link:"#mekke",items:[
+ ["Měkká vazba","Knižní blok + kartonová (papírová) obálka. Brožura, paperback."],
+ ["V1 sešitová","Složky do sebe, drátěné skobky ve hřbetním lomu, obálka 1× rýhovaná."],
+ ["V2 lepená","Složky na sebe, frézování hřbetu, lepidlo, obálka 4× rýhovaná."],
+ ["V3 a V4","V3 bloková – drátěné skobky shora. V4 šitá – složky šité nití, nejpevnější měkká vazba."],
+ ["Využití","V1 časopisy, katalogy, programy. V2 paperbacky, silné katalogy, ročenky. V4 odolné příručky."],
+ ["Výhody a nevýhody","Levné, rychlé, lehké. Méně odolné než tuhé. V1 omezený počet stran, nepotištěný hřbet."]]},
+{k:"k",side:"right",n:"K",t:"Zhotovení V1 a V2",link:"#vyroba",items:[
+ ["Snášení","V1 do sebe (vkládáním, na stříšku). V2 na sebe (za sebou). Stroje listové a složkové."],
+ ["Postup V1","Snesení do sebe → obálka 1× rýhovaná → sešití 2–4 drátěnými skobkami → ořez ze tří stran."],
+ ["Drátošicí stroj","Linka na V1: snášecí stanice → obálka → šití skobkami → trojřez → hotová brožura."],
+ ["Postup V2","Snesení na sebe → frézování → zdrsnění a kartáčování → lepidlo 5 mm → obálka 4× rýhovaná, zalisování → ořez."],
+ ["Bigování obálky","Rýha, aby se karton ohnul bez praskání. V1 1 rýha, V2 4 rýhy (hřbet + kloubové)."],
+ ["V1 × V2","V1: do sebe, drát, tenké, hřbet nepotištěný. V2: na sebe, lepidlo, silné, potištěný hřbet."]]}
+];
+const MM_CENTER='<div class="n">Otázka č. 22</div><div class="t">Náhled a nátisk → měkké vazby</div><div class="s">C → M → Y → K<br>mluv v pořadí barev</div>';
+const MM_T={"c":["@#k1","@#k2","@#k3","@#k4","@#k5","@#k6"],"m":["@#n1","@#n1c","@#n1b","@#n2","@#n2a","@#n3","@#n4","@#n5"],"y":["@#d1","@#d2","@#d2","@#d2","@#d3","@#d4"],"k":["@#z1","@#z2","@#z3","@#z4","@#z5","@#z7"]};
+
+/* ---------- KVÍZ ---------- */
+const QUIZ=[
+["Proč se tisková data kontrolují před výrobou desek?",["aby se zkrátil čas sušení barvy","aby se ušetřila elektrická energie","protože to vyžaduje česká pošta","chyba v nákladu by byla drahá"],3,"Chybu v datech opravím za pár minut, chybu ve vytištěném nákladu ne."],
+["Který krok kontroly je první?",["nátisk","imprimatur","příjem dat","osvit desek"],2,"Nejdřív tiskárna data přijme a zkontroluje, jestli dorazilo všechno."],
+["V jakém rozlišení se skenují analogové předlohy?",["300 dpi","72 dpi","30 dpi","5 000 dpi"],0,"Analogové předlohy se skenují v kvalitě 300 dpi."],
+["Jak se data nejčastěji posílají vzdáleně do tiskárny?",["faxem po stránkách","přes FTP server","na disketě poštou","doporučeným dopisem"],1,"Data se nahrají na FTP server nebo do úložiště."],
+["Co je preflight?",["první tisk nákladu na tiskovém stroji","schválení nátisku podpisem zákazníka","kalibrace monitoru kalibrační sondou","kontrola tiskového PDF před osvitem"],3,"Preflight = předtisková kontrola dat."],
+["Co preflight NEKONTROLUJE?",["barevný režim CMYK","vložená písma","spadávku","pevnost vazby"],3,"Vazbu kontroluje knihárna, ne preflight."],
+["Kde se zanášejí opravy z korektur?",["přímo do tiskové desky","do zdrojového souboru","do nátisku","do škály"],1,"Grafik opraví zdrojový soubor (InDesign) a PDF vyexportuje znovu."],
+["Co znamená imprimatur?",["chyba v sazbě – parchant","druh analogového nátisku","„ať se tiskne“ – schválení","kontrolní proužek na archu"],2,"Imprimatur je písemné schválení zákazníkem."],
+["Čím se měří škála na tiskovém archu?",["ocelovým pravítkem","denzitometrem","lupou s měřítkem","digitálním teploměrem"],1,"Parametry tisku se měří na políčkách škály denzitometrem."],
+["Co je náhled?",["zkušební otisk z tiskové formy","kontrola na obrazovce","první složka knihy","druh vazby"],1,"Náhled slouží k vizuální kontrole tiskových informací na obrazovce."],
+["Jaké budou barvy na papíře proti monitoru?",["spíše méně zářivé","vždy úplně stejné","vždy zářivější","vždy černobílé"],0,"Monitor svítí, papír světlo jen odráží – barvy budou spíše méně zářivé."],
+["Co musí mít monitor pro náhled barev?",["dotykovou obrazovku","kalibraci a ICC profil","velikost aspoň 40 palců","matné sklo"],1,"Bez kalibrace a profilu je náhled barev nespolehlivý."],
+["Jaká zkratka zapne náhled tisku ve Photoshopu?",["Ctrl + P","Ctrl + Z","Ctrl + S","Ctrl + Y"],3,"Zobrazení → Nátisk barev, Ctrl + Y."],
+["K čemu slouží tištěný náhled z laserové tiskárny?",["k posouzení přesných barev nákladu","k reklamaci barevnosti u tiskárny","k měření odchylky ΔE na proužku","ke kontrole obsahu a pořadí stran"],3,"Tištěný náhled neslouží k posuzování barev."],
+["Co je vzdálený softproof?",["zkušební nátisk zaslaný zákazníkovi poštou","náhled schválený na dálku na monitoru","nátisk vytištěný v pobočce v jiném městě","kontrola škály denzitometrem na archu"],1,"Zákazník zkontroluje a schválí data na svém kalibrovaném monitoru přes internet."],
+["Co je nátisk?",["kontrola na kalibrovaném monitoru","zkušební otisk před tiskem nákladu","poslední výtisk z celého nákladu","písemné schválení korektur"],1,"Nátisk vzniká před tiskem vlastního nákladu."],
+["Čím se liší nátisk od náhledu?",["je rychlejší a levnější","vzniká jen na monitoru","vznikne fyzická kopie","nikdo ho neschvaluje"],2,"Při nátisku vznikne na rozdíl od náhledu fyzická kopie."],
+["Kde jsou podmínky nátisku?",["v ČSN","v logomanuálu","v JDF","v ICC profilu monitoru"],0,"Podmínky nátisku jsou v ČSN a mají technický i právní význam."],
+["Co musí mít nátisk stejné jako náklad?",["jen formát a ořez","jen počet stran","papír, barvy a techniku","jen písmo a řádkování"],2,"Stejný papír, stejné barvy, stejná technika tisku."],
+["Který nátisk je nejdražší?",["digitální na kalibrovaném plotru","klasický (na tiskovém stroji)","tištěný náhled z laserovky","softproof na monitoru"],1,"Musí se vyrobit desky a seřídit stroj."],
+["Co je Cromalin?",["analogový nátisk","druh vazby","program na preflight","typ lepidla"],0,"Fotochemický nátisk z filmových výtažků."],
+["Na čem se dělá digitální nátisk?",["na archovém ofsetovém stroji","na stohové řezačce","na kalibrovaném plotru","na drátošicím stroji"],2,"Na kalibrovaném inkoustovém plotru se správou barev."],
+["Čím se měří proužek certifikovaného nátisku?",["denzitometrem na papír","pravítkem","spektrofotometrem","teploměrem"],2,"Spektrofotometr změří barvy políček a spočítá ΔE."],
+["Podle jaké normy se certifikovaný nátisk ověřuje?",["ISO 3664","ISO 216","ISO 12647-7","ČSN 01 6910"],2,"ISO 12647-7 je norma pro nátisky."],
+["Jak se jmenuje kontrolní proužek na nátisku?",["snášecí řetěz linky","ořezová značka archu","vzorník Pantone Formula","Fogra Media Wedge"],3,"Ugra/Fogra Media Wedge."],
+["Co je ΔE?",["druh nátiskového papíru","odchylka barvy od vzoru","počet skobek ve hřbetu","tloušťka hřbetu brožury"],1,"Čím menší ΔE, tím přesnější barva."],
+["Při jakém světle se nátisk hodnotí?",["při zářivce v dílně","při D50 – 5 000 K","při svíčce","při UV světle"],1,"Prohlížecí box, normované světlo D50."],
+["Z čeho se skládá měkká vazba?",["z bloku a tuhých desek","z bloku a obálky","jen z obálky","z desek a přebalu"],1,"Knižní blok + kartonová obálka."],
+["Jak se jmenuje vazba V1?",["lepená měkká vazba","bloková měkká vazba","šitá měkká vazba","sešitová měkká vazba"],3,"V1 = sešitová měkká vazba."],
+["Jak se jmenuje vazba V2?",["sešitová měkká vazba","šitá měkká vazba","lepená měkká vazba","bloková měkká vazba"],2,"V2 = lepená měkká vazba."],
+["Která měkká vazba je šitá nití?",["V1","V3","V2","V4"],3,"V4 – složky se šijí nití na niťovce."],
+["Která vazba se hodí na tenký časopis?",["V1","V2","V4","V8"],0,"Tenký časopis = sešitová vazba V1."],
+["Která vazba se hodí na silný paperback?",["V1","V2","V3","V6"],1,"Silný blok = lepená vazba V2."],
+["Jak se snášejí složky u V1?",["na sebe","do sebe","křížem","vůbec ne"],1,"Vkládáním – do sebe, na stříšku."],
+["Kolikrát je rýhovaná obálka V1?",["4×","2×","1×","vůbec"],2,"Obálka V1 má jednu rýhu ve hřbetním lomu."],
+["Kolik skobek se dává do V1?",["2–4","jen 1","10–12","žádná"],0,"2–4 skobky podle formátu brožury."],
+["Co se u V2 udělá s hřbetními lomy?",["sešijí se drátem","odfrézují se","polepí se plátnem","vyrazí se"],1,"Odfrézováním vzniknou jednotlivé listy."],
+["Proč se hřbet V2 zdrsní a kartáčuje?",["aby byl hřbet lesklý","aby lépe držel lepidlo","aby se dal potisknout","aby byl blok tenčí"],1,"Lepidlo lépe vnikne mezi vlákna."],
+["Kolikrát je rýhovaná obálka V2?",["1×","4×","2×","vůbec"],1,"2 rýhy na hraně hřbetu + 2 kloubové."],
+["Co je bigování?",["ořez ze tří stran","lepení hřbetu","vytvoření rýhy","šití nití"],2,"Rýha umožní ohnout karton bez praskání."],
+["Co je poslední krok u V1 i V2?",["frézování hřbetu","snášení složek","nanesení lepidla","ořez ze tří stran"],3,"Trojřez – hlava, pata, přední strana."]
+];
+
+/* ---------- TEST PSANÍM ---------- */
+const WT=[
+{q:'Jak probíhá kontrola tiskových dat? Popiš postup od příjmu dat po schválení. <span class="pill">ústní · příjem a kontrola dat 4 b + preflighting v písemce</span>',h:'Tip: příjem dat (FTP, 300 dpi), preflight, korektury, náhled, nátisk, imprimatur.',
+ p:[["proč – chyba v nákladu je drahá",["drah|naklad|zbytecn|levnej|drive|dřív|minut"],0,"Chyba v datech se opraví za pár minut, chyba ve vytištěném nákladu znamená tisk celé zakázky znovu."],
+    ["příjem dat – nosič, FTP",["ftp|nosic|prijem|prijm|usb|uloziste"],1,"Data se přijímají na datových nosičích nebo vzdáleně přes FTP server."],
+    ["skenování předloh 300 dpi",["300|sken"],0,"Analogové předlohy se skenují v kvalitě 300 dpi."],
+    ["preflight",["preflight|predtiskov|prefligh|preflajt"],1,"Preflight = kontrola tiskového PDF před osvitem."],
+    ["co se kontroluje (CMYK, písma, spadávka…)",["cmyk|pism|font|spadav|rozlis|ppi"],1,"Kontroluje se CMYK, rozlišení obrázků, vložená písma, spadávka."],
+    ["korektury",["korektur|oprav"],0,"Zákazník vyznačí korektury, grafik je zanese do zdrojového souboru."],
+    ["náhled a nátisk",["nahled|natisk"],1,"Zákazník kontroluje náhled a nátisk."],
+    ["schválení – imprimatur",["imprimatur|schval|podpis|podepis"],1,"Imprimatur – zákazník písemně schválí tisk."]],
+ e:[["natisk.{0,50}monitor","Na monitoru se dělá náhled, ne nátisk – nátisk je fyzický výtisk."],["preflight.{0,40}(po tisku|vytist)","Preflight se dělá před osvitem a tiskem, ne po tisku."]],
+ m:"Tisková data se kontrolují ještě před výrobou tiskových forem, protože chyba ve vytištěném nákladu znamená tisk celé zakázky znovu. Nejdřív tiskárna data přijme – na datových nosičích nebo vzdáleným přenosem přes FTP server. Analogové předlohy naskenuje ve 300 dpi, obrázky bývají v JPEG nebo TIFF, text v DOC. Pak DTP operátor udělá preflight – předtiskovou kontrolu PDF: barvy v CMYK s ICC profilem, obrázky 300 ppi, vložená písma, spadávka 3 mm, přímé barvy. Zákazník vyznačí korektury, grafik je opraví ve zdrojovém souboru. Zákazník zkontroluje náhled na monitoru a u barevných zakázek nátisk. Když souhlasí, podepíše imprimatur. Potom následuje archová montáž, RIP, osvit desek a při tisku kontrola škály denzitometrem."},
+{q:'Co představuje v předtiskové přípravě náhled? Jaké druhy náhledu znáš? <span class="pill">ústní · 4 body v písemce</span>',h:'Tip: obrazovka, barvy na papíře, kalibrace, softproof, tištěný náhled.',
+ p:[["vizuální kontrola na obrazovce",["obrazovk|monitor|displej"],1,"Náhled slouží k vizuální kontrole tiskových informací na obrazovce."],
+    ["co je vidět, se víceméně vytiskne",["videt|vytiskne|vypadat"],0,"U většiny programů platí, že co je vidět, to se víceméně vytiskne."],
+    ["barvy budou spíš méně",["(barv|barev).{0,60}(mene|horsi|jine|slabs|neodpovid|orientac)|(mene|orientac).{0,30}(barv|barev)"],1,"U barev je třeba počítat s tím, že vytištěno bude spíše méně."],
+    ["kalibrovaný monitor, ICC profil",["kalibr|icc|profil"],0,"Náhled barev má smysl jen na kalibrovaném monitoru s ICC profilem tisku."],
+    ["softproof – vzdálený náhled",["soft|vzdalen|na dalku|internet"],0,"Softproof: náhled na kalibrovaném monitoru, zákazník ho může schválit na dálku."],
+    ["tištěný náhled – kontrola obsahu",["tisten|vytisk|laser|tiskarn"],0,"Tištěný náhled z laserové tiskárny slouží ke kontrole obsahu, ne barev."]],
+ e:[["nahled.{0,40}(fyzick|papir).{0,20}(kopi|vytisk)","Fyzická kopie vzniká u nátisku. Tištěný náhled se nepoužívá ke kontrole barev."],["nahled.{0,30}zavazn","Náhled není závazný pro barvy."]],
+ m:"Náhled slouží k vizuální kontrole tiskových informací na obrazovce. U většiny programů platí, že to, co je vidět, bude víceméně vytištěno. U barev je ale třeba počítat s tím, že na papíře budou spíše méně zářivé, protože monitor svítí a papír světlo jen odráží. Aby náhled barev dával smysl, musí být monitor kalibrovaný a program musí použít ICC profil tisku – ve Photoshopu Zobrazení → Nátisk barev. Takovému náhledu se říká softproof. Při vzdáleném softproofu zákazník zkontroluje a schválí data na svém kalibrovaném monitoru přes internet. Tištěný náhled je výtisk na laserové nebo inkoustové tiskárně a slouží ke kontrole obsahu, překlepů a pořadí stran, ne barev."},
+{q:'Co představuje v předtiskové přípravě nátisk? Jaké jsou druhy nátisku a čím se liší od náhledu? <span class="pill">ústní · 5 + 1 bod v písemce</span>',h:'Tip: zkušební otisk, před nákladem, stejný papír a barvy, ČSN, druhy, fyzická kopie.',
+ p:[["zkušební otisk",["zkusebn|otisk|vytisk"],1,"Nátisk je zkušební otisk tiskové formy, zejména ilustrační."],
+    ["před tiskem nákladu",["pred.{0,20}(tisk|naklad)"],1,"Dělá se před tiskem vlastního nákladu."],
+    ["stejný papír, barvy, technika",["stejn"],1,"Musí být na stejném papíru, stejnými barvami, stejnou technikou."],
+    ["ČSN – technický a právní význam",["csn|norm|pravn"],0,"Podmínky nátisku jsou v ČSN a mají technický i právní význam."],
+    ["pro tiskárnu i zákazníka",["zakaznik|zadavatel|tiskarn|zpracovatel"],0,"Slouží zpracovateli i zadavateli k posouzení grafického účinku."],
+    ["druhy – klasický, analogový, digitální",["digitaln|analog|cromalin|kromalin|klasick|stroj"],1,"Klasický (na tiskovém stroji), analogový (Cromalin), digitální."],
+    ["rozdíl – fyzická kopie",["fyzick|papir|kopi|v ruce|drzim"],1,"Při nátisku vznikne na rozdíl od náhledu fyzická kopie."]],
+ e:[["natisk.{0,30}(na monitoru|obrazovce)","Nátisk není na monitoru – to je náhled."],["natisk.{0,40}po tisku","Nátisk se dělá před tiskem nákladu, ne po něm."]],
+ m:"Nátisk je zkušební otisk – hlavně obrazových částí – ve více barvách, který se dělá před tiskem vlastního nákladu. Slouží tiskárně i zákazníkovi k posouzení grafického účinku a u barvotisku k přezkoušení barev z jednotlivých forem. Podmínky nátisku jsou v ČSN a mají technický i právní význam: nátisk musí být na stejném papíru, stejnými barvami, stejnou technikou tisku a ve stanoveném počtu výtisků. Podle vzniku rozlišujeme klasický nátisk (na tiskovém stroji), analogový nátisk, například Cromalin, a digitální nátisk na kalibrovaném plotru. Od náhledu se liší tím, že vznikne fyzická kopie – náhled je jen na obrazovce."},
+{q:'Co je certifikovaný digitální nátisk? Jak se ověřuje? <span class="pill">ústní</span>',h:'Tip: kalibrovaná tiskárna, standardní profil, proužek, spektrofotometr, norma, štítek, závaznost.',
+ p:[["digitální nátisk – kalibrovaná tiskárna",["kalibr|plotr|naticov|natiskov|inkoust"],0,"Vytiskne se na kalibrované nátiskové tiskárně."],
+    ["standardní profil tisku",["fogra|profil|standard"],0,"Podle standardního profilu tisku, např. FOGRA39 nebo FOGRA51."],
+    ["kontrolní proužek (Media Wedge)",["prouz|wedge|klin|skal"],1,"Na okraji je kontrolní proužek Ugra/Fogra Media Wedge."],
+    ["změření spektrofotometrem",["spektro|zmer|mer"],1,"Proužek se změří spektrofotometrem."],
+    ["odchylka ΔE v toleranci normy",["delta|δe|de |odchyl|toleranc"],0,"Program spočítá odchylku ΔE – musí být v toleranci."],
+    ["ISO 12647-7",["12647|iso"],1,"Norma pro nátisky je ISO 12647-7."],
+    ["štítek s výsledkem",["stitek|certifik|protokol|vysledek"],0,"Nátisk dostane štítek s výsledkem měření."],
+    ["závazný – tiskne se podle něj",["zavazn|smluvn|reklamac|podle nej"],1,"Je závazný – zákazník ho podepíše, tiskař podle něj tiskne."]],
+ e:[["certifikovan.{0,40}(monitor|obrazovk)","Certifikovaný nátisk je výtisk, ne kontrola na monitoru."],["certifikovan.{0,50}denzitometr","Nátisk se ověřuje spektrofotometrem (měří barvy v Lab), denzitometr měří optickou hustotu na tiskovém archu."]],
+ m:"Certifikovaný digitální nátisk je digitální nátisk, u kterého je měřením ověřeno, že barvy odpovídají standardu tisku – proto se mu říká i ověřený (verifikovaný) nebo smluvní nátisk. Vytiskne se na kalibrované nátiskové tiskárně podle standardního profilu tisku, například FOGRA51. Na okraji má kontrolní proužek Ugra/Fogra Media Wedge, který se změří spektrofotometrem. Program spočítá odchylky ΔE od vzoru. Když jsou v toleranci normy ISO 12647-7, nátisk dostane štítek s výsledkem – profil, datum, naměřené hodnoty a vyhovuje. Takový nátisk je závazný: zákazník ho podepíše, tiskař podle něj tiskne a posuzují se podle něj reklamace. Hodnotí se při světle D50."},
+{q:'Jaké základní části mají měkké vazby? Jak se měkké vazby dělí a k čemu se používají? <span class="pill">ústní · 2 + 4 body v písemce</span>',h:'Tip: blok a obálka, V1 až V4 s názvy, příklady použití.',
+ p:[["knižní blok",["blok"],1,"Základní části: knižní blok…"],
+    ["kartonová obálka",["obalk|karton"],1,"…a kartonová obálka."],
+    ["V1 sešitová",["v1.{0,30}sesit|sesitov"],1,"V1 = sešitová měkká vazba."],
+    ["V2 lepená",["v2.{0,30}lepen|lepen"],1,"V2 = lepená měkká vazba."],
+    ["V3 bloková",["blokov"],0,"V3 = bloková měkká vazba."],
+    ["V4 šitá nití",["v4|nit"],0,"V4 = šitá měkká vazba – nití."],
+    ["využití – časopisy, katalogy, paperbacky",["casopis|katalog|paperback|program|rocenk|brozur"],1,"V1 časopisy, katalogy, programy; V2 paperbacky, silné katalogy, ročenky."]],
+ e:[["v1.{0,25}lepen","V1 není lepená – je sešitá drátěnými skobkami."],["v2.{0,25}(sesit|skob)","V2 se nešije drátem – drží ji lepidlo."],["mekk.{0,30}tuh.{0,10}desk","Měkká vazba nemá tuhé desky, ale kartonovou obálku."]],
+ m:"Měkká vazba má dvě základní části: knižní blok a kartonovou (papírovou) obálku. Výrobek se jmenuje brožura. Měkké vazby jsou V1 až V4. V1 je sešitová měkká vazba – složky jsou vložené do sebe a ve hřbetu sešité drátěnými skobkami. V2 je lepená měkká vazba – složky jsou na sebe, hřbet se odfrézuje a listy drží lepidlo. V3 je bloková – blok je sešitý skobkami shora. V4 je šitá – složky jsou sešité nití, je to nejpevnější měkká vazba. V1 se používá pro tenké časopisy, katalogy a programy, V2 pro paperbacky, silné časopisy, katalogy a ročenky, V4 pro odolné příručky."},
+{q:'Pojmenuj vazbu V1. Popiš operace při výrobě vazby V1. <span class="pill">ústní · 5 bodů v písemce</span>',h:'Tip: název, snášení, obálka, šití, ořez.',
+ p:[["sešitová měkká vazba",["sesitov"],1,"V1 = sešitová měkká vazba (sešitová brožura)."],
+    ["snesení vkládáním do sebe",["do sebe|vklad|strisk"],1,"Snesení knižních složek vkládáním do sebe."],
+    ["obálka 1× rýhovaná",["(jedenkrat|1x|1 x|jednou|jedn).{0,25}ryh|ryh.{0,20}(jedenkrat|1x|jednou)"],1,"Vložení bloku do jedenkrát rýhované obálky."],
+    ["sešití drátěnými skobkami",["skobk|drat|sponk"],1,"Sešití kompletu drátěnými skobkami na drátošicím stroji."],
+    ["2–4 skobky / drátošicí stroj",["2.{0,3}4|dratosic|stroj"],0,"2–4 skobky podle formátu, drátošicí stroj."],
+    ["ořez ze tří stran",["tri stran|3 stran|trojrez|orez|oriz"],1,"Ořez ze tří stran."]],
+ e:[["v1.{0,40}na sebe","U V1 se složky snášejí do sebe (vkládáním), ne na sebe."],["v1.{0,60}(frez|lepidl)","U V1 se hřbet nefrézuje ani nelepí – šije se drátem."],["v1.{0,60}(4x|ctyrikrat) ryh","Obálka V1 je rýhovaná jen jednou."]],
+ m:"Vazba V1 je sešitová měkká vazba (sešitová brožura). Vytištěné archy se složí na složky. Knižní složky se snesou vkládáním do sebe, blok se vloží do jedenkrát rýhované obálky a komplet se sešije drátěnými skobkami na drátošicím stroji – dvěma až čtyřmi podle formátu brožury, méně často nití po celé délce hřbetu. Nakonec se brožura ořízne ze tří stran. Celou výrobu zvládne snášecí drátošicí stroj."},
+{q:'Pojmenuj vazbu V2. Popiš operace, které provádí linka pro výrobu vazby V2. <span class="pill">ústní · 5 bodů v písemce</span>',h:'Tip: název, snášení, frézování, zdrsnění, lepidlo, obálka, ořez.',
+ p:[["lepená měkká vazba",["lepen"],1,"V2 = lepená měkká vazba (lepená brožura)."],
+    ["snesení na sebe",["na sebe|za sebou"],1,"Snesení složek na sebe."],
+    ["odfrézování hřbetu",["frez"],1,"Odfrézování hřbetních lomů."],
+    ["zdrsnění a kartáčování",["zdrs|kartac"],0,"Zdrsňování a kartáčování hřbetu."],
+    ["lepidlo na hřbet a boky (5 mm)",["lepidl"],1,"Nanesení disperzního nebo tavného lepidla na hřbet a boky v šíři 5 mm."],
+    ["obálka 4× rýhovaná, zalisování",["(4x|4 x|ctyrikrat|ctyri).{0,25}ryh|zalis|zaves"],1,"Zavěšení a zalisování bloku do 4× rýhované obálky."],
+    ["ořez ze tří stran",["tri stran|3 stran|trojrez|orez|oriz"],1,"Ořez ze tří stran."]],
+ e:[["v2.{0,40}do sebe","U V2 se složky snášejí na sebe, ne do sebe."],["v2.{0,60}skob","V2 se nešije skobkami – drží ji lepidlo."]],
+ m:"Vazba V2 je lepená měkká vazba (lepená brožura). Linka nejdřív snese složky na sebe, pak odfrézuje hřbetní lomy, takže vzniknou jednotlivé listy. Hřbet se zdrsní a okartáčuje, aby lépe držel lepidlo. Na hřbet a na boky bloku v šíři asi 5 mm se nanese disperzní nebo tavné lepidlo. Blok se zavěsí do čtyřikrát rýhované obálky a zalisuje se. Nakonec se brožura ořízne ze tří stran."}
+];
+
+/* ---------- hry ---------- */
+const PF=[ /* 0 projde, 1 neprojde */
+["Fotky jsou v RGB a nemají profil.",1,"Pro tisk musí být barvy v CMYK s ICC profilem tisku."],
+["Všechna písma jsou v PDF vložená.",0,"Vložená písma jsou v pořádku."],
+["Fotka z webu má 72 ppi.",1,"Pro tisk je potřeba asi 300 ppi."],
+["Obrázek do kraje má spadávku 3 mm.",0,"Spadávka je správně."],
+["Text je 1 mm od ořezu.",1,"Text musí být v bezpečné zóně, pár milimetrů od ořezu."],
+["V PDF je přímá barva, kterou zákazník neobjednal.",1,"Přímá barva = deska navíc. Převede se na CMYK."],
+["PDF/X-1a v CMYK s ořezovými značkami.",0,"Takové PDF tiskárny chtějí."],
+["Černý text je složený z C100 M100 Y100 K100.",1,"Registrační černá – text se převede na čistou černou K100."]
+];
+const NN=[ /* 0 náhled, 1 nátisk, 2 certifikovaný nátisk */
+["Grafik zapne ve Photoshopu Ctrl + Y a dívá se na monitor.",0,"Kontrola na obrazovce = náhled."],
+["Zkušební otisk na stejném papíru a stejnými barvami jako náklad.",1,"Zkušební fyzický otisk = nátisk."],
+["Výtisk má změřený proužek Fogra Media Wedge a štítek „vyhovuje“.",2,"Změřený proužek a štítek = certifikovaný nátisk."],
+["Zákazník dostane PDF e-mailem a schválí ho na svém monitoru.",0,"Vzdálený náhled (softproof) – jen na obrazovce."],
+["Cromalin z filmových výtažků.",1,"Analogový nátisk."],
+["Barevnost se reklamuje jen podle něj.",2,"Závazný je certifikovaný nátisk."],
+["Výtisk z kancelářské laserové tiskárny ke kontrole překlepů.",0,"Tištěný (kontrolní) náhled – obsah, ne barvy."],
+["Zkušební tisk z tiskové formy na tiskovém stroji.",1,"Klasický nátisk (na tiskovém stroji, „mokrý“)."]
+];
+const VZ=[ /* 0 V1, 1 V2, 2 V3, 3 V4 */
+["časopis o 48 stranách",0,"Tenký časopis = sešitová vazba V1."],
+["katalog o 300 stranách s potištěným hřbetem",1,"Silný blok a plochý hřbet = lepená vazba V2."],
+["program divadla o 16 stranách",0,"Pár stran = V1."],
+["paperback – román o 350 stranách",1,"Paperback = lepená vazba V2."],
+["odborná příručka, která se denně otvírá a musí vydržet",3,"Nejpevnější měkká vazba = šitá nití V4."],
+["silný blok sešitý drátěnými skobkami shora",2,"Skobky shora (naplocho) = bloková vazba V3."],
+["diplomová práce v měkké obálce",1,"Lepená vazba V2."],
+["školní sešit s 20 listy",0,"Sešit je sešitý drátem ve hřbetu = V1."]
+];
+const OG=["Snesení složek na sebe","Odfrézování hřbetních lomů","Zdrsnění a kartáčování hřbetu","Nanesení lepidla na hřbet a boky","Zavěšení a zalisování do obálky","Ořez ze tří stran"];
+/* měření nátisku – odchylky ΔE pro 12 políček proužku */
+const MER=[
+ {n:'Nátisk A – kalibrovaná tiskárna',d:[0.8,1.1,0.6,0.9,1.4,1.2,0.7,1.0,1.8,2.1,1.5,0.9]},
+ {n:'Nátisk B – tiskárna bez kalibrace',d:[1.2,6.4,2.0,1.1,3.8,7.2,1.6,2.2,5.1,4.4,6.0,1.3]}
+];
+const MER_LIM=3;
+
+window.MM_T22=MM_T;
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+let lastBranch=null;
+(function buildMap(){
+  const root=document.getElementById('mindmap');
+  const center=document.createElement('div');
+  center.className='mm-center';
+  center.innerHTML=MM_CENTER;
+  const pos={c:[1,1],m:[1,2],y:[3,1],k:[3,2]};
+  [MAP[0],center,MAP[2],MAP[1],MAP[3]].forEach(b=>{
+    if(b===center){root.appendChild(center);return;}
+    const el=document.createElement('div');
+    el.className='mm-branch '+b.k+' '+b.side;
+    el.dataset.k=b.k;el.id='mm-'+b.k;
+    let h='<h4><span class="num">'+b.n+'</span>'+b.t+'</h4><div class="chips">';
+    b.items.forEach((it,i)=>{h+='<button class="chip" aria-expanded="false" data-i="'+i+'">'+it[0]+'</button>';});
+    h+='</div><div class="hint" aria-live="polite"></div><a class="goto" href="'+b.link+'">→ podrobně v souhrnu</a>';
+    el.innerHTML=h;
+    const hint=el.querySelector('.hint');
+    el.querySelectorAll('.chip').forEach(ch=>{
+      ch.addEventListener('click',()=>{
+        const open=ch.getAttribute('aria-expanded')==='true';
+        el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+        if(open){hint.classList.remove('show');return;}
+        ch.setAttribute('aria-expanded','true');
+        const it=b.items[+ch.dataset.i];
+        hint.innerHTML='<b>'+it[0]+'</b>'+it[1];
+        hint.classList.add('show');lastBranch=el;
+      });
+    });
+    el.querySelector('.goto').addEventListener('click',()=>{lastBranch=el;});
+    el._b=b;
+    root.appendChild(el);
+  });
+  function reorder(){
+    const wide=window.matchMedia('(min-width:861px)').matches;
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const k=el.dataset.k;
+      el.style.gridColumn=wide?pos[k][0]:'';el.style.gridRow=wide?pos[k][1]:'';
+      el.style.order=wide?'':({c:1,m:2,y:3,k:4})[k];
+    });
+    center.style.order=wide?'':0;
+  }
+  reorder();window.addEventListener('resize',reorder);
+  document.getElementById('mmOpen').onclick=()=>{
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const b=el._b;const hint=el.querySelector('.hint');
+      hint.innerHTML=b.items.map(it=>'<b>'+it[0]+'</b>'+it[1]).join('<br style="margin-bottom:6px">');
+      hint.classList.add('show');
+      el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','true'));
+    });
+  };
+  document.getElementById('mmClose').onclick=()=>{
+    root.querySelectorAll('.hint').forEach(h=>h.classList.remove('show'));
+    root.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+  };
+})();
+
+
+/* ---------- ŠVP checklist ---------- */
+(function(){
+  const boxes=[...document.querySelectorAll('#svpList input')];
+  const out=document.getElementById('svpCount');
+  let st={};try{st=JSON.parse(store.get('t22-svp','{}'))}catch(e){}
+  function upd(){const n=boxes.filter(b=>b.checked).length;out.textContent='Umím: '+n+' / '+boxes.length+(n===boxes.length?' 🎉 Jsi připraven/a!':'');}
+  boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener('change',()=>{st[b.id]=b.checked;store.set('t22-svp',JSON.stringify(st));upd();});});
+  upd();
+})();
+
+
+/* ---------- KVÍZ ---------- */
+(function(){
+  const box=document.getElementById('quiz'),sc=document.getElementById('score');
+  document.getElementById('qCount').textContent=QUIZ.length;
+  let right=0,done=0;
+  function render(){
+    box.innerHTML='';right=0;done=0;sc.textContent='';
+    QUIZ.forEach((q,qi)=>{
+      const d=document.createElement('div');d.className='q';
+      d.innerHTML='<div class="qt">'+(qi+1)+'. '+q[0]+'</div><div class="opts">'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join('')+'</div><div class="fb"></div>';
+      d.querySelectorAll('.o').forEach(b=>b.addEventListener('click',()=>{
+        if(d.classList.contains('done'))return;
+        d.classList.add('done');done++;
+        const i=+b.dataset.i;
+        d.querySelectorAll('.o')[q[2]].classList.add('right');
+        if(i===q[2]){right++;d.querySelector('.fb').innerHTML='<b style="color:var(--ok)">Správně!</b> '+q[3];}
+        else{b.classList.add('wrong');d.querySelector('.fb').innerHTML='<b style="color:var(--bad)">Tentokrát ne.</b> '+q[3];}
+        if(done===QUIZ.length)sc.textContent='Výsledek: '+right+' / '+QUIZ.length+(right>=QUIZ.length*0.9?' · výborně, jsi připraven/a!':right>=QUIZ.length*0.7?' · dobrý výsledek, projdi si ještě otázky, ve kterých jsi chyboval/a.':' · vrať se k myšlenkové mapě a zkus to znovu.');
+      }));
+      box.appendChild(d);
+    });
+  }
+  render();document.getElementById('quizReset').onclick=render;
+})();
+
+
+/* ---------- plovoucí šipka zpět na mapu ---------- */
+(function(){
+  const fab=document.getElementById('fabMap'),mapa=document.getElementById('mapa');
+  function goBack(e){if(e)e.preventDefault();const t=lastBranch||mapa;t.scrollIntoView({behavior:'smooth',block:lastBranch?'center':'start'});}
+  fab.addEventListener('click',goBack);
+  document.querySelectorAll('[data-ret]').forEach(a=>a.addEventListener('click',goBack));
+  function upd(){fab.classList.toggle('show', mapa.getBoundingClientRect().bottom < 0);}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+
+
+/* ---------- TEST PSANÍM ---------- */
+(function(){
+  const root=document.getElementById('writeTest');
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ');
+  const test=(t,alts)=>alts.some(a=>a.split('&&').every(part=>{try{return new RegExp(part).test(t)}catch(e){return false}}));
+  WT.forEach((w,i)=>{
+    const d=document.createElement('div');d.className='wt';
+    d.innerHTML='<div class="qt">'+(i+1)+'. '+w.q+'</div><div class="qh">'+w.h+'</div>'+
+      '<textarea placeholder="Napiš odpověď vlastními slovy, jako bys psal/a test nebo mluvil/a u zkoušky…" aria-label="Odpověď na otázku '+(i+1)+'"></textarea>'+
+      '<div class="acts"><button class="btn pri" data-a="eval">Vyhodnotit</button><button class="btn" data-a="model">Ukázat vzorovou odpověď</button><button class="btn" data-a="clear">Smazat</button><span class="wc">0 slov</span></div>'+
+      '<div class="out"></div><div class="model"><b class="t">Vzorová odpověď</b>'+w.m+'</div>';
+    const ta=d.querySelector('textarea'),out=d.querySelector('.out'),model=d.querySelector('.model'),wc=d.querySelector('.wc');
+    const key='t22-wt-'+i;
+    ta.value=store.get(key,'');
+    const count=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=n+(n===1?' slovo':n>=2&&n<=4?' slova':' slov');return n;};
+    count();
+    ta.addEventListener('input',()=>{store.set(key,ta.value);count();});
+    d.querySelector('[data-a=eval]').onclick=()=>{
+      const n=count();
+      if(n<10){out.innerHTML='<div class="fbbox fb-miss"><h4>Napiš víc</h4>Na vyhodnocení je to zatím málo (počet slov: '+n+'). Napiš aspoň 3–4 věty.</div>';out.classList.add('show');return;}
+      const t=norm(ta.value);
+      const hit=[],miss=[];
+      w.p.forEach(p=>{(test(t,p[1])?hit:miss).push(p);});
+      const errs=w.e.filter(e=>{try{return new RegExp(e[0]).test(t)}catch(x){return false}});
+      const core=w.p.filter(p=>p[2]),coreHit=hit.filter(p=>p[2]).length;
+      const pct=Math.round(hit.length/w.p.length*100);
+      let v;
+      if(coreHit===core.length&&!errs.length) v='🎉 Výborně! Máš všechny hlavní body'+(miss.length?', přidej ještě bonusy níže.':' i všechny bonusy.');
+      else if(coreHit>=Math.ceil(core.length*0.6)) v='👍 Dobrý základ. Doplň chybějící body a odpověď bude na jedničku.';
+      else v='💪 Zatím chybí dost důležitých věcí. Projdi si souhrn a zkus to znovu.';
+      let h='<div class="verdict">'+v+'</div><div class="meter"><i style="width:'+pct+'%"></i></div><div class="small muted">Zmínil/a jsi '+hit.length+' z '+w.p.length+' bodů · hlavních '+coreHit+' z '+core.length+'</div>';
+      if(hit.length)h+='<div class="fbbox fb-ok"><h4>✔ Zmínil/a jsi</h4><ul>'+hit.map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+p[0]+'</li>').join('')+'</ul></div>';
+      if(miss.length)h+='<div class="fbbox fb-miss"><h4>✚ Chybí ti</h4><ul>'+miss.sort((a,b)=>b[2]-a[2]).map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+'<b>'+p[0]+'</b>: '+p[3]+'</li>').join('')+'</ul></div>';
+      if(errs.length)h+='<div class="fbbox fb-err"><h4>⚠ Zkontroluj, jestli tu nemáš chybu</h4><ul>'+errs.map(e=>'<li>'+e[1]+'</li>').join('')+'</ul></div>';
+      h+='<p class="small muted">Vyhodnocení hledá klíčová slova, takže není dokonalé. Porovnej si svou odpověď se vzorovou.</p>';
+      out.innerHTML=h;out.classList.add('show');model.classList.add('show');
+    };
+    d.querySelector('[data-a=model]').onclick=()=>model.classList.toggle('show');
+    d.querySelector('[data-a=clear]').onclick=()=>{ta.value='';store.set(key,'');count();out.classList.remove('show');model.classList.remove('show');};
+    root.appendChild(d);
+  });
+})();
+function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.innerHTML=IMG[d.dataset.img]();});}
+vyplnObrazky();
+/* ---------- obecná hra „vyber správně“ ---------- */
+function hra(boxId,scoreId,rows){
+  const box=document.getElementById(boxId),sc=document.getElementById(scoreId);let ok=0,done=0;
+  rows.forEach((r,ri)=>{
+    const d=document.createElement('div');d.className='sg-row';
+    const order=shuffle(r.opts.map((o,i)=>i));
+    d.innerHTML='<div class="sg-t">'+(ri+1)+'. '+r.q+'</div><div class="sg-b">'+order.map(i=>'<button type="button" data-i="'+i+'" style="'+(r.style||'')+'">'+r.opts[i]+'</button>').join('')+'</div><div class="sg-f small"></div>';
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(d.classList.contains('done'))return;d.classList.add('done');done++;
+      const i=+b.dataset.i,right=i===r.ok;if(right)ok++;
+      d.querySelector('button[data-i="'+r.ok+'"]').classList.add('right');if(!right)b.classList.add('wrong');
+      d.querySelector('.sg-f').innerHTML=(right?'<b style="color:var(--ok)">Správně!</b> ':'<b style="color:var(--bad)">Tentokrát ne.</b> ')+r.why;
+      sc.textContent='Správně '+ok+' z '+done+(done===rows.length?(ok===rows.length?' · výborně!':' · projdi si ještě vysvětlení u chyb.'):'');
+    });
+    box.appendChild(d);
+  });
+}
+/* ---------- navigace: aktivní sekce ---------- */
+(function(){
+  const links=[...document.querySelectorAll('nav.toc a')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+})();
+
+/* ---------- přepínač motivu ---------- */
+(function(){
+  const btn=document.getElementById('themeBtn'),r=document.documentElement;
+  const t=store.get('t22-theme','');if(t)r.setAttribute('data-theme',t);
+  btn.onclick=()=>{
+    const dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const n=dark?'light':'dark';r.setAttribute('data-theme',n);store.set('t22-theme',n);
+  };
+})();
+
+/* ---------- hra: seřaď výrobu V2 ---------- */
+(function(){
+  const pool=document.getElementById('ogPool'),done=document.getElementById('ogDone'),msg=document.getElementById('ogMsg');
+  let n=0;
+  function start(){
+    n=0;done.innerHTML='';msg.textContent='';pool.innerHTML='';
+    shuffle(OG.map((t,i)=>i)).forEach(i=>{
+      const b=document.createElement('button');b.type='button';b.className='og-card';b.textContent=OG[i];
+      b.onclick=()=>{
+        if(i===n){const li=document.createElement('li');li.className=n<3?'m':'k';li.textContent=OG[i];done.appendChild(li);b.remove();n++;
+          msg.innerHTML=n===OG.length?'<b style="color:var(--ok)">🎉 Výborně! Postup máš ve správném pořadí.</b>':'';}
+        else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');msg.innerHTML='Tohle ještě ne. Co přijde po kroku „'+(n?OG[n-1]:'začátek')+'“?';setTimeout(()=>b.classList.remove('shake'),450);}
+      };
+      pool.appendChild(b);
+    });
+  }
+  document.getElementById('ogReset').onclick=start;start();
+})();
+
+/* ---------- měření nátisku spektrofotometrem ---------- */
+(function(){
+  const box=document.getElementById('merSvg');if(!box)return;
+  const out=document.getElementById('merOut'),go=document.getElementById('merGo');
+  let cur=0,timer=null;
+  const W=12,X0=30,PW=200/W;
+  function draw(pos,shown){
+    const d=MER[cur].d;
+    let s=`<rect width="260" height="96" fill="#fff"/><rect x="22" y="6" width="216" height="84" fill="#fff" stroke="#64748b"/>`+fotka(30,12,200,40);
+    s+=klin(X0,58,200,12,W);
+    for(let i=0;i<shown;i++){const ok=d[i]<=MER_LIM;s+=`<text x="${X0+i*PW+PW/2}" y="81" font-size="6.5" font-weight="800" text-anchor="middle" fill="${ok?'#1f8a4c':'#c62828'}" font-family="system-ui,Arial">${d[i].toFixed(1).replace('.',',')}</text>`;}
+    if(pos>=0)s+=spektro(X0+pos*PW+PW/2,64,.9);
+    box.innerHTML=S('0 0 260 96',s);
+  }
+  function verdict(){
+    const d=MER[cur].d,bad=d.filter(v=>v>MER_LIM).length,avg=d.reduce((a,b)=>a+b,0)/d.length;
+    const ok=bad===0;
+    out.innerHTML='<div class="fbbox '+(ok?'fb-ok':'fb-err')+'"><h4>'+(ok?'✔ Vyhovuje – certifikovaný nátisk':'✘ Nevyhovuje – není to certifikovaný nátisk')+'</h4>'+
+      'Průměrná odchylka ΔE: <b>'+avg.toFixed(1).replace('.',',')+'</b> · políček mimo toleranci: <b>'+bad+' z '+d.length+'</b>.<br>'+
+      (ok?'Nátisk dostane štítek s výsledkem měření. Zákazník ho může podepsat a tiskař podle něj tiskne.':'Barvy se liší od standardu. Tiskárnu je potřeba zkalibrovat a nátisk vytisknout znovu. Takový nátisk nesmí sloužit jako závazný vzor.')+'</div>';
+  }
+  function setCur(i){cur=i;clearInterval(timer);out.innerHTML='';draw(-1,0);document.querySelectorAll('#merBtns button').forEach(b=>b.classList.toggle('on',+b.dataset.n===i));go.disabled=false;}
+  document.querySelectorAll('#merBtns button').forEach(b=>b.onclick=()=>setCur(+b.dataset.n));
+  go.onclick=()=>{clearInterval(timer);out.innerHTML='';go.disabled=true;let i=0;draw(0,0);
+    timer=setInterval(()=>{i++;draw(Math.min(i,W-1),i);if(i>=W){clearInterval(timer);draw(-1,W);verdict();go.disabled=false;}},170);};
+  setCur(0);
+})();
+
+/* ---------- výroba V1 a V2 (krokovač s přepínačem) ---------- */
+(function(){
+  const st=document.getElementById('krStage');if(!st)return;
+  const NAME={v1:'V1 – sešitová',v2:'V2 – lepená'};
+  let t='v1',i=0;const dots=document.getElementById('krDots');
+  function mkDots(){dots.innerHTML='';KR_STEPS[t].forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Krok '+(k+1));b.onclick=()=>{i=k;draw();};dots.appendChild(b);});}
+  function draw(){
+    const L=KR_STEPS[t];
+    st.innerHTML='<svg viewBox="0 0 260 130" xmlns="http://www.w3.org/2000/svg">'+KR[t](i)+'</svg>';
+    document.getElementById('krNo').textContent='Krok '+(i+1)+' / '+L.length;
+    document.getElementById('krG').textContent=NAME[t];
+    document.getElementById('krT').textContent=(i+1)+'. '+L[i][0];
+    document.getElementById('krD').textContent=L[i][1];
+    document.getElementById('krPrev').disabled=i===0;document.getElementById('krNext').disabled=i===L.length-1;
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+    document.querySelectorAll('#krBtns button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+  }
+  document.querySelectorAll('#krBtns button').forEach(b=>b.onclick=()=>{t=b.dataset.t;i=0;mkDots();draw();});
+  document.getElementById('krPrev').onclick=()=>{if(i>0){i--;draw();}};
+  document.getElementById('krNext').onclick=()=>{if(i<KR_STEPS[t].length-1){i++;draw();}};
+  mkDots();draw();
+})();
+
+hra('pfGame','pfScore',PF.map(h=>({q:h[0],opts:['projde','neprojde'],ok:h[1],why:h[2]})));
+hra('nnGame','nnScore',NN.map(h=>({q:h[0],opts:['náhled','nátisk','certifikovaný nátisk'],ok:h[1],why:h[2]})));
+hra('vzGame','vzScore',VZ.map(h=>({q:h[0],opts:['V1','V2','V3','V4'],ok:h[1],why:h[2]})));
+
+</script>
+<!-- ===== návrat mezi tématy (tlačítko „Zpět na téma“) ===== -->
+<style>
+.nav-back{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:40;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.92rem;border:0;border-radius:99px;padding:11px 18px 11px 14px;background:#00a3e0;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);max-width:calc(100% - 140px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-back .ar{font-size:1.15rem;line-height:1}
+.nav-back .x{margin-left:6px;opacity:.75;font-weight:800;padding:0 2px}
+@media (max-width:520px){.nav-back{bottom:68px;left:14px;transform:none;max-width:calc(100% - 28px)}}
+@media print{.nav-back{display:none!important}}
+</style>
+<script>
+(function(){
+  const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  const norm=p=>p.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  const here=norm(location.pathname);
+  const badge=document.querySelector('.badge');
+  const m=((badge&&badge.textContent)||document.title).match(/Téma č\. ?(\d+)/);
+  const name=m?'téma č. '+m[1]:'předchozí téma';
+  let st=[];try{st=JSON.parse(ss.get('navBackStack')||'[]')}catch(e){}
+  const save=()=>ss.set('navBackStack',JSON.stringify(st.slice(-10)));
+  /* vrátil/a jsem se sem: obnov místo čtení */
+  let r=null;try{r=JSON.parse(ss.get('navRestore')||'null')}catch(e){}
+  if(r&&r.path===here){
+    ss.set('navRestore','null');
+    const go=()=>window.scrollTo({top:r.y,left:0,behavior:'instant'});
+    go();window.addEventListener('load',()=>{go();setTimeout(go,250);});
+  }
+  /* záznamy, které začínají na této stránce, jsou už vyřízené */
+  while(st.length&&st[st.length-1].path===here)st.pop();
+  save();
+  /* proklik na jiné téma: zapamatuj si, odkud jdu */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    let u;try{u=new URL(a.href,location.href)}catch(x){return}
+    if(u.origin!==location.origin)return;
+    const to=norm(u.pathname);
+    if(to===here||!/\/tema-\d+[^/]*\/$/.test(to))return;
+    st.push({path:here,href:location.href.split('#')[0],y:Math.round(window.scrollY),name:name,to:to});save();
+  },true);
+  /* přišel/přišla jsem odjinud: ukaž tlačítko zpět */
+  const top=st[st.length-1];
+  if(top&&top.to===here){
+    const b=document.createElement('button');
+    b.className='nav-back';b.type='button';
+    b.setAttribute('aria-label','Zpět na '+top.name+' tam, kde jsi četl/a');
+    b.innerHTML='<span class="ar">←</span> Zpět na '+top.name+'<span class="x" title="Skrýt" aria-label="Skrýt">×</span>';
+    b.addEventListener('click',e=>{
+      if(e.target.classList.contains('x')){st.pop();save();b.remove();return;}
+      st.pop();save();
+      ss.set('navRestore',JSON.stringify({path:top.path,y:top.y}));
+      location.href=top.href;
+    });
+    document.body.appendChild(b);
+  }
+})();
+</script>
+<script id="mm-jump">
+/* ---------- skok z pojmu v myšlenkové mapě přímo na jeho podnadpis v souhrnu ----------
+   MM_T: pro každou větev (c, m, y, k) seznam cílů ve stejném pořadí jako pojmy v mapě.
+   Cíl = začátek textu podnadpisu (nebo zvýrazněné položky); "@selektor" = prvek podle CSS. */
+(function(){
+  const MM_T=window.MM_T22;
+  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+  const HEAD='h2,h3,h4,h5,summary';
+  const ANY=HEAD+',.nm,.t,.lbl,dt,th,figcaption,b,strong,li,p,dd,td';
+  const LINKS=new Set([...document.querySelectorAll('.mm-branch .goto')].map(a=>a.getAttribute('href').slice(1)));
+  const END=new Set(['svp','test','kviz','potitko','mapa','cesta']);
+  function scopeOf(sec){
+    const all=[...document.querySelectorAll('section[id]')];let i=all.indexOf(sec);
+    if(i<0)return [sec];const out=[sec];
+    for(i++;i<all.length;i++){const id=all[i].id;if(LINKS.has(id)||END.has(id))break;out.push(all[i]);}
+    return out;
+  }
+  const bad=el=>el.closest('.mm-branch,#mapa,#svp,#test,#kviz');
+  function locate(roots,target){
+    if(target.charAt(0)==='@'){for(const r of roots){const e=r.querySelector(target.slice(1));if(e&&!bad(e))return e;}return null;}
+    const n=norm(target);
+    for(const sel of [HEAD,ANY]){
+      for(const r of roots){
+        const els=[...r.querySelectorAll(sel)].filter(e=>!bad(e));
+        const ex=els.find(e=>norm(e.textContent)===n);if(ex)return ex;
+        const st=els.find(e=>norm(e.textContent).startsWith(n));if(st)return st;
+      }
+    }
+    return null;
+  }
+  function findTarget(br,i){
+    const list=MM_T[br.dataset.k];if(!list||!list[i])return null;
+    const sec=document.querySelector(br.querySelector('.goto').getAttribute('href'));if(!sec)return null;
+    return locate(scopeOf(sec),list[i])||locate([document.body],list[i]);
+  }
+  function reveal(el){
+    if(el.tagName==='SUMMARY'&&el.parentElement.tagName==='DETAILS')el.parentElement.open=true;
+    let d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+  }
+  function blockOf(el){
+    if(/^(H2|H3|H4|H5|SUMMARY)$/.test(el.tagName))return el;
+    return el.closest('li,dt,tr,p,figure,.card,.warn,.mnemo,.oneliner,.step,details')||el;
+  }
+  const css=document.createElement('style');
+  css.textContent='.hint b:not(:first-child){display:inline;margin:0}.mm-branch .hint b{display:block;margin-bottom:2px}.mm-flash{animation:mmflash 2.4s ease-out;border-radius:8px}@keyframes mmflash{0%,35%{box-shadow:0 0 0 4px #ffd400;background:rgba(255,212,0,.28)}100%{box-shadow:0 0 0 4px rgba(255,212,0,0);background:transparent}}';
+  document.head.appendChild(css);
+  document.querySelectorAll('.mm-branch').forEach(br=>{
+    const go=br.querySelector('.goto');if(!go)return;
+    const base=go.textContent;
+    const sel=()=>[...br.querySelectorAll('.chip[aria-expanded="true"]')];
+    const upd=()=>{const ch=sel();go.textContent=ch.length===1?'→ „'+ch[0].textContent+'“ podrobně v souhrnu':base;};
+    br.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setTimeout(upd,0)));
+    ['mmOpen','mmClose'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',()=>setTimeout(upd,0));});
+    go.addEventListener('click',e=>{
+      const ch=sel();if(ch.length!==1)return; /* žádný nebo všechny pojmy → začátek tématu jako dřív */
+      const hit=findTarget(br,+ch[0].dataset.i);if(!hit)return;
+      e.preventDefault();
+      reveal(hit);
+      const blk=blockOf(hit);
+      const top=blk.getBoundingClientRect().top+window.scrollY-80;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+      blk.classList.remove('mm-flash');void blk.offsetWidth;blk.classList.add('mm-flash');
+      setTimeout(()=>blk.classList.remove('mm-flash'),2600);
+    });
+  });
+  window.__mmTarget=findTarget;
+})();
+</script>
+<!-- zpet-v1: tlačítko Zpět na stránku, odkud žák přišel -->
+<a id="zpetBtn" href="#" style="position:fixed;left:14px;bottom:70px;z-index:60;display:none;align-items:center;gap:6px;max-width:calc(100vw - 90px);background:#1d1d24;color:#fff;border-radius:22px;padding:9px 14px;font:600 14px/1.2 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.28)"><span aria-hidden="true">←</span><span id="zpetTxt" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span></a>
+<script>
+(function(){
+  var K='zpetStack', R='zpetRestore', st=[];
+  try{ st=JSON.parse(sessionStorage.getItem(K)||'[]'); }catch(e){ st=[]; }
+  function page(u){ var a=document.createElement('a'); a.href=u; return a.origin+a.pathname.replace(/index\.html$/,''); }
+  function save(){ try{ sessionStorage.setItem(K, JSON.stringify(st.slice(-20))); }catch(e){} }
+  function name(){
+    var t=document.title||'předchozí stránka', m=t.match(/^Téma č\.\s*\d+/);
+    if(m) return m[0]+(/jednoduše|výluh/i.test(t)||/jednoduse/.test(location.pathname)?' (jednoduše)':'');
+    if(/25 okruhů/.test(t)) return 'Rozcestník';
+    return t.split(/\s[·|–]\s/)[0].slice(0,40);
+  }
+  var here=page(location.href);
+  while(st.length && page(st[st.length-1].u)===here){ st.pop(); }
+  save();
+  try{
+    var r=JSON.parse(sessionStorage.getItem(R)||'null');
+    if(r && page(r.u)===here){ sessionStorage.removeItem(R); window.addEventListener('load',function(){ setTimeout(function(){ window.scrollTo(0,r.y); },60); }); }
+  }catch(e){}
+  var btn=document.getElementById('zpetBtn');
+  if(st.length){
+    var top=st[st.length-1];
+    document.getElementById('zpetTxt').textContent='Zpět: '+top.t;
+    btn.title='Zpět na: '+top.t;
+    btn.style.display='inline-flex';
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); var t=st.pop(); save();
+      try{ sessionStorage.setItem(R, JSON.stringify(t)); }catch(x){}
+      location.href=t.u.split('#')[0];
+    });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]');
+    if(!a || a.id==='zpetBtn') return;
+    var h=a.getAttribute('href'); if(!h || h.charAt(0)==='#' || /^(mailto|tel|javascript):/i.test(h)) return;
+    var u; try{ u=new URL(a.href, location.href); }catch(x){ return; }
+    var same = (u.origin===location.origin && location.protocol!=='file:') || (location.protocol==='file:' && u.protocol==='file:');
+    if(!same || page(u.href)===here) return;
+    if(location.hostname.indexOf('github.io')>-1 && u.pathname.split('/')[1]!==location.pathname.split('/')[1]) return;
+    a.removeAttribute('target');
+    st.push({u:location.href.split('#')[0], y:window.scrollY, t:name()}); save();
+  }, true);
+})();
+</script>
+<!-- /zpet-v1 -->
+</body>
+</html>
