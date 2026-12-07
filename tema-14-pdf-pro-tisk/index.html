@@ -522,7 +522,7 @@ details.rozsir-vypocet[open]>summary{margin-bottom:8px}
 <tr><td><b>Použití</b></td><td>noviny, časopisy (SC, LWC), levné sešity, kapesní knihy, lepenka</td><td>knihy, kancelářský papír, křídový papír, dopisní papír, dokumenty</td></tr></table></div>
 <p style="margin:8px 0 4px"><b>Papír podle vlákninového složení:</b> <b>dřevitý</b> – <b>bezdřevý</b> – <b>recyklovaný</b>.</p></div>
 <div class="rekni">„Dřevitý papír je z dřevoviny, která se vyrábí mechanicky. Obsahuje lignin, proto žloutne a křehne, ale je levný – noviny. Bezdřevý papír je z buničiny, která se vyrábí chemicky. Lignin se odstraní, papír je bílý, pevný a nežloutne – knihy a kancelářský papír.“</div>
-<p>Dělení papíru: <a class="proklik" data-tema="25" href="#">Téma č. 25 – vlastnosti a dělení papíru ›</a></p>
+<p>Dělení papíru: <a class="proklik" data-tema="25" data-kotva="deleni" href="#">Téma č. 25 – vlastnosti a dělení papíru ›</a></p>
 
 <h3 class="b" id="b8">Recyklovaná vláknina – sběrový papír</h3>
 <div class="obr" data-img="recyklace"></div>
@@ -747,7 +747,7 @@ function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.in
 
 /* ===== Prokliky na jiná témata =====
    Název složky doplň podle rozcestníku. Prázdné '' = odkaz vede na rozcestník. */
-const SLOZKY={1:'tema-01-pismo-a-papir',4:'tema-04-software-a-cena-tisku',5:'tema-05-archova-montaz',10:'tema-10-color-management',13:'tema-13-bitmapova-a-vektorova-grafika',15:'tema-15-predlohy-a-papirovina',22:'tema-22-nahled-a-natisk',25:''};
+const SLOZKY={1:'tema-01-pismo-a-papir',4:'tema-04-software-a-cena-tisku',5:'tema-05-archova-montaz',10:'tema-10-color-management',13:'tema-13-bitmapova-a-vektorova-grafika',15:'tema-15-predlohy-a-papirovina',22:'tema-22-nahled-a-natisk',25:'tema-25-osobni-tiskoviny'};
 document.querySelectorAll('a.proklik[data-tema]').forEach((a,i)=>{
  if(!a.id)a.id='proklik'+i;
  const s=SLOZKY[a.dataset.tema];

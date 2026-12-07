@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téma č. 25 – Osobní tiskoviny – vyjmenovat osobní tiskoviny a popsat pracovní postup tvorby jedné z nich · Vlastnosti papírových materiálů – dělení papíru (podle výroby, podle hmotnosti)</title>
+<meta name="description" content="Příprava k ústní zkoušce, obor reprodukční grafik: osobní tiskoviny (vizitka, svatební oznámení, PF, parte, ex libris), pracovní postup tvorby svatebního oznámení, vlastnosti papíru (plošná hmotnost, tloušťka, opacita, hladkost, směr vlákna) a dělení papíru podle výroby a hmotnosti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Great+Vibes&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f4; --surface:#ffffff; --surface2:#f0f0ec; --ink:#1b1c1f; --muted:#5d6068; --line:#dcdcd6;
+  --c:#00a3e0; --c-soft:#e3f5fc; --c-ink:#006e98;
+  --m:#e6007e; --m-soft:#fde6f2; --m-ink:#a8005c;
+  --y:#f2c500; --y-soft:#fff8d6; --y-ink:#806600;
+  --k:#1b1c1f; --k-soft:#ececea; --k-ink:#1b1c1f;
+  --ok:#1f8a4c; --bad:#c62828;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+    --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+    --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+  --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+  --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block;border-radius:10px;margin:0 auto}
+figure.pic img{max-height:420px;width:auto}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.45rem,4vw,2rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .9em}
+ul{padding-left:1.2em;margin:.3em 0 1em} li{margin:.2em 0}
+b,strong{font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+
+/* registrační proužek */
+.cmyk-bar{height:6px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,#1b1c1f 75%)}
+
+/* hero */
+header.hero{padding:34px 0 26px;background:var(--surface);border-bottom:1px solid var(--line)}
+.back{display:inline-block;font-size:.9rem;color:var(--muted);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+.badge{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--bg);padding:4px 10px;border-radius:99px}
+.hero h1{font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .3em}
+.hero h1 .sep{color:var(--m)}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:720px;margin:0}
+.reg{display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px}
+
+/* nav */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none}
+nav.toc .wrap::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line)}
+nav.toc a.active{background:var(--k);color:var(--bg);border-color:var(--k)}
+
+section{padding:44px 0 10px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.dot{width:16px;height:16px;border-radius:50%;flex:0 0 auto}
+.dot.c{background:var(--c)} .dot.m{background:var(--m)} .dot.y{background:var(--y)} .dot.k{background:var(--k)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);margin:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.grid2>.card,.grid3>.card{margin:0}
+
+.oneliner{border-left:6px solid var(--k);background:var(--surface);padding:14px 18px;border-radius:0 12px 12px 0;font-size:1.05rem;margin:14px 0;box-shadow:var(--shadow)}
+.oneliner .lbl{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.oneliner.c{border-color:var(--c)} .oneliner.m{border-color:var(--m)} .oneliner.y{border-color:var(--y)} .oneliner.k{border-color:var(--k)}
+
+.tip,.warn,.say{border-radius:12px;padding:12px 16px;margin:14px 0;font-size:.97rem}
+.tip{background:var(--c-soft)} .warn{background:var(--m-soft)} .say{background:var(--y-soft)}
+.tip b.t,.warn b.t,.say b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.tip b.t{color:var(--c-ink)} .warn b.t{color:var(--m-ink)} .say b.t{color:var(--y-ink)}
+
+figure{margin:14px 0}
+figure.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:6px;padding:0 4px}
+figure.pic figcaption{color:#5d6068}
+.svgfig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.svgfig svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tablewrap table{min-width:640px}
+
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+details.qa summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;position:relative;padding-right:40px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";position:absolute;right:16px;top:9px;font-size:1.3rem;color:var(--muted)}
+details.qa[open] summary::after{content:"–"}
+details.qa .ans{padding:0 16px 14px;color:var(--ink)}
+
+/* MYŠLENKOVÁ MAPA */
+.mm-tools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+button.btn{font:inherit;font-weight:600;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:7px 14px;cursor:pointer}
+button.btn:hover{border-color:var(--ink)}
+.mindmap{display:grid;grid-template-columns:1fr 240px 1fr;grid-template-rows:auto auto;gap:18px 34px;align-items:start;position:relative}
+.mm-center{grid-column:2;grid-row:1 / span 2;align-self:center;text-align:center;background:var(--k);color:var(--bg);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:26px;position:relative;z-index:2}
+.mm-center .n{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.mm-center .t{font-weight:800;font-size:1.12rem;line-height:1.25;margin:6px 0}
+.mm-center .s{font-size:.8rem;opacity:.85}
+.mm-branch{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 14px 12px;position:relative;box-shadow:var(--shadow)}
+.mm-branch.c{border-color:var(--c)} .mm-branch.m{border-color:var(--m)} .mm-branch.y{border-color:var(--y)} .mm-branch.k{border-color:var(--k)}
+.mm-branch::after{content:"";position:absolute;top:50%;width:34px;height:3px}
+.mm-branch.left::after{right:-36px} .mm-branch.right::after{left:-36px}
+.mm-branch.c::after{background:var(--c)} .mm-branch.m::after{background:var(--m)} .mm-branch.y::after{background:var(--y)} .mm-branch.k::after{background:var(--k)}
+.mm-branch h4{display:flex;align-items:center;gap:8px;font-size:1.02rem;margin:0 0 10px}
+.mm-branch h4 .num{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;color:#fff;flex:0 0 auto}
+.mm-branch.c .num{background:var(--c)} .mm-branch.m .num{background:var(--m)} .mm-branch.y .num{background:var(--y);color:#1b1c1f} .mm-branch.k .num{background:#1b1c1f}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:.85rem;font-weight:600;border-radius:99px;padding:5px 11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;text-align:left}
+.mm-branch.c .chip[aria-expanded="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.mm-branch.m .chip[aria-expanded="true"]{background:var(--m);color:#fff;border-color:var(--m)}
+.mm-branch.y .chip[aria-expanded="true"]{background:var(--y);color:#1b1c1f;border-color:var(--y)}
+.mm-branch.k .chip[aria-expanded="true"]{background:#1b1c1f;color:#fff;border-color:#1b1c1f}
+.hint{font-size:.9rem;margin-top:10px;padding:9px 11px;border-radius:10px;background:var(--surface2);display:none}
+.hint.show{display:block}
+.hint b{display:block;margin-bottom:2px}
+.mm-branch .goto{display:inline-block;margin-top:10px;font-size:.84rem;font-weight:600;color:var(--muted)}
+@media (max-width:860px){
+  .mindmap{grid-template-columns:1fr;gap:14px;padding-left:18px}
+  .mindmap::before{content:"";position:absolute;left:4px;top:40px;bottom:30px;width:3px;background:linear-gradient(var(--k),var(--c),var(--m),var(--y),var(--k));border-radius:3px}
+  .mm-center{grid-column:1;grid-row:auto;border-radius:18px;aspect-ratio:auto;padding:18px}
+  .mm-branch.left::after,.mm-branch.right::after{left:-16px;right:auto;width:14px}
+}
+
+/* cesta zakázky */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.step{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--k);border-radius:12px;padding:10px 12px;position:relative}
+.step .no{font-size:.72rem;font-weight:800;color:var(--muted)}
+.step .nm{font-weight:800;font-size:1rem}
+.step .ds{font-size:.82rem;color:var(--muted);line-height:1.35}
+.step.c{border-top-color:var(--c)} .step.m{border-top-color:var(--m)} .step.y{border-top-color:var(--y)} .step.k{border-top-color:var(--k)}
+.mnemo{font-size:1.15rem;font-weight:700;background:var(--surface);border:2px dashed var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+.mnemo span.L{font-size:1.4rem;font-weight:800}
+
+/* timeline potítko */
+.timeline{list-style:none;padding:0;margin:10px 0}
+.timeline li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline .tm{font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;margin:6px 0 2px}
+.bar i{display:block;height:100%}
+
+/* checklist */
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--m);flex:0 0 auto}
+
+/* kvíz */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.q .qt{font-weight:700;margin-bottom:10px}
+.q .opts{display:grid;gap:7px}
+.q button.o{font:inherit;text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.q button.o.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.q button.o.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.q .fb{display:none;margin-top:10px;font-size:.93rem}
+.q.done .fb{display:block}
+.score{font-weight:800;font-size:1.1rem}
+
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);margin:2px 2px 2px 0}
+.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+audio{width:100%;margin-top:8px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:.86rem}
+.theme-toggle{position:fixed;right:14px;bottom:14px;z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow)}
+@media print{nav.toc,.theme-toggle,.mm-tools{display:none} .hint{display:block} details.qa .ans{display:block}}
+
+/* ===== doplňky pro téma 2 ===== */
+.fab-map{position:fixed;left:14px;bottom:14px;z-index:30;display:none;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.9rem;border:0;border-radius:99px;padding:11px 16px 11px 13px;background:var(--m);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fab-map.show{display:inline-flex}
+.fab-map .ar{font-size:1.15rem;line-height:1}
+.ret{display:inline-block;margin:6px 0 0;font-size:.85rem;font-weight:600;color:var(--m-ink);text-decoration:none}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.calc .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.calc .st:last-child{border-bottom:0}
+.calc .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.calc .res{font-weight:800;background:var(--y-soft);padding:2px 8px;border-radius:6px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;background:var(--surface2);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.sim-ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.sim-ctrl button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;cursor:pointer}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.sheet .h{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sheet .row{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:.82rem}
+.sheet .row .lb{width:30px;color:var(--muted);font-weight:700}
+.sheet .pg{flex:1;display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.sheet .pg span{flex:1;text-align:center;font-weight:800;padding:5px 0}
+.sheet .pg span:first-child{border-right:1.5px dashed var(--m)}
+.sheet .sum{font-size:.75rem;color:var(--muted);margin-top:4px}
+.inline-in{font:inherit;font-weight:700;width:90px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+/* test psaním */
+.wt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.wt .qt{font-weight:800;font-size:1.05rem;margin-bottom:4px}
+.wt .qh{font-size:.88rem;color:var(--muted);margin-bottom:10px}
+.wt textarea{width:100%;min-height:150px;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.wt textarea:focus{outline:none;border-color:var(--m)}
+.wt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wt .acts .wc{font-size:.82rem;color:var(--muted);margin-left:auto}
+button.btn.pri{background:var(--m);border-color:var(--m);color:#fff}
+.wt .out{display:none;margin-top:14px}
+.wt .out.show{display:block}
+.meter{height:12px;border-radius:99px;background:var(--surface2);overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--m));border-radius:99px;transition:width .5s}
+.verdict{font-weight:800;font-size:1.02rem}
+.fbbox{border-radius:12px;padding:10px 14px;margin:10px 0}
+.fbbox h4{margin:0 0 6px;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.fbbox ul{margin:0;padding-left:1.1em}
+.fbbox li{margin:.3em 0;font-size:.94rem}
+.fb-ok{background:color-mix(in srgb,var(--ok) 12%,transparent)} .fb-ok h4{color:var(--ok)}
+.fb-miss{background:var(--y-soft)} .fb-miss h4{color:var(--y-ink)}
+.fb-err{background:var(--m-soft)} .fb-err h4{color:var(--m-ink)}
+.star{color:var(--m);font-weight:800}
+.model{display:none;border-left:5px solid var(--c);background:var(--c-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:10px;font-size:.96rem}
+.model.show{display:block}
+.model b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--c-ink);margin-bottom:4px}
+.svgfig text{font-family:Inter,system-ui,sans-serif}
+.legend-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--muted);margin-top:6px}
+@media print{.fab-map{display:none!important}}
+
+.svgfig.wide{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){.svgfig.wide svg{min-width:640px}.svgfig.wide::after{content:"↔ obrázek posuň do strany";display:block;font-size:.78rem;color:var(--muted);margin-top:4px;position:sticky;left:0}}
+
+
+.check li{flex-wrap:wrap}.check li label{flex:1 1 220px}
+.svp-go{margin-left:auto;align-self:center;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--m-ink);text-decoration:none;padding:2px 0 2px 30px}
+/* ===== doplňky pro téma 6 ===== */
+.ctrl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 12px}
+.ctrl label{font-size:.9rem;font-weight:600}
+.ctrl input[type=range]{flex:1 1 200px;accent-color:var(--m)}
+.ctrl output{font-weight:800;min-width:70px}
+canvas.demo{width:100%;height:auto;display:block;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.bits{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.04em}
+.bits i{font-style:normal;display:inline-block;min-width:1.05em;text-align:center;border-radius:4px;margin:1px}
+.bits i.b1{background:#1b1c1f;color:#fff}.bits i.b0{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.pxgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;max-width:260px;margin:6px auto}
+.pxgrid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;font-weight:700;border:1px solid #c9ccd1}
+.steps-bar{display:flex;height:46px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.steps-bar i{flex:1;display:block}
+.big{font-size:1.5rem;font-weight:800}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.vs{grid-template-columns:1fr}}
+.pro{color:var(--ok);font-weight:700}.con{color:var(--bad);font-weight:700}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.15)}
+.calc,.card{overflow-wrap:anywhere}
+@media (max-width:560px){.eq{white-space:normal}}
+.angle-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.angle-row .a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
+.angle-row .a b{display:block;font-size:1.25rem}
+.angle-row svg{width:56px;height:56px;display:block;margin:0 auto 4px}
+@media (max-width:420px){.angle-row{grid-template-columns:repeat(2,1fr)}}
+/* ===== doplňky pro téma 7 ===== */
+.photo-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.photo-strip figure{margin:0}
+.photo-strip img{aspect-ratio:4/3;object-fit:cover;width:100%;max-height:none}
+@media (max-width:860px){.photo-strip{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
+figure.pic img{max-height:340px}
+.game{background:var(--surface);border:2px dashed var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}
+.game-h{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.og-done{margin:0 0 10px;padding-left:1.6em;display:grid;gap:4px}
+.og-done li{font-weight:600;font-size:.92rem;padding:4px 10px;border-radius:8px;background:var(--surface2);border-left:5px solid var(--k)}
+.og-done li.c{border-left-color:var(--c)} .og-done li.m{border-left-color:var(--m)} .og-done li.k{border-left-color:#1b1c1f}
+.og-pool{display:flex;flex-wrap:wrap;gap:8px}
+.og-card{font:inherit;font-weight:600;font-size:.9rem;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.og-card:hover{border-color:var(--ink)}
+.shake{animation:shake .4s;background:#c62828!important;color:#fff!important;border-color:#c62828!important}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sg-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.sg-t{font-weight:600;font-size:.95rem}
+.sg-b{display:flex;gap:5px;flex-wrap:wrap}
+.sg-b button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.sg-b button.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.sg-b button.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.sg-f{grid-column:1 / -1;display:none}
+.sg-row.done .sg-f{display:block}
+@media (max-width:560px){.sg-row{grid-template-columns:1fr}}
+#ppiOut .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+#ppiOut .st:last-child{border-bottom:0}
+#ppiOut .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+h4{font-size:1.02rem;margin-top:1.3em}
+/* ===== doplňky pro téma 8 ===== */
+select.inline-in{width:auto}
+.svgfig svg circle[role=button]:focus{outline:none;stroke:#888;stroke-width:3}
+#sepSvg,#regSvg{max-height:360px}
+.castStep:focus{outline:none}
+.mir{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0;min-height:52px}
+.mir span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:46px;border-radius:4px;font:700 1.5rem/1 Georgia,serif}
+.mir:not(.print) span{background:#8fb8a3;color:#5b3d12;border:1px solid #3f6b55}
+.mir:not(.print) span i{font-style:normal;display:inline-block;transform:scaleX(-1)}
+.mir.print span{background:#fff;color:#1b1c1f;border:1px dashed var(--line);width:28px}
+.timeline.evo li{grid-template-columns:96px 1fr}
+@media (max-width:480px){.timeline.evo li{grid-template-columns:1fr;gap:2px}}
+#fpSvg [data-p]{transition:opacity .3s}
+
+/* ===== doplňky pro téma 15 ===== */
+figure.pic>div>svg,figure.pic>div{display:block;width:100%}
+figure.pic svg{width:100%;height:auto;display:block;max-height:340px}
+#obrStroj svg{max-height:none}
+@media (max-width:700px){figure.svgfig.wide #obrStroj svg{min-width:560px}}
+figure.pic.svgfig{background:#fff}
+.pisemka{border:2px solid #1f8a4c;background:color-mix(in srgb,#1f8a4c 9%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.pisemka .stitek{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1f8a4c;margin-bottom:4px}
+:root[data-theme="dark"] .pisemka .stitek{color:#5fd38d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pisemka .stitek{color:#5fd38d}}
+.pro{color:var(--ok)} .con{color:var(--bad)}
+.sim-ctrl{justify-content:center}
+h4[id]{margin-top:1.2em;font-size:1.02rem}
+.am-in{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.am-in label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700;color:var(--muted);gap:4px}
+@media(max-width:600px){.am-in{grid-template-columns:1fr}}
+.tablewrap[style] table{min-width:var(--mw)}
+
+/* ===== doplňky pro téma 16 ===== */
+/* krokovač */
+.stepper{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0;box-shadow:var(--shadow)}
+.sp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sp-g{padding:2px 9px;border-radius:99px;background:var(--surface2)}
+.sp-g.blok{background:var(--c-soft);color:var(--c-ink)}.sp-g.desky{background:var(--y-soft);color:var(--y-ink)}.sp-g.spojeni{background:var(--m-soft);color:var(--m-ink)}
+.sp-stage{background:#fff;border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px;touch-action:pan-y}
+.sp-stage svg{display:block;width:100%;height:auto;max-height:340px}
+.sp-stage svg text{font-family:Inter,system-ui,sans-serif}
+.sp-t{font-size:1.15rem;margin:.2em 0 .3em}
+.sp-d{min-height:4.8em}
+.sp-nav{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sp-nav .btn:disabled{opacity:.4;cursor:default}
+.sp-dots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;flex:1 1 140px}
+.sp-dots button{width:12px;height:12px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
+.sp-dots button.on{background:var(--m);transform:scale(1.25)}
+.sp-all{margin-top:12px;font-size:.92rem}
+.sp-all summary{cursor:pointer;font-weight:700;color:var(--muted)}
+.sp-all li{margin:.35em 0}
+.sim-ctrl button{margin:0}
+#ptSvg svg,#obSvg svg{display:block;width:100%;height:auto}
+@media (max-width:700px){#ptSvg svg{min-width:560px}}
+.form label span{font-weight:600;color:var(--ink)}
+@media print{.sp-nav,.sp-dots{display:none}.sp-all{display:block}}
+.sp-g:empty{display:none}
+@media (max-width:560px){.sp-dots{order:-1;flex-basis:100%;margin-bottom:6px}}
+.mixbox svg{display:block;width:100%;height:auto;border-radius:10px}
+#mixAddBtns button.on,#mixSubBtns button.on{background:var(--bc);border-color:var(--bc);color:#fff}
+#mixSubBtns button.on[data-k="Y"],#mixAddBtns button.on[data-k="G"]{color:#1b1c1f}
+.sim-ctrl{justify-content:center}
+.labout{display:flex;gap:12px;align-items:center;margin-top:6px}
+.labsw{flex:0 0 72px;height:72px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+#sepSvg svg{display:block;margin:0 auto;width:100%;max-width:420px;height:auto}
+.ctrl label{min-width:150px}
+
+/* ===== doplňky pro téma 17 ===== */
+.sg-b button{white-space:normal;line-height:1.25}
+.game .sg-t{font-size:.98rem}
+#drGame .sg-t span{display:inline-block;margin-top:4px;color:var(--ink)}
+.ctrl label{min-width:150px}
+/* ===== doplňky pro téma 18 ===== */
+.soon{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:99px;background:#e5e7eb;color:#4b5563;border:1px solid #d1d5db;vertical-align:1px;white-space:nowrap}
+details.qa summary .soon{margin-left:6px}
+.og-done li.m{border-left-color:var(--m)}
+.flow .step .nm{font-size:.95rem}
+figure.pic img{max-height:560px;width:auto}
+.galrow{margin:10px 0;border-left:6px solid var(--line);padding-left:10px}
+.galrow.c{border-color:var(--c)}.galrow.m{border-color:var(--m)}.galrow.y{border-color:var(--y)}.galrow.k{border-color:#1b1c1f}.galrow.p{border-color:#0f766e}
+.galh{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.tile{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center}
+.tile img{height:110px;width:100%;object-fit:contain;border-radius:6px}
+.tile figcaption{font-size:.78rem;color:#3f434a;margin-top:4px;line-height:1.25}
+#zarGame .sg-t{display:flex;align-items:center}
+.top3{background:#1d1d24;color:#fff;border-radius:14px;padding:12px 16px;margin:12px 0}
+.top3 h4{margin:.1em 0 .5em;color:var(--y);font-size:1.1em}
+.top3 ol{margin:0;padding-left:1.3em}
+.top3 b{color:#fff}
+#tpStage svg{max-height:300px}
+/* ===== doplňky pro téma 20 ===== */
+#varSvg svg,#zonaSvg svg,#fxStage svg{display:block;width:100%;height:auto}
+#fxStage svg{max-height:300px}
+.uhk{border:2px solid #00a3e0;background:color-mix(in srgb,#00a3e0 7%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0}
+.uhk-l{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#006e98;margin-bottom:4px}
+.uhk .pic img{max-height:none;width:100%}
+.uhk-src{font-size:.75rem;color:var(--muted);margin:6px 0 0}
+/* ===== doplňky pro téma 21 a 22 ===== */
+#merSvg svg,#krStage svg{display:block;width:100%;height:auto}
+#krStage svg{max-height:320px}
+#merSvg{max-width:620px;margin:0 auto}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.flow .step .no{font-size:.8rem}
+#pbSvg svg,#fxSvg svg,#rvSvg svg,#tjStage svg{max-height:420px}
+#pbSvg{max-width:680px;margin:0 auto}
+#pbSvg [role=button]:focus{outline:none;stroke:#f59e0b}
+figure.pic img{max-height:520px}
+</style>
+<style>
+/* ===== doplňky pro téma 25 ===== */
+.mini-ico{background:#fff;border-radius:10px;margin:-4px -6px 8px;height:120px;display:flex;align-items:center;justify-content:center}
+.mini-ico svg{width:100%;height:100%;display:block}
+.grid3>.card{font-size:.94rem}
+.gm-out{background:var(--y-soft);border-radius:12px;padding:10px 14px;font-size:1rem;margin:8px auto 14px;max-width:620px;min-height:2.6em}
+#gmSvg svg{display:block;width:100%;height:auto}
+#spStage svg{max-height:320px}
+</style>
+</head>
+<body>
+<div class="cmyk-bar"></div>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../">← zpět na rozcestník</a><br>
+    <span class="badge">Ústní zkouška · Téma č. 25</span>
+    <h1>Osobní tiskoviny – vyjmenovat osobní tiskoviny a popsat pracovní postup tvorby jedné z nich <span class="sep">/</span> Vlastnosti papírových materiálů – dělení papíru (podle výroby, podle hmotnosti)</h1>
+    <p class="lead">Všechno, co potřebuješ, abys u zkoušky 15 minut mluvil/a v souvislostech a ne v heslech. Nejdřív si přečti, o čem otázka je, pak si projdi myšlenkovou mapu, potom souhrn a nakonec se vyzkoušej.</p>
+    <a class="easy-link" href="jednoduse.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:#e6007e;color:#fff;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:12px;font-size:1.02rem">⚡ Jednoduše: jen to hlavní (obrázky, hesla, samozkoušení)</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Obsah">
+  <div class="wrap">
+    <a href="jednoduse.html">⚡ Jednoduše</a>
+    <a href="#potitko">Jak na potítko</a>
+    <a href="#mapa">Myšlenková mapa</a>
+    <a href="#cesta">Cesta oznámení</a>
+    <a href="#osobni">Osobní tiskoviny</a>
+    <a href="#postup">Pracovní postup</a>
+    <a href="#vlastnosti">Vlastnosti papíru</a>
+    <a href="#deleni">Dělení papíru</a>
+    <a href="#svp">Co musím umět</a>
+    <a href="#test">Test psaním</a>
+    <a href="#kviz">Kvíz</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ POTÍTKO ============ -->
+<section id="potitko">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Než začneš</span></div>
+  <h2>Jak o otázce přemýšlet na potítku</h2>
+  <p>Otázka má dvě části a spojuje je <b>papír</b>. První část je o <b>osobních tiskovinách</b> – to jsou tiskoviny, které člověk potřebuje ve <b>svém soukromém životě</b>: vizitka, svatební oznámení, PF, parte, ex libris. Máš je <b>vyjmenovat</b> a u <b>jedné z nich popsat pracovní postup</b> – od zadání po hotový výrobek. Druhá část je o <b>papíru</b>: jaké má papír <b>vlastnosti</b> (gramáž, tloušťka, opacita, hladkost, pevnost, směr vlákna…) a jak se papír <b>dělí podle výroby</b> (ruční × strojní) a <b>podle hmotnosti</b> (papír – karton – lepenka).</p>
+  <p>Začni tím, že osobní tiskoviny patří mezi <b>akcidenční tiskoviny</b>. Vyjmenuj je a řekni, k čemu slouží. Pak vyber jednu – nejlépe <b>svatební oznámení</b> – a projdi postup v <b>8 krocích</b>. Na konci postupu vybíráš papír. Tím se plynule dostaneš k <b>vlastnostem papíru</b> a k <b>dělení papíru</b>.</p>
+  <div class="tip"><b class="t">Část otázky už znáš</b>Dělení akcidenčních tiskovin a jejich specifika máš v <a href="../tema-18-akcidencni-tiskovina/#a2">tématu 18</a>, tam je i celý <a href="../tema-18-akcidencni-tiskovina/#postup">postup výroby vizitky</a> – kroky jsou stejné jako u svatebního oznámení. Zušlechťování (ražba, výsek) najdeš v <a href="../tema-07-polygrafie-a-dokoncovani/#razba">tématu 7</a> a <a href="../tema-23-prebal-knihy/#z4">tématu 23</a>. Ruční výrobu papíru máš v <a href="../tema-01-pismo-a-papir/#rucni">tématu 1</a>, vlákninu a papír dřevitý × bezdřevý v <a href="../tema-14-pdf-pro-tisk/#b7">tématu 14</a>, papírenský stroj, směr vlákna a povrchovou úpravu v <a href="../tema-15-predlohy-a-papirovina/#b3">tématu 15</a>. Tady najdeš <b>krátká shrnutí a prokliky</b>. <b>Nové</b> je hlavně: <a href="#o2">přehled osobních tiskovin</a>, <a href="#postup">postup tvorby svatebního oznámení</a>, <a href="#vlastnosti">vlastnosti papíru</a> a <a href="#d3">dělení papíru podle hmotnosti</a>.</div>
+
+  <div class="oneliner k"><span class="lbl">Tvoje úvodní věta</span>„<b>Osobní tiskoviny</b> jsou akcidenční tiskoviny, které slouží člověku v soukromém životě – například <b>vizitka, svatební oznámení, PF, parte a ex libris</b>. Popíšu postup tvorby <b>svatebního oznámení</b>: od převzetí textů přes sazbu a tiskové PDF až po tisk, ražbu a skládání. Důležitý je u něj i <b>papír</b>. Papír má řadu <b>vlastností</b> – hlavně plošnou hmotnost, tloušťku, opacitu, hladkost a směr vlákna. <b>Podle výroby</b> se papír dělí na ruční a strojní, <b>podle hmotnosti</b> na papír, karton a lepenku.“</div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Co si načrtnout na papír (5 minut)</h3>
+      <ol>
+        <li><b>Osobní tiskoviny:</b> vizitka · svatební oznámení · PF · parte · ex libris · oznámení o narození · přání.</li>
+        <li><b>Specifika:</b> grafika · papír · zušlechtění – vše podle příležitosti.</li>
+        <li><b>Postup v 8 krocích:</b> data → stránka → sazba → grafika → PDF → schválení → tisk → zušlechtění a skládání.</li>
+        <li><b>Vlastnosti papíru:</b> g/m² · tloušťka · opacita · hladkost a savost · pevnost · směr vlákna · vlhkost.</li>
+        <li><b>Dělení:</b> ruční × strojní · dřevitý / bezdřevý / recyklovaný · papír do 150 · karton 150–450 · lepenka 250–4 500 g/m².</li>
+      </ol>
+      <p class="muted small">Náčrtek je tvůj tahák: když se zasekneš, podíváš se na něj a pokračuješ dál.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Rozvrh 15 minut mluvení</h3>
+      <div class="bar" aria-hidden="true"><i style="flex:1;background:#888"></i><i style="flex:3;background:var(--c)"></i><i style="flex:5;background:var(--m)"></i><i style="flex:3;background:var(--y)"></i><i style="flex:2;background:#1b1c1f"></i><i style="flex:1;background:#888"></i></div>
+      <ul class="timeline">
+        <li><span class="tm">0–1</span><span>Úvod: osobní tiskoviny patří mezi akcidence, spojuje je papír</span></li>
+        <li><span class="tm">1–4</span><span><b>Osobní tiskoviny</b> (C): vyjmenovat, k čemu slouží, specifika výroby</span></li>
+        <li><span class="tm">4–9</span><span><b>Pracovní postup</b> (M): svatební oznámení v 8 krocích</span></li>
+        <li><span class="tm">9–12</span><span><b>Vlastnosti papíru</b> (Y): gramáž, tloušťka, opacita, hladkost, pevnost, směr vlákna</span></li>
+        <li><span class="tm">12–14</span><span><b>Dělení papíru</b> (K): podle výroby, podle hmotnosti</span></li>
+        <li><span class="tm">14–15</span><span>Závěr: jaký papír zvolím pro osobní tiskovinu</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA ============ -->
+<section id="mapa">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">1 · Myšlenková mapa</span></div>
+  <h2>Mapa otázky ve čtyřech barvách CMYK</h2>
+  <p>Každá větev má jednu tiskovou barvu a <b>mluv v pořadí C → M → Y → K</b>, stejně jako se barvy tisknou. Klepni na heslo a uvidíš, co k němu říct. Když je vybrané jedno heslo, odkaz pod větví tě pošle přímo na jeho podnadpis v souhrnu.</p>
+  <div class="mm-tools">
+    <button class="btn" id="mmOpen">Rozbalit všechna hesla</button>
+    <button class="btn" id="mmClose">Sbalit</button>
+  </div>
+  <div class="mindmap" id="mindmap"></div>
+</section>
+
+<!-- ============ CESTA ============ -->
+<section id="cesta">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Červená nit otázky</span></div>
+  <h2>Cesta jednoho svatebního oznámení</h2>
+  <figure class="pic"><div data-img="cesta"></div><figcaption>Snoubenci si vyberou papír ze vzorníku, grafik oznámení navrhne, vytiskne se, zušlechtí ražbou a vloží do obálky.</figcaption></figure>
+  <p>Jana a Petr se budou brát. Chtějí <b>80 svatebních oznámení</b>. Grafik od nich převezme texty, navrhne oznámení a dá jim vybrat <b>papír ze vzorníku</b>. Snoubenci sáhnou po <b>krémovém strukturovaném kartonu 300 g/m²</b> – je pevný, nepohne se v ruce a vypadá slavnostně. Na kancelářský papír 80 g/m² by oznámení netiskli: byl by tenký, prosvítal by a vypadal by jako faktura. Proto k této otázce patří i papír: <b>jaké má vlastnosti</b> a <b>jak se dělí</b>.</p>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Co chci</th><th>Vlastnost papíru</th><th>Kterou skupinu zvolím</th></tr>
+    <tr><td>oznámení se nesmí prohýbat</td><td><b>plošná hmotnost</b>, tuhost</td><td><b>karton</b> 250–350 g/m²</td></tr>
+    <tr><td>text z druhé strany neprosvítá</td><td><b>opacita</b></td><td>silnější papír nebo karton</td></tr>
+    <tr><td>slavnostní vzhled</td><td>barva, <b>struktura povrchu</b></td><td>krémový, strukturovaný nebo <b>ruční papír</b></td></tr>
+    <tr><td>pěkný lom bez prasklin</td><td><b>směr vlákna</b> rovnoběžně s lomem</td><td>karton se biguje</td></tr>
+  </table></div>
+</section>
+
+<!-- ============ C: OSOBNÍ TISKOVINY ============ -->
+<section id="osobni">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">2 · Souhrn · větev C</span></div>
+  <h2>Osobní tiskoviny – vyjmenovat osobní tiskoviny</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Osobní tiskoviny</b> jsou první skupina <b>akcidenčních tiskovin</b>. Slouží člověku k oznámení událostí ze <b>soukromého života</b> rodině a přátelům.</li>
+      <li>Patří sem: <b>vizitky, svatební oznámení, PF (novoročenky), parte, ex libris</b>, dále oznámení o narození a přání.</li>
+      <li>Grafika, papír a zušlechtění se vždy <b>přizpůsobí příležitosti</b>.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Osobní tiskoviny provázejí člověka <span class="L">celým životem</span>: narození → přání → vizitka → svatba → PF každý rok → parte. A v jeho knihách je ex libris.</div>
+
+  <h3 id="o1">Osobní tiskoviny mezi akcidencemi</h3>
+  <figure class="pic"><div data-img="akcid"></div></figure>
+  <ul>
+    <li><b>Akcidenční tiskoviny</b> (akcidence) jsou <b>příležitostné tiskoviny malého rozsahu</b>. Slouží ke styku lidí a firem v soukromém i veřejném životě.</li>
+    <li>Dělí se do pěti skupin: <b>osobní</b> · společenské · hospodářsko-administrativní · náborové a propagační · speciální.</li>
+    <li><b>Osobní tiskoviny</b> si objednává <b>jednotlivec</b> (ne firma) k události ze svého života. Náklad je <b>malý</b> – desítky až stovky kusů.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Definice akcidenčních tiskovin (2 body):</b> příležitostné tiskoviny malého rozsahu, sloužící k vzájemnému styku v soukromém nebo veřejném životě, mezi jednotlivci i organizacemi.<br><b>Dělení akcidenčních tiskovin (5 bodů):</b> <b>osobní</b> – vizitky, PF, parte, exlibris, svatební oznámení · <b>společenské</b> – divadelní a koncertní programy, jídelní a nápojové lístky, diplomy, vysvědčení · <b>hospodářsko-administrativní</b> – hlavičkové papíry, faktury, dodací listy, obálky, vizitky · <b>náborové a propagační</b> – letáky, etikety, prospekty, plakáty · <b>speciální</b> – kalendáře, ceniny (kolky, známky, bankovky).</div>
+  <p class="small">Podrobně o všech pěti skupinách s fotografiemi: <a href="../tema-18-akcidencni-tiskovina/#a2g">téma 18</a> · zařazení tiskovin (periodické, merkantilní, akcidenční): <a href="../tema-18-akcidencni-tiskovina/#a2z">téma 18</a>.</p>
+
+  <h3 id="o2">Přehled osobních tiskovin</h3>
+  <figure class="pic"><div data-img="zivot"></div></figure>
+  <div class="grid3">
+    <div class="card"><div class="mini-ico" data-img="vizitka"></div><b>Vizitka ⭐</b> (osobní)<br>Jméno, adresa, telefon, e-mail. Formát <b>90 × 50 mm</b>, karton 250–350 g/m². Firemní vizitka patří mezi hospodářsko-administrativní tiskoviny. <a href="../tema-18-akcidencni-tiskovina/#a4">↗ téma 18</a></div>
+    <div class="card"><div class="mini-ico" data-img="svatba"></div><b>Svatební oznámení ⭐</b><br>Oznamuje sňatek: <b>jména snoubenců, datum, čas a místo obřadu</b>, často i jména rodičů. Bývá k němu přiložena malá <b>pozvánka ke svatební tabuli</b>. Kvalitní karton, ražba, výsek, obálka.</div>
+    <div class="card"><div class="mini-ico" data-img="pf"></div><b>PF – novoročenka ⭐</b><br>Přání k novému roku. Zkratka z francouzského <b>pour féliciter</b> = „pro blahopřání“. Na novoročence je „PF“ a rok, např. <b>PF 2027</b>. Rozesílá se kolem Vánoc a Nového roku.</div>
+    <div class="card"><div class="mini-ico" data-img="parte"></div><b>Parte ⭐</b> (smuteční, úmrtní oznámení)<br>Jméno zesnulého, data narození a úmrtí, <b>místo a čas posledního rozloučení</b>, jména pozůstalých. Střídmá grafika, <b>černé orámování</b>, kříž nebo větvička. Musí být hotové <b>velmi rychle</b> – za 1–2 dny.</div>
+    <div class="card"><div class="mini-ico" data-img="exlibris"></div><b>Ex libris ⭐</b> (knižní značka)<br>Latinsky „<b>z knih</b>“. Malý grafický lístek se <b>jménem majitele knihy</b>, vlepuje se na přední předsádku knihy. Dříve se tiskl grafickými technikami (dřevoryt, mědiryt, lept), dnes je to i sběratelská grafika.</div>
+    <div class="card"><b>Oznámení o narození a přání</b><br><b>Oznámení o narození</b> – jméno dítěte, datum narození, často i míry a váha, jména rodičů. <b>Přání (blahopřání)</b> – k narozeninám, ke svátku, k Vánocům, nejčastěji jako dvoulist. Patří sem i <b>pozvánka na rodinnou oslavu</b>.</div>
+  </div>
+  <div class="warn"><b class="t">Pozor na zařazení</b>Používej dělení z písemné zkoušky: <b>vizitka, PF, parte, ex libris a svatební oznámení = osobní tiskoviny</b>. <b>Firemní vizitka</b> patří mezi hospodářsko-administrativní tiskoviny. <b>Firemní PF</b> pro obchodní partnery může v širším pojetí patřit i mezi <b>propagační</b> tiskoviny. Pozvánka na veřejnou akci (koncert, ples) a diplom jsou <b>společenské</b> tiskoviny.</div>
+  <h4 id="o2g">🧪 Vyzkoušej si: patří tiskovina mezi osobní?</h4>
+  <div class="game"><div id="osGame"></div><p class="score small" id="osScore"></p></div>
+
+  <h3 id="o3">Specifika výroby osobních tiskovin</h3>
+  <figure class="pic"><div data-img="pilire"></div></figure>
+  <p><b>Hlavní pravidlo:</b> vzhled, papír i výroba se přizpůsobí <b>příležitosti</b>. Svatební oznámení nevytisknu na kancelářský papír jako fakturu a parte nebude vypadat jako pozvánka na oslavu. Záleží na třech věcech:</p>
+  <ul>
+    <li><b>grafická úprava</b> – vkusná a ve stylu události; u osobních tiskovin se smí použít i ozdobná, psací a kaligrafická písma,</li>
+    <li><b>materiál</b> – kvalitní, často speciální papír: tužší, barevný, strukturovaný, perleťový nebo ruční,</li>
+    <li><b>zušlechtění</b> – ražba (i zlatou fólií), slepotisk, výsek, parciální lak.</li>
+  </ul>
+  <p>K tomu patří i <b>malý náklad</b> (desítky až stovky kusů) – proto se osobní tiskoviny nejčastěji tisknou <b>digitálně</b>. Digitální tisk umí i <b>personalizaci</b>: na každé oznámení vytiskne jiné jméno hosta. Luxusní zakázky se tisknou i <b>uměleckým knihtiskem</b> s hlubokým otlakem (<a href="../tema-24-historicky-vyvoj-tisku/#h7">téma 24</a>).</p>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Osobní a společenské tiskoviny (3 body):</b> grafický návrh, použité materiály a technologický postup výroby je nutné přizpůsobit obsahu a druhu tiskoviny. Velký význam má <b>grafická úprava</b>, <b>kvalita a typ potiskovaného materiálu</b> a <b>použité zušlechťování</b>.</div>
+
+  <h3 id="o4">Formáty a podoby osobních tiskovin</h3>
+  <figure class="pic"><div data-img="formaty"></div></figure>
+  <ul>
+    <li><b>Formáty:</b> nejčastěji <b>A6</b> (105 × 148 mm), <b>A5</b> (148 × 210 mm), <b>DL</b> (99 × 210 mm = třetina A4) a <b>čtverec</b> (např. 140 × 140 mm). Vizitka má 90 × 50 mm.</li>
+    <li><b>Obálka</b> se volí podle formátu: A6 → obálka <b>C6</b>, A5 → <b>C5</b>, DL → obálka <b>DL</b>. Čtvercová tiskovina potřebuje zvláštní obálku.</li>
+    <li><b>List</b> = jen přední a zadní strana (vizitka, PF). <b>Dvoulist</b> = jeden lom (svatební oznámení, přání). <b>Skládačka</b> = víc lomů.</li>
+  </ul>
+  <p class="small">List, dvoulist a skládačka s fotografiemi: <a href="../tema-18-akcidencni-tiskovina/#a3f">téma 18</a> · druhy lomů: <a href="../tema-02-polygraficka-montaz-a-knihy/#lomy">téma 2</a>.</p>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Osobní tiskoviny jsou první skupina akcidenčních tiskovin. Slouží jednotlivci k oznámení událostí ze soukromého života rodině a přátelům. Patří sem vizitky, svatební oznámení, PF neboli novoročenky, parte – tedy smuteční oznámení – a ex libris, knižní značka majitele knihy. Dále oznámení o narození a přání. Grafický návrh, papír a technologický postup se přizpůsobí příležitosti: důležitá je vkusná grafika, kvalitní, často speciální papír a zušlechtění, třeba ražba nebo výsek. Náklad je malý, proto se osobní tiskoviny tisknou hlavně digitálně. Nejčastější formáty jsou A6, A5 a DL, svatební oznámení bývá dvoulist v obálce.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ M: PRACOVNÍ POSTUP ============ -->
+<section id="postup">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">2 · Souhrn · větev M</span></div>
+  <h2>Osobní tiskoviny – pracovní postup tvorby jedné z nich</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Vyber si jednu tiskovinu – tady <b>svatební oznámení</b>. Postup má stejné kroky jako u vizitky.</li>
+      <li><b>8 kroků:</b> příjem a kontrola dat → nastavení stránky → příprava sazby → úprava grafiky → tiskové PDF → náhled a schválení → tisk → zušlechtění a dokončení.</li>
+      <li>Typické pro svatební oznámení: <b>dvoulist</b>, kvalitní <b>karton</b>, <b>psací písmo</b>, <b>středová osa</b>, <b>digitální tisk</b>, <b>ražba</b>, bigování a obálka.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Postup jako u vizitky: <span class="L">D</span>ata – <span class="L">S</span>tránka – <span class="L">S</span>azba – <span class="L">G</span>rafika – <span class="L">P</span>DF – <span class="L">S</span>chválení – <span class="L">T</span>isk – <span class="L">Z</span>ušlechtění.</div>
+  <p>Postup můžeš popsat u kterékoli osobní tiskoviny. <b>Vizitku</b> máš krok za krokem v <a href="../tema-18-akcidencni-tiskovina/#postup">tématu 18</a>. Tady je <b>svatební oznámení</b> – má víc zajímavých kroků (dvoulist, ražba, skládání).</p>
+
+  <h3 id="p0">🧪 Projdi postup krok za krokem</h3>
+  <p class="small">Šipkami nebo tečkami přepínáš kroky. Na mobilu můžeš obrázek posunout prstem.</p>
+  <div class="stepper" id="spBox">
+    <div class="sp-top"><span id="spNo">Krok 1 / 8</span><span class="sp-g"></span></div>
+    <div class="sp-stage" id="spStage"></div>
+    <h4 class="sp-t" id="spT"></h4>
+    <p class="sp-d" id="spD"></p>
+    <div class="sp-nav"><button class="btn" id="spPrev" type="button">← Zpět</button><div class="sp-dots" id="spDots"></div><button class="btn pri" id="spNext" type="button">Další →</button></div>
+    <details class="sp-all"><summary>Zobrazit všechny kroky najednou (přehled)</summary><ol id="spAll"></ol></details>
+  </div>
+
+  <h3 id="p1">1. Příjem a kontrola dat</h3>
+  <figure class="pic"><div data-img="zadani"></div></figure>
+  <ul>
+    <li>Snoubenci zadají zakázku: <b>texty</b> (jména, datum, čas, místo obřadu, adresa), <b>náklad</b> (kolik kusů), <b>termín</b> a <b>rozpočet</b>. Řeknou, jaký styl se jim líbí.</li>
+    <li>Grafik texty <b>zkontroluje</b> – hlavně pravopis jmen, datum a čas. Chyba ve jménu nebo datu je u oznámení nejhorší chyba.</li>
+    <li>Domluví se <b>formát</b>, <b>papír</b> (podle vzorníku papírů) a <b>zušlechtění</b>.</li>
+  </ul>
+
+  <h3 id="p2">2. Nastavení stránky dokumentu</h3>
+  <figure class="pic"><div data-img="format"></div></figure>
+  <ul>
+    <li><b>Formát:</b> dvoulist A6 na výšku. Rozložený má 210 × 148 mm, po složení 105 × 148 mm a vejde se do obálky C6.</li>
+    <li><b>Spadávka 3 mm</b> a <b>ořezové značky</b> – kvůli barvě nebo obrázku až do kraje.</li>
+    <li><b>Lom</b> uprostřed se vyznačí – v tom místě se karton <b>biguje</b> (vytlačí se rýha).</li>
+    <li><b>Barevnost:</b> 4/4 (CMYK z obou stran) nebo 4/0; pro ražbu se připraví <b>zvláštní vrstva</b>.</li>
+    <li><b>Papír:</b> karton 250–350 g/m², krémový nebo strukturovaný. <b>Směr vlákna</b> má vést <b>rovnoběžně s lomem</b> – karton se pak lépe ohne a nepraská (<a href="#v6">směr vlákna</a>).</li>
+  </ul>
+  <p class="small">Spadávka a ořezové značky: <a href="../tema-14-pdf-pro-tisk/#a7">téma 14</a> · proč potřebuji spadávku: <a href="../tema-18-akcidencni-tiskovina/#p2v">téma 18</a>.</p>
+
+  <h3 id="p3">3. Příprava sazby</h3>
+  <figure class="pic"><div data-img="sazba"></div></figure>
+  <ul>
+    <li><b>Volba písma:</b> na jména snoubenců <b>psací (kaligrafické) písmo</b> – působí slavnostně. Ostatní informace jednoduchou <b>antikvou</b> nebo groteskem, aby se daly dobře přečíst. Nejvýš <b>2 písma</b>.</li>
+    <li><b>Kompozice:</b> slavnostní tiskoviny se sázejí <b>na středovou osu</b>, text se zarovná <b>na střed</b>. Jména se umístí do <b>optického středu</b> – leží výš než geometrický střed, asi <b>ve třetině výšky od horního okraje</b> (<a href="#p3o">konstrukce optického středu</a>).</li>
+    <li><b>Pořadí informací:</b> úvodní věta → jména → datum a čas → místo → jména rodičů a adresa.</li>
+    <li>Myslím na <b>dokončení</b>: do lomu nedávám text, ražbu nedávám moc blízko k okraji.</li>
+  </ul>
+  <h4 id="p3o">Jak se konstruuje optický střed</h4>
+  <figure class="pic"><div data-img="optstred"></div></figure>
+  <ul>
+    <li><b>Geometrický střed (G)</b> je přesně uprostřed stránky – tam, kde se kříží úhlopříčky.</li>
+    <li>Oko ale vnímá geometrický střed <b>příliš nízko</b> – text v něm jako by „padal“ dolů. Proto se hlavní text dává <b>výš</b>, do <b>optického středu (O)</b>.</li>
+    <li><b>Konstrukce:</b> 1) narýsuji obě <b>úhlopříčky</b> stránky. 2) Ze <b>středu horního okraje</b> vedu čáry do obou <b>dolních rohů</b>. 3) Místa, kde tyto čáry protnou úhlopříčky, spojím <b>vodorovnou čarou</b>. Kde tato čára protne <b>středovou osu</b>, je <b>optický střed</b> – ve <b>třetině výšky od horního okraje</b>.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Akcidenční sazba (6 bodů) – 3. fáze zhotovování akcidenčních tiskovin:</b> <b>volba písma</b> – akcidenční sazba vyžaduje velký podíl grafické a výtvarné práce, grafický záměr ale nesmí zastínit sdělení; kvůli menšímu množství textu lze použít i písma volně psaná, kaligrafická, lomená, písma s výraznými serify a dukty. <b>Návrh kompozice</b> – ohled na druh tiskoviny, množství textu a grafiky, formát a barevnost; kompozice na střední nebo mimostřední osu, řádkování na levý nebo pravý praporek, do bloku, na střed; vhodné kombinace písem a vyznačování; název nejčastěji do <b>optického středu</b>; myslet i na dokončující zpracování – skládání, parciální lakování.</div>
+  <p class="small">Volba písma a kompozice u vizitky: <a href="../tema-18-akcidencni-tiskovina/#p3a">téma 18</a> · jaké písmo kam: <a href="../tema-17-typografie-a-tisk/#m6">téma 17</a>.</p>
+
+  <h3 id="p4">4. Úprava grafiky</h3>
+  <figure class="pic"><div data-img="grafika"></div></figure>
+  <ul>
+    <li><b>Ornamenty a ilustrace</b> (větvičky, prstýnky) kreslím <b>vektorově</b> – dají se zvětšit bez ztráty kvality.</li>
+    <li><b>Fotografie</b> snoubenců upravím v CMYK a v rozlišení <b>300 ppi</b> ve velikosti tisku.</li>
+    <li>Podklad pro <b>ražbu</b> připravím jako <b>vektor v samostatné vrstvě</b> (přímá barva, 100 %). Podle něj se vyrobí razidlo.</li>
+  </ul>
+  <p class="small">Rozlišení obrázků a výpočet ppi: <a href="../tema-15-predlohy-a-papirovina/#a9">téma 15</a> · vektor × bitmapa: <a href="../tema-13-bitmapova-a-vektorova-grafika/">téma 13</a>.</p>
+
+  <h3 id="p5">5. Tiskové PDF a kontrola dat</h3>
+  <figure class="pic"><div data-img="pdf"></div></figure>
+  <ul>
+    <li>Z grafického programu vytvořím <b>tiskové PDF</b> (PDF/X) se spadávkou a ořezovými značkami.</li>
+    <li>Zkontroluji (preflight): <b>vložená písma</b>, <b>barevnost CMYK</b> a přímou barvu pro ražbu, <b>rozlišení obrázků</b>, spadávku.</li>
+  </ul>
+  <p class="small">Tiskové PDF a preflight: <a href="../tema-14-pdf-pro-tisk/#a9">téma 14</a>.</p>
+
+  <h3 id="p6">6. Náhled a schválení zákazníkem</h3>
+  <figure class="pic"><div data-img="schvaleni"></div></figure>
+  <ul>
+    <li>Snoubenci dostanou <b>náhled</b> (PDF nebo vytištěný kus) a zkontrolují ho – hlavně <b>jména, datum, čas a místo</b>.</li>
+    <li>Schválení (<b>imprimatur</b>) potvrdí podpisem nebo e-mailem. Teprve potom se tiskne.</li>
+    <li>U drahých papírů se vyplatí <b>zkušební tisk</b> na vybraný papír – barvy na krémovém kartonu vypadají jinak než na bílém.</li>
+  </ul>
+  <p class="small">Náhled a nátisk: <a href="../tema-22-nahled-a-natisk/#pojmy">téma 22</a>.</p>
+
+  <h3 id="p7">7. Tisk</h3>
+  <figure class="pic"><div data-img="tisk"></div></figure>
+  <ul>
+    <li>Náklad je malý (např. 80 kusů), proto se tiskne <b>digitálně</b> – bez tiskové formy, rychle a levně.</li>
+    <li>Na jeden tiskový arch (např. SRA3) se vejde <b>víc oznámení</b>. Rozmístím je pomocí <b>archové montáže</b>.</li>
+    <li>Digitální tisk umí <b>personalizaci</b> – na každou pozvánku vytiskne jméno hosta.</li>
+    <li>Větší náklad nebo přímé barvy → <b>ofset</b>. Luxusní oznámení → <b>umělecký knihtisk</b> (otlak do papíru).</li>
+  </ul>
+  <p class="small">Víc kusů na jednom archu: <a href="../tema-05-archova-montaz/#am-vizitky">téma 5</a> · kdy se vyplatí digitální tisk: <a href="../tema-17-typografie-a-tisk/#k7">téma 17</a>.</p>
+
+  <h3 id="p8">8. Zušlechtění a dokončení</h3>
+  <figure class="pic"><div data-img="razba"></div></figure>
+  <ul>
+    <li><b>Horká ražba fólií</b> – vyhřáté razidlo přitlačí zlatou nebo stříbrnou fólii na papír. Tak vzniknou zlatá jména a ornamenty.</li>
+    <li><b>Slepotisk</b> – reliéf bez barvy (vystouplý ornament). <b>Výsek</b> – ozdobný tvar nebo okénko (i laserem).</li>
+    <li>Pak se oznámení <b>rozřežou</b> na formát, <b>bigují</b> (rýha v lomu) a <b>složí</b>.</li>
+    <li>Nakonec se vloží do <b>obálek</b>, někdy i s pozvánkou ke svatební tabuli.</li>
+  </ul>
+  <figure class="pic"><div data-img="dokonceni"></div></figure>
+  <p class="small">Ražba, slepotisk a horká ražba: <a href="../tema-07-polygrafie-a-dokoncovani/#razba">téma 7</a> a <a href="../tema-23-prebal-knihy/#z4">téma 23</a> · výsek: <a href="../tema-07-polygrafie-a-dokoncovani/#vysek">téma 7</a> · bigování: <a href="../tema-22-nahled-a-natisk/#z5">téma 22</a>.</p>
+  <div class="game" id="ogPGame">
+    <div class="game-h"><b>Hra: seřaď postup tvorby svatebního oznámení</b><span class="small muted">Klepej na kroky v pořadí, v jakém následují.</span></div>
+    <ol class="og-done" id="ogPDone"></ol>
+    <div class="og-pool" id="ogPPool"></div>
+    <p class="small" id="ogPMsg" aria-live="polite"></p>
+    <button class="btn" id="ogPReset">Zamíchat znovu</button>
+  </div>
+
+  <h3 id="p9">Postup u dalších osobních tiskovin</h3>
+  <div class="tablewrap" style="--mw:620px"><table>
+    <tr><th>Tiskovina</th><th>Co je u ní jiné</th></tr>
+    <tr><td><b>vizitka</b></td><td>list 90 × 50 mm, karton 250–350 g/m², víc vizitek na archu, řezání; postup v 8 krocích: <a href="../tema-18-akcidencni-tiskovina/#postup">téma 18</a></td></tr>
+    <tr><td><b>PF</b></td><td>list nebo dvoulist, často vlastní ilustrace nebo fotografie, parciální lak nebo ražba; tiskne se v listopadu a prosinci, aby přišla včas</td></tr>
+    <tr><td><b>parte</b></td><td>velmi krátký termín (1–2 dny), proto <b>digitální tisk</b>; střídmá grafika, černé orámování, matný bílý papír; text se kontroluje s pozůstalými</td></tr>
+    <tr><td><b>ex libris</b></td><td>malý formát, jméno majitele a motiv podle jeho zálib; umělecké grafické techniky nebo digitální tisk, často na <b>samolepicí</b> nebo ruční papír</td></tr>
+  </table></div>
+  <details class="qa"><summary>Může padnout: Proč se svatební oznámení nejčastěji tiskne digitálně?</summary><div class="ans">Náklad je <b>malý</b> – desítky až stovky kusů. Digitální tisk nepotřebuje <b>tiskovou formu</b>, takže se nemusí vyrábět desky a malý náklad je levný a rychlý. Navíc umí <b>personalizaci</b> – na každé oznámení jiné jméno. Ofset se vyplatí až pro velký náklad.</div></details>
+  <details class="qa"><summary>Může padnout: Proč se karton před skládáním biguje?</summary><div class="ans">Karton je silný a tuhý. Kdyby se ohnul bez rýhy, v lomu by <b>praskl</b> povrch a barva. <b>Bigováním</b> se v místě lomu vytlačí rýha a karton se ohne čistě. Pomáhá i správný <b>směr vlákna</b> – rovnoběžně s lomem.</div></details>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Popíšu postup tvorby svatebního oznámení. Nejdřív převezmu od snoubenců texty – jména, datum, čas a místo obřadu – a zkontroluji je. Domluvíme náklad, termín, formát, papír a zušlechtění. Pak nastavím stránku: dvoulist A6, rozložený 210 × 148 milimetrů, se spadávkou 3 milimetry, ořezovými značkami a vyznačeným lomem. Ve třetí fázi připravím sazbu: jména psacím písmem, ostatní text jednoduchou antikvou, vše na středovou osu a jména do optického středu. Upravím grafiku – ornamenty vektorově, fotografie v rozlišení 300 ppi a vrstvu pro ražbu. Vytvořím tiskové PDF a zkontroluji ho. Zákazník schválí náhled. Malý náklad se tiskne digitálně, více kusů na jeden arch. Nakonec se zlatá jména vyrazí horkou ražbou fólií, oznámení se ořežou, bigují, složí a vloží do obálek.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ Y: VLASTNOSTI PAPÍRU ============ -->
+<section id="vlastnosti">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">2 · Souhrn · větev Y</span></div>
+  <h2>Vlastnosti papírových materiálů</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Plošná hmotnost (gramáž)</b> = hmotnost 1 m² papíru v gramech, jednotka <b>g/m²</b>. Kancelářský papír má 80 g/m².</li>
+      <li>Další vlastnosti: <b>tloušťka a objem</b>, <b>bělost</b>, <b>opacita</b> (neprůsvitnost), <b>hladkost</b> a <b>savost</b>, <b>pevnost</b>, <b>směr vlákna</b>, <b>vlhkost</b>.</li>
+      <li>Podle vlastností vybírám papír pro tiskovinu – vizitka a oznámení potřebují <b>vysokou gramáž</b>, noviny levný savý papír.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Papír poznáš rukou i okem: <span class="L">váha</span> (g/m²) · <span class="L">tloušťka</span> · <span class="L">průsvit</span> (opacita) · <span class="L">povrch</span> (hladkost, savost) · <span class="L">síla</span> (pevnost) · <span class="L">vlákno</span> (směr).</div>
+
+  <h3 id="v1">Co jsou papírové materiály</h3>
+  <ul>
+    <li><b>Papír</b> je tenký plošný materiál z <b>rostlinných vláken</b> (vlákniny), která jsou propletená a slisovaná. Obsahuje i plniva, klížidla a barviva.</li>
+    <li><b>Papírové materiály</b> = <b>papír, karton a lepenka</b>. Liší se hlavně <b>plošnou hmotností</b> a tloušťkou (<a href="#d3">dělení podle hmotnosti</a>).</li>
+  </ul>
+  <p class="small">Co je papír a jeho historie: <a href="../tema-01-pismo-a-papir/#papir">téma 1</a> · vláknina: <a href="../tema-14-pdf-pro-tisk/#b1">téma 14</a> · složky papíroviny: <a href="../tema-15-predlohy-a-papirovina/#b1s">téma 15</a>.</p>
+
+  <h3 id="v2">Plošná hmotnost (gramáž)</h3>
+  <figure class="pic"><div data-img="plosna"></div></figure>
+  <ul>
+    <li><b>Plošná hmotnost</b> (gramáž) je <b>hmotnost 1 m² papíru v gramech</b>. Jednotka je <b>g/m²</b>.</li>
+    <li>Arch <b>A0 má plochu 1 m²</b>. Arch A0 kancelářského papíru 80 g/m² tedy váží 80 g.</li>
+    <li>Čím vyšší gramáž, tím je papír obvykle <b>silnější, tužší a méně prosvítá</b>. Podle gramáže se papírové materiály dělí na papír, karton a lepenku.</li>
+    <li>Příklady: novinový papír asi 45 g/m², kancelářský 80 g/m², leták 115–150 g/m², vizitka a svatební oznámení 250–350 g/m².</li>
+  </ul>
+  <details class="qa"><summary>➕ Rozšiřující učivo – výpočet hmotnosti papíru (z písemky) <span class="soon">výpočty v ústní zkoušce nejsou</span></summary><div class="ans">V písemné zkoušce počítáš, kolik papír na zakázku váží a kolik stojí: <span class="eq">hmotnost (kg) = délka archu (m) × šířka archu (m) × plošná hmotnost (kg/m²) × počet archů</span>. Gramáž převedeš na kg/m² vydělením 1 000 (300 g/m² = 0,300 kg/m²). Cena = cena za 1 kg × hmotnost. Úloha krok za krokem: <a href="../pisemka-pocetni-ulohy/#u8">Písemná zkouška – početní úlohy (vizitka)</a>.</div></details>
+
+  <h3 id="v3">Tloušťka a objem</h3>
+  <figure class="pic"><div data-img="objem"></div></figure>
+  <ul>
+    <li><b>Tloušťka</b> se měří v <b>mikrometrech (µm)</b> nebo milimetrech. Kancelářský papír má asi 0,1 mm.</li>
+    <li><b>Objem (objemnost)</b> říká, jak je papír „nadýchaný“. Dva papíry se <b>stejnou gramáží</b> mohou mít <b>různou tloušťku</b>.</li>
+    <li><b>Objemný</b> papír (dřevitý, nehlazený) je tlustší a lehce působí. <b>Hlazený a natíraný</b> papír je tenčí a hutnější.</li>
+    <li>Na tloušťce papíru závisí <b>tloušťka hřbetu</b> knihy (<a href="../tema-12-casti-publikace-a-prutisk/#a-hrbet">téma 12</a>).</li>
+  </ul>
+
+  <h3 id="v4">Bělost a opacita</h3>
+  <figure class="pic"><div data-img="opacita"></div></figure>
+  <ul>
+    <li><b>Bělost</b> – jak moc je papír bílý. Bezdřevý papír je bílý, dřevitý je nažloutlý až šedavý. Na bílém papíře jsou barvy zářivější.</li>
+    <li><b>Opacita</b> = <b>neprůsvitnost</b>. Papír s vysokou opacitou nepropouští tisk z druhé strany. Je důležitá u oboustranného tisku – knihy, letáky, oznámení.</li>
+    <li><b>Lesk</b> – natíraný papír bývá <b>lesklý</b> nebo <b>matný</b>.</li>
+  </ul>
+
+  <h3 id="v5">Hladkost a savost</h3>
+  <figure class="pic"><div data-img="hladkost"></div></figure>
+  <ul>
+    <li><b>Hladkost</b> – jak rovný je povrch papíru. Hladký povrch vznikne <b>hlazením na kalandru</b> nebo <b>natíráním</b>.</li>
+    <li><b>Savost (nasákavost)</b> – jak rychle papír pije barvu. Savý papír barvu rozpije, rastrový bod se zvětší. <b>Klížení</b> savost snižuje.</li>
+    <li>Čím hladší papír, tím <b>jemnější rastr</b>: noviny asi 100 lpi, křídový papír až 175 lpi.</li>
+    <li>U osobních tiskovin se často volí naopak <b>strukturovaný povrch</b> (imitace plátna, ručního papíru) – kvůli slavnostnímu vzhledu.</li>
+  </ul>
+  <p class="small">Klížení, kalandr a natírání: <a href="../tema-15-predlohy-a-papirovina/#b7">téma 15</a> · papír a rastr: <a href="../tema-15-predlohy-a-papirovina/#b10m">téma 15</a>.</p>
+
+  <h3 id="v6">Pevnost a směr vlákna</h3>
+  <figure class="pic"><div data-img="pevnost"></div></figure>
+  <ul>
+    <li><b>Pevnost v tahu</b> – jakou sílu papír vydrží, než se přetrhne. <b>Pevnost v lomu</b> – kolikrát ho přeložím, než se v lomu přetrhne. <b>Tuhost</b> – jak moc se papír prohýbá (důležitá u vizitek a obalů).</li>
+    <li>Pevný je hlavně <b>bezdřevý papír</b> z buničiny s dlouhými vlákny. Dřevitý papír časem křehne.</li>
+  </ul>
+  <figure class="pic"><div data-img="smer"></div></figure>
+  <ul>
+    <li><b>Směr vlákna</b> vzniká na papírenském stroji <b>ve směru pohybu síta</b> – vlákna se uloží převážně jedním směrem.</li>
+    <li>Ve směru vlákna se papír <b>trhá rovně</b> a <b>snáz ohne</b>, napříč se trhá zubatě.</li>
+    <li>U svatebního oznámení a přání má vlákno vést <b>rovnoběžně s lomem</b>, jinak karton v lomu praská.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Směr vlákna papíru (4 body):</b> směr uložení vláken, který vzniká při výrobě na papírenském stroji ve směru pohybu síta. 3 příklady: <b>knihy</b> – rovnoběžně se hřbetem (lépe se skládají složky, nekroutí se) · <b>tisk v tiskovém stroji</b> – rovnoběžně s osou válců (papír se nevytahuje ve směru tisku) · <b>nástěnné kalendáře</b> – svisle (nekroutí se).</div>
+  <p class="small">Jak zjistím směr vlákna (trhání, ohyb, navlhčení): <a href="../tema-15-predlohy-a-papirovina/#b6z">téma 15</a>.</p>
+
+  <h3 id="v7">Vlhkost, rozměrová stálost a skladování</h3>
+  <figure class="pic"><div data-img="vlhkost"></div></figure>
+  <ul>
+    <li>Papír <b>přijímá a odevzdává vlhkost</b> ze vzduchu. Když navlhne, roztáhne se (hlavně napříč vlákna) a <b>zvlní se</b>. To zhoršuje <b>soutisk</b>.</li>
+    <li><b>Rozměrová stálost</b> = jak málo papír mění rozměry při změně vlhkosti.</li>
+    <li><b>Skladování:</b> v suchu, mimo přímé slunce, v obalu, <b>naležato</b> na paletě, při teplotě kolem <b>20 °C</b> a relativní vlhkosti kolem <b>50 %</b>. Před tiskem se papír nechá v obalu <b>vytemperovat</b> v tiskárně.</li>
+    <li><b>Stálost na světle:</b> papír s ligninem (dřevitý) na světle <b>žloutne</b> (<a href="../tema-14-pdf-pro-tisk/#b10">téma 14</a>).</li>
+  </ul>
+  <div class="tablewrap" style="--mw:620px"><table>
+    <tr><th>Vlastnost</th><th>Co znamená</th><th>Proč na ní záleží</th></tr>
+    <tr><td><b>plošná hmotnost</b></td><td>hmotnost 1 m² v g/m²</td><td>tuhost, cena, poštovné, papír × karton × lepenka</td></tr>
+    <tr><td><b>tloušťka, objem</b></td><td>µm, mm; „nadýchanost“</td><td>tloušťka hřbetu, pocit v ruce</td></tr>
+    <tr><td><b>bělost, opacita</b></td><td>bílá barva; neprůsvitnost</td><td>zářivé barvy; tisk z druhé strany neprosvítá</td></tr>
+    <tr><td><b>hladkost, savost</b></td><td>rovný povrch; jak papír pije barvu</td><td>ostrost tisku, jemnost rastru</td></tr>
+    <tr><td><b>pevnost</b></td><td>v tahu, v lomu, tuhost</td><td>trvanlivost, skládání, vizitky a obaly</td></tr>
+    <tr><td><b>směr vlákna</b></td><td>ve směru pohybu síta</td><td>skládání, kroucení, soutisk</td></tr>
+    <tr><td><b>vlhkost</b></td><td>papír přijímá vodu ze vzduchu</td><td>vlnění, soutisk, skladování</td></tr>
+  </table></div>
+  <h4 id="v7g">🧪 Vyzkoušej si: o kterou vlastnost jde?</h4>
+  <div class="game"><div id="vlGame"></div><p class="score small" id="vlScore"></p></div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Papírové materiály jsou papír, karton a lepenka. Nejdůležitější vlastností je plošná hmotnost neboli gramáž – hmotnost jednoho metru čtverečního papíru v gramech. Kancelářský papír má 80 g/m², vizitka asi 300 g/m². Dále sleduji tloušťku a objem – papíry se stejnou gramáží mohou být různě tlusté. Bělost a opacitu, tedy neprůsvitnost, aby tisk z druhé strany neprosvítal. Hladkost a savost – na hladkém papíře je tisk ostřejší a rastr může být jemnější. Pevnost v tahu a v lomu. Směr vlákna – vzniká na papírenském stroji ve směru pohybu síta; u knihy vede rovnoběžně se hřbetem, u oznámení rovnoběžně s lomem. A vlhkost – papír se vlhkem vlní, proto se skladuje v suchu při teplotě kolem 20 °C.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ K: DĚLENÍ PAPÍRU ============ -->
+<section id="deleni">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">2 · Souhrn · větev K</span></div>
+  <h2>Vlastnosti papírových materiálů – dělení papíru (podle výroby, podle hmotnosti)</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Podle výroby:</b> <b>ruční papír</b> (archy nabírané na síto) × <b>strojní papír</b> (papírenský stroj, role). Podle vlákniny: <b>dřevitý</b>, <b>bezdřevý</b>, <b>recyklovaný</b>.</li>
+      <li><b>Podle hmotnosti:</b> <b>papír do 150 g/m²</b> · <b>karton 150–450 g/m²</b> · <b>lepenka 250–4 500 g/m²</b>.</li>
+      <li><b>Podle povrchové úpravy:</b> natíraný × nenatíraný (bezdřevý, dřevitý, SC).</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Hranice gramáže končí pětkou a nulou: papír do <span class="L">150</span> · karton do <span class="L">450</span> · lepenka až <span class="L">4 500</span> g/m².</div>
+
+  <h3 id="d1">Dělení papíru podle výroby: ruční a strojní</h3>
+  <figure class="pic"><div data-img="rucni"></div></figure>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th></th><th>Ruční papír</th><th>Strojní papír</th></tr>
+    <tr><td><b>jak vzniká</b></td><td>papírník nabere papírovinu z kádě na <b>síto v rámu</b>, arch se vylisuje a usuší</td><td>papírovina teče na <b>nekonečné síto papírenského stroje</b>, lisuje se, suší a navíjí</td></tr>
+    <tr><td><b>výsledek</b></td><td><b>jednotlivé archy</b> s nerovným okrajem, často s vodoznakem</td><td><b>role</b> (stovky metrů za minutu), pak archy přesného formátu</td></tr>
+    <tr><td><b>vlákna</b></td><td>propletená všemi směry – <b>bez výrazného směru vlákna</b></td><td>uložená převážně jedním směrem – <b>směr vlákna</b></td></tr>
+    <tr><td><b>vlastnosti</b></td><td>strukturovaný, pevný, každý arch trochu jiný, <b>drahý</b></td><td>rovnoměrný, stále stejný, <b>levný</b></td></tr>
+    <tr><td><b>použití</b></td><td>svatební oznámení, ex libris, umělecké tisky, diplomy, restaurování</td><td>skoro všechen papír – knihy, noviny, letáky, kancelář</td></tr>
+  </table></div>
+  <ul>
+    <li>Ruční papír se dodnes vyrábí například v ruční papírně ve <b>Velkých Losinách</b>.</li>
+    <li>Pro osobní tiskoviny se ruční papír hodí výborně – je slavnostní a každý kus je originál.</li>
+  </ul>
+  <p class="small">Ruční výroba krok za krokem: <a href="../tema-01-pismo-a-papir/#rucni">téma 1</a> · Velké Losiny: <a href="../tema-01-pismo-a-papir/#rucni-dnes">téma 1</a> · ruční × strojní přehled: <a href="../tema-14-pdf-pro-tisk/#b9">téma 14</a> · papírenský stroj: <a href="../tema-15-predlohy-a-papirovina/#b3">téma 15</a>.</p>
+
+  <h3 id="d2">Dělení papíru podle vlákninového složení</h3>
+  <figure class="pic"><div data-img="vlaknina"></div></figure>
+  <ul>
+    <li><b>Dřevitý papír</b> – hlavně z <b>dřevoviny</b> (dřevo se mechanicky mele). Obsahuje lignin, je nažloutlý, na světle <b>žloutne</b>, je levný – noviny, levné časopisy.</li>
+    <li><b>Bezdřevý papír</b> – z <b>buničiny</b> (dřevo se chemicky vaří, lignin se odstraní). Je <b>bílý, pevný a nežloutne</b> – knihy, kancelářský papír, osobní tiskoviny.</li>
+    <li><b>Recyklovaný papír</b> – ze <b>sběrového papíru</b>. Šetří dřevo, vodu a energii, bývá šedavý – sešity, obaly, lepenka, „ekologická“ přání.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vláknina (2 body):</b> dřevovina · buničina.</div>
+  <p class="small">Dřevovina a buničina podrobně: <a href="../tema-14-pdf-pro-tisk/#b5">téma 14</a> · dřevitý × bezdřevý v tabulce: <a href="../tema-14-pdf-pro-tisk/#b7">téma 14</a> · recyklace: <a href="../tema-14-pdf-pro-tisk/#b8">téma 14</a>.</p>
+
+  <h3 id="d3">Dělení papíru podle hmotnosti: papír, karton, lepenka</h3>
+  <figure class="pic"><div data-img="hmotnost"></div></figure>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Skupina</th><th>Plošná hmotnost</th><th>Příklady</th></tr>
+    <tr><td><b>papír</b></td><td><b>do 150 g/m²</b></td><td>noviny, časopisy, kancelářský papír, knihy, letáky, obálky na dopisy</td></tr>
+    <tr><td><b>karton</b></td><td><b>150–450 g/m²</b></td><td>vizitky, svatební oznámení, PF, pohlednice, obálky brožur, krabičky (skládačky)</td></tr>
+    <tr><td><b>lepenka</b></td><td><b>250–4 500 g/m²</b></td><td>knižní desky, listy leporela, krabice, obaly (i vlnitá lepenka)</td></tr>
+  </table></div>
+  <ul>
+    <li>Hranice se <b>překrývají</b>: materiál mezi 250 a 450 g/m² může být karton i lepenka. <b>Lepenka</b> je tlustší a tužší a bývá z <b>více vrstev</b>.</li>
+    <li>Osobní tiskoviny se nejčastěji tisknou na <b>karton</b>. Obálky a vložené listy jsou z papíru.</li>
+  </ul>
+  <h4 id="d3s">🧪 Vyzkoušej si: posuň gramáž</h4>
+  <p class="small">Posuvníkem měníš plošnou hmotnost. Uvidíš skupinu a co se z materiálu vyrábí.</p>
+  <div class="ctrl"><label for="gmRange">Plošná hmotnost</label><input type="range" id="gmRange" min="0" max="19" value="3"><output id="gmVal"></output></div>
+  <div class="svgfig" id="gmSvg" style="max-width:620px;margin:0 auto"></div>
+  <p class="gm-out" id="gmOut" aria-live="polite"></p>
+  <h4 id="d3g">🧪 Vyzkoušej si: papír, karton, nebo lepenka?</h4>
+  <div class="game"><div id="hmGame"></div><p class="score small" id="hmScore"></p></div>
+
+  <h3 id="d4">Dělení papíru podle povrchové úpravy</h3>
+  <figure class="pic"><div data-img="povrch"></div></figure>
+  <ul>
+    <li><b>Natíraný</b> papír má na povrchu <b>nátěr</b> (křída, pojivo) – je hladký, lesklý nebo matný, tisk je ostrý. Bezdřevý natíraný = <b>křídový papír</b>.</li>
+    <li><b>Nenatíraný</b> papír má na povrchu vlákna – je savější, tisk je měkčí (ofsetový papír, noviny).</li>
+    <li>Skupiny z písemky: natírané bezdřevé · nenatírané bezdřevé · natírané dřevité · nenatírané dřevité · nenatírané dřevité superkalandrované (SC).</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Dělení papíru (6 bodů):</b> <b>podle plošné hmotnosti</b> – papír do 150 g/m², karton 150–450 g/m², lepenka 250–4 500 g/m² · <b>podle vlákninového složení</b> – dřevité, bezdřevé, recyklované · <b>podle povrchové úpravy</b> – natírané bezdřevé, nenatírané bezdřevé, natírané dřevité, nenatírané dřevité, nenatírané dřevité superkalandrované (SC).</div>
+  <p class="small">Druhy papíru podle povrchové úpravy a papír pro časopisy: <a href="../tema-15-predlohy-a-papirovina/#b10">téma 15</a> · natírání: <a href="../tema-15-predlohy-a-papirovina/#b9">téma 15</a>.</p>
+
+  <h3 id="d5">Jaký papír zvolím pro osobní tiskovinu</h3>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th>Tiskovina</th><th>Skupina podle hmotnosti</th><th>Druh papíru</th></tr>
+    <tr><td>vizitka</td><td>karton 250–350 g/m²</td><td>bezdřevý natíraný matný nebo lesklý, strukturovaný, ruční</td></tr>
+    <tr><td>svatební oznámení</td><td>karton 250–350 g/m²</td><td>krémový, strukturovaný, perleťový nebo ruční papír</td></tr>
+    <tr><td>PF, přání</td><td>karton 250–300 g/m²</td><td>natíraný, nebo recyklovaný („eko“ přání)</td></tr>
+    <tr><td>parte</td><td>karton kolem 250 g/m²</td><td>bílý matný bezdřevý</td></tr>
+    <tr><td>ex libris</td><td>papír 100–150 g/m²</td><td>ruční nebo samolepicí papír</td></tr>
+    <tr><td>obálka</td><td>papír 100–120 g/m²</td><td>bílý nebo barevný, ladí s oznámením</td></tr>
+  </table></div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Podle výroby dělíme papír na ruční a strojní. Ruční papír vzniká tak, že papírník nabere papírovinu na síto v rámu – vzniknou jednotlivé archy s nerovným okrajem, vlákna nemají výrazný směr a papír je drahý. Používá se na svatební oznámení nebo ex libris. Strojní papír se vyrábí na papírenském stroji do role, je levný a stále stejný – to je skoro všechen papír. Podle vlákninového složení dělíme papír na dřevitý z dřevoviny, bezdřevý z buničiny a recyklovaný ze sběrového papíru. Podle plošné hmotnosti na papír do 150 g/m², karton od 150 do 450 g/m² a lepenku od 250 do 4 500 g/m². Podle povrchové úpravy na natíraný a nenatíraný. Osobní tiskoviny se nejčastěji tisknou na karton – vizitka nebo svatební oznámení třeba na karton 300 g/m².“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ ŠVP ============ -->
+<section id="svp">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">Podle ŠVP</span></div>
+  <h2>Co musíš umět (odškrtej si)</h2>
+  <p class="muted">Technologie 2. roč. (akcidence – dělení, skupiny, náležitosti, technická příprava, volba tiskové techniky), Odborný výcvik (akcidenční tiskoviny průběžně – výtvarná a typografická úprava, příjem a kontrola podkladů, náhledy), Všeobecná polygrafie 1. roč. (papír – strojní, ruční a recyklovaný, druhy a vlastnosti, skladování) a 3. roč. (polygrafické materiály – papírové materiály).</p>
+  <ul class="check" id="svpList">
+    <li><input type="checkbox" id="s1"><label for="s1">Vysvětlím, co jsou <b>akcidenční tiskoviny</b>, a zařadím mezi ně <b>osobní tiskoviny</b>.</label><a class="svp-go" href="#o1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s2"><label for="s2"><b>Vyjmenuji osobní tiskoviny</b> a řeknu, k čemu slouží.</label><a class="svp-go" href="#o2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s3"><label for="s3">Rozliším <b>osobní</b> tiskoviny od společenských a firemních.</label><a class="svp-go" href="#o2g">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s4"><label for="s4">Popíšu <b>specifika výroby</b> osobních tiskovin.</label><a class="svp-go" href="#o3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s5"><label for="s5">Uvedu <b>formáty</b>, obálky a podoby (list, dvoulist).</label><a class="svp-go" href="#o4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s6"><label for="s6">Popíšu <b>příjem a kontrolu dat</b>.</label><a class="svp-go" href="#p1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s7"><label for="s7">Nastavím <b>stránku dokumentu</b> – formát, spadávka, lom, papír.</label><a class="svp-go" href="#p2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s8"><label for="s8">Zdůvodním <b>volbu písma a kompozici</b> (příprava sazby).</label><a class="svp-go" href="#p3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s9"><label for="s9">Popíšu <b>úpravu grafiky</b> a podklad pro ražbu.</label><a class="svp-go" href="#p4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s10"><label for="s10">Popíšu <b>tiskové PDF, kontrolu a schválení</b> zákazníkem.</label><a class="svp-go" href="#p5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s11"><label for="s11">Zvolím <b>tiskovou techniku</b> podle nákladu.</label><a class="svp-go" href="#p7">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s12"><label for="s12">Popíšu <b>zušlechtění a dokončení</b> (ražba, výsek, bigování, skládání).</label><a class="svp-go" href="#p8">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s13"><label for="s13">Vysvětlím, co je <b>plošná hmotnost</b>.</label><a class="svp-go" href="#v2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s14"><label for="s14">Vysvětlím <b>tloušťku a objem</b> papíru.</label><a class="svp-go" href="#v3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s15"><label for="s15">Vysvětlím <b>bělost a opacitu</b>.</label><a class="svp-go" href="#v4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s16"><label for="s16">Vysvětlím <b>hladkost a savost</b>.</label><a class="svp-go" href="#v5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s17"><label for="s17">Popíšu <b>pevnost</b> a <b>směr vlákna</b> a jeho význam.</label><a class="svp-go" href="#v6">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s18"><label for="s18">Vysvětlím vliv <b>vlhkosti</b> a zásady <b>skladování</b> papíru.</label><a class="svp-go" href="#v7">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s19"><label for="s19">Rozdělím papír <b>podle výroby</b> – ruční × strojní.</label><a class="svp-go" href="#d1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s20"><label for="s20">Rozdělím papír <b>podle vlákninového složení</b>.</label><a class="svp-go" href="#d2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s21"><label for="s21">Rozdělím papír <b>podle hmotnosti</b> – papír, karton, lepenka.</label><a class="svp-go" href="#d3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s22"><label for="s22">Rozdělím papír <b>podle povrchové úpravy</b>.</label><a class="svp-go" href="#d4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s23"><label for="s23">Vyberu <b>vhodný papír</b> pro osobní tiskovinu.</label><a class="svp-go" href="#d5">→ kde to najdu</a></li>
+  </ul>
+  <p class="small muted" id="svpCount"></p>
+</section>
+
+<!-- ============ TEST PSANÍM ============ -->
+<section id="test">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">Ověř se · 1</span></div>
+  <h2>Test psaním: odpověz vlastními slovy</h2>
+  <p>Otázky odpovídají <b>písemnému testu</b> a ústní zkoušce. Napiš odpověď a klepni na <b>Vyhodnotit</b>. Uvidíš, co jsi zmínil/a ✔, co ti chybí, případné chyby a vzorovou odpověď. Body označené <span class="star">★</span> jsou nejdůležitější.</p>
+  <div class="tip"><b class="t">Jak na to</b>Piš celé věty, klidně s chybami v pravopisu. Test hledá <b>odborné pojmy a souvislosti</b>. Odpověď se průběžně ukládá v tomto prohlížeči.</div>
+  <div id="writeTest"></div>
+</section>
+
+<!-- ============ KVÍZ ============ -->
+<section id="kviz">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Ověř se · 2</span></div>
+  <h2>Rychlý kvíz</h2>
+  <p><span id="qCount"></span> otázek. Klepni na odpověď a hned uvidíš vysvětlení.</p>
+  <div id="quiz"></div>
+  <p class="score" id="score"></p>
+  <button class="btn" id="quizReset">Zkusit znovu</button>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cmyk-bar" style="margin-bottom:14px;border-radius:3px"></div>
+    Ústní zkouška · obor Reprodukční grafik (34-53-H/01) · Téma č. 25.<br>
+    Zpracováno z podkladů vyučující k písemné a ústní zkoušce a podle ŠVP. Schémata jsou zjednodušená. Gramáže jsou běžné orientační hodnoty.
+    <br><a class="back" href="../" style="margin-top:10px">← zpět na rozcestník</a>
+  </div>
+</footer>
+
+<button class="fab-map" id="fabMap" aria-label="Zpět na myšlenkovou mapu"><span class="ar">↑</span> Zpět na mapu</button>
+<button class="theme-toggle" id="themeBtn" aria-label="Přepnout světlý / tmavý režim">◐</button>
+
+<script>
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+/* ---------- pomocné funkce pro kreslení ---------- */
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-size="${o.s||9}" font-weight="${o.w||700}" fill="${o.f||'#1f2937'}" text-anchor="${o.a||'middle'}" font-family="${o.fam||'system-ui,Arial,sans-serif'}"${o.k?' class="keep"':''}${o.it?' font-style="italic"':''}${o.ls?` letter-spacing="${o.ls}"`:''}${o.r?` transform="rotate(${o.r} ${x} ${y})"`:''}>${t}</text>`;
+const SIP=(id,b)=>`<defs><marker id="${id}" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="${b}"/></marker></defs>`;
+const S=(vb,obsah)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${obsah}</svg>`;
+const SIPKA=(x1,y1,x2,y2,id,b='#334155',w=1.6)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${b}" stroke-width="${w}" fill="none" marker-end="url(#${id})"/>`;
+const PRUH=(t,y=104)=>`<rect x="14" y="${y}" width="192" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,y+8,t,{s:7.2,f:'#334155'});
+const radky=(x,y,w,n,gap,col='#94a3b8',last=0.6,h=2.2)=>{let s='';for(let i=0;i<n;i++){const ww=i===n-1?w*last:w;s+=`<rect x="${x}" y="${y+i*gap}" width="${ww}" height="${h}" rx="${h/2}" fill="${col}"/>`;}return s;};
+const KRIZ=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c62828"/><path d="M${x-r*.45} ${y-r*.45} L${x+r*.45} ${y+r*.45} M${x+r*.45} ${y-r*.45} L${x-r*.45} ${y+r*.45}" stroke="#fff" stroke-width="${r*.28}" stroke-linecap="round"/>`;
+const FAJF=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1f8a4c"/><path d="M${x-r*.45} ${y} L${x-r*.1} ${y+r*.4} L${x+r*.5} ${y-r*.35}" stroke="#fff" stroke-width="${r*.28}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const CISLO=(x,y,n,f='#e6007e')=>`<circle cx="${x}" cy="${y}" r="5.4" fill="${f}"/>`+T(x,y+2.6,n,{s:7,f:'#fff',w:800,k:1});
+const L=(x,y,t,o={})=>T(x,y,t,Object.assign({s:6.6},o));
+const SUB=(x,y,t,o={})=>T(x,y,t,Object.assign({s:5.7,w:600,f:'#64748b'},o));
+/* list papíru se stínem */
+const PAP=(x,y,w,h,f='#ffffff',s='#94a3b8')=>`<rect x="${x+1.4}" y="${y+1.4}" width="${w}" height="${h}" rx="1.5" fill="#e2e8f0"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="${f}" stroke="${s}" stroke-width=".7"/>`;
+/* ozdobné psací písmo – jména na oznámení (neprozrazují heslo) */
+const PSACI=(x,y,t,s=10,f='#7c5a12')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${f}" text-anchor="middle" font-family="'Great Vibes','Brush Script MT','Segoe Script',cursive" class="keep">${t}</text>`;
+const PRSTENY=(x,y,r=6)=>`<circle cx="${x-r*.55}" cy="${y}" r="${r}" fill="none" stroke="#d4a017" stroke-width="1.8"/><circle cx="${x+r*.55}" cy="${y}" r="${r}" fill="none" stroke="#b8860b" stroke-width="1.8"/>`;
+const VETVICKA=(x,y,s=1,c='#64748b')=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0 Q10 -6 22 -4" stroke="${c}" stroke-width="1" fill="none"/>`+[[5,-2.5,-30],[10,-4.2,-25],[15,-4.6,-15],[19,-4.4,-5]].map(([a,b,r])=>`<ellipse cx="${a}" cy="${b-2.2}" rx="1.4" ry="2.6" fill="${c}" transform="rotate(${r} ${a} ${b-2.2})"/><ellipse cx="${a+1}" cy="${b+2}" rx="1.4" ry="2.6" fill="${c}" transform="rotate(${180-r} ${a+1} ${b+2})"/>`).join('')+`</g>`;
+const HVEZDA=(x,y,r=3,f='#fff')=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?'L':'M')+(x+rr*Math.cos(a)).toFixed(2)+' '+(y+rr*Math.sin(a)).toFixed(2);}return `<path d="${p}Z" fill="${f}"/>`;};
+const OBALKA=(x,y,w,h,f='#f8fafc')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="${f}" stroke="#94a3b8" stroke-width=".7"/><path d="M${x} ${y} L${x+w/2} ${y+h*.55} L${x+w} ${y}" fill="none" stroke="#94a3b8" stroke-width=".7"/>`;
+const iTiskarna=(x,y,w=46,h=26)=>`<rect x="${x+6}" y="${y-10}" width="${w-12}" height="14" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`+radky(x+9,y-8,w-18,3,3,'#e6007e',.6,1.1)+`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width=".8"/><rect x="${x+5}" y="${y+5}" width="12" height="7" rx="1" fill="#0ea5e9"/>`+['#00a3e0','#e6007e','#f2c500','#1b1c1f'].map((c,i)=>`<circle cx="${x+w-20+i*5}" cy="${y+8.5}" r="1.8" fill="${c}"/>`).join('')+`<rect x="${x+5}" y="${y+h-7}" width="${w-10}" height="3.5" rx="1" fill="#94a3b8"/>`;
+const iPC=(x,y)=>`<rect x="${x}" y="${y}" width="34" height="23" rx="2" fill="#1f2937"/><rect x="${x+2}" y="${y+2}" width="30" height="18" fill="#e0f2fe"/><path d="M${x+17} ${y+4} V${y+18}" stroke="#e6007e" stroke-width=".6" stroke-dasharray="1.5 1"/>`+radky(x+9,y+8,16,2,3.5,'#0369a1',.8,1.3)+`<rect x="${x+14}" y="${y+23}" width="6" height="4" fill="#475569"/><rect x="${x+8}" y="${y+27}" width="18" height="2.5" rx="1" fill="#475569"/>`;
+const iLupa=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cx="10" cy="10" r="8" fill="#e0f2fe" fill-opacity=".55" stroke="#0369a1" stroke-width="2"/><path d="M16 16 L24 24" stroke="#0369a1" stroke-width="3" stroke-linecap="round"/></g>`;
+
+/* malé ikony osobních tiskovin (box cca 44 × 56) */
+const icoVizitka=(x,y)=>PAP(x,y+16,44,25)+`<circle cx="${x+8}" cy="${y+24}" r="3.5" fill="#00a3e0"/>`+`<rect x="${x+14}" y="${y+21}" width="22" height="3" rx="1" fill="#1f2937"/>`+radky(x+14,y+27,24,3,3.4,'#94a3b8',.6,1.3);
+const icoSvatba=(x,y)=>PAP(x+4,y,36,52,'#fffbeb','#d6c7a1')+PRSTENY(x+22,y+14,5)+radky(x+11,y+28,22,1,0,'#b8860b',1,1.6)+radky(x+13,y+34,18,3,3.6,'#a8a29e',.6,1.2)+VETVICKA(x+12,y+48,.7,'#a3a380');
+const icoPF=(x,y)=>PAP(x,y+10,44,34,'#1e3a8a','#1e3a8a')+HVEZDA(x+9,y+17,2.6)+HVEZDA(x+36,y+20,2)+HVEZDA(x+30,y+38,1.6)+T(x+22,y+31,'PF 2027',{s:8.5,f:'#fff',w:800});
+const icoParte=(x,y)=>PAP(x+4,y,36,52)+`<rect x="${x+7}" y="${y+3}" width="30" height="46" fill="none" stroke="#111827" stroke-width="1.6"/><path d="M${x+22} ${y+8} V${y+17} M${x+18.5} ${y+11} H${x+25.5}" stroke="#111827" stroke-width="1.3"/>`+`<rect x="${x+12}" y="${y+21}" width="20" height="2.6" rx="1" fill="#111827"/>`+radky(x+12,y+27,20,4,3.6,'#9ca3af',.6,1.2)+VETVICKA(x+13,y+45,.6,'#4b5563');
+const icoExlibris=(x,y)=>`<rect x="${x}" y="${y+2}" width="44" height="50" rx="2" fill="#7c2d12"/><rect x="${x+3}" y="${y+4}" width="38" height="46" fill="#fef3c7"/>`+`<rect x="${x+9}" y="${y+10}" width="26" height="34" fill="#fff" stroke="#7c2d12" stroke-width="1"/><rect x="${x+11}" y="${y+12}" width="22" height="30" fill="none" stroke="#7c2d12" stroke-width=".5"/>`+`<path d="M${x+22} ${y+34} V${y+26}" stroke="#78350f" stroke-width="1.4"/><circle cx="${x+22}" cy="${y+22}" r="5.5" fill="#15803d"/>`+radky(x+15,y+37,14,1,0,'#7c2d12',1,1.4);
+const icoNarozeni=(x,y)=>PAP(x+4,y,36,52,'#fdf2f8','#f9a8d4')+[[16,12],[27,17]].map(([a,b])=>`<ellipse cx="${x+a}" cy="${y+b}" rx="3.6" ry="5.5" fill="#f472b6"/>`+[0,1,2,3,4].map(i=>`<circle cx="${x+a-3+i*1.5}" cy="${y+b-7-(i===0?.6:0)}" r=".9" fill="#f472b6"/>`).join('')).join('')+radky(x+11,y+30,22,1,0,'#be185d',1,1.6)+radky(x+13,y+36,18,3,3.6,'#a8a29e',.6,1.2);
+const icoPrani=(x,y)=>`<path d="M${x+2} ${y+50} L${x+14} ${y+12} L${x+42} ${y+12} L${x+30} ${y+50}Z" fill="#ecfeff" stroke="#67e8f9" stroke-width=".7"/><path d="M${x+14} ${y+12} L${x+30} ${y+50}" stroke="#94a3b8" stroke-width=".6" stroke-dasharray="1.5 1"/>`+[[28,24,'#e6007e'],[34,20,'#00a3e0'],[31,30,'#f2c500']].map(([a,b,c])=>`<ellipse cx="${x+a}" cy="${y+b}" rx="3.2" ry="4" fill="${c}"/><path d="M${x+a} ${y+b+4} Q${x+a-1} ${y+b+8} ${x+27} ${y+42}" stroke="#64748b" stroke-width=".4" fill="none"/>`).join('');
+
+const IMG={
+/* --- C: osobní tiskoviny --- */
+akcid:()=>S('0 0 220 118',`<rect x="62" y="6" width="96" height="12" rx="6" fill="#1f2937"/>`+T(110,14.5,'akcidenční tiskoviny',{s:6.6,f:'#fff'})+
+ [['osobní','','#e6007e'],['společenské','','#00a3e0'],['hospodářsko-','administrativní','#1b1c1f'],['propagační','','#f2c500'],['speciální','','#0f766e']].map((g,i)=>{const x=8+i*42,big=i===0;return `<path d="M110 18 L${x+19} 30" stroke="#cbd5e1" stroke-width=".8"/><rect x="${x}" y="${big?28:32}" width="38" height="${big?54:46}" rx="5" fill="#fff" stroke="${g[2]}" stroke-width="${big?2.4:1}"/><rect x="${x}" y="${big?28:32}" width="38" height="7" rx="3" fill="${g[2]}"/>`+L(x+19,big?66:62,g[0],{s:big?6.6:5.6,f:big?'#a8005c':'#1f2937'})+(g[1]?L(x+19,69,g[1],{s:4.6}):'')+(big?HVEZDA(x+19,48,6,'#e6007e'):'');}).join('')+
+ PRUH('osobní tiskoviny = první skupina akcidencí')),
+vizitka:()=>S('0 0 220 118',PAP(52,16,116,64)+`<circle cx="70" cy="34" r="8" fill="#00a3e0"/><path d="M66 34 h8 M70 30 v8" stroke="#fff" stroke-width="1.6"/>`+T(84,33,'Jan Novák',{s:10,a:'start'})+radky(84,40,60,1,0,'#64748b',1,1.6)+radky(66,52,86,3,6,'#94a3b8',.55,1.8)+
+ `<path d="M52 88 H168" stroke="#e6007e" stroke-width=".7"/><path d="M52 85 v6 M168 85 v6" stroke="#e6007e" stroke-width=".7"/>`+L(110,96,'90 mm',{f:'#a8005c',k:1})+`<path d="M176 16 V80" stroke="#e6007e" stroke-width=".7"/><path d="M173 16 h6 M173 80 h6" stroke="#e6007e" stroke-width=".7"/>`+L(190,50,'50 mm',{f:'#a8005c',k:1})+
+ PRUH('osobní vizitka – jméno a kontakt')),
+svatba:()=>S('0 0 220 118',OBALKA(150,46,58,40,'#fef9ec')+`<path d="M40 12 L108 16 L108 96 L40 92Z" fill="#fffbeb" stroke="#d6c7a1" stroke-width=".8"/><path d="M108 16 L176 12 L176 92 L108 96Z" fill="#fffdf5" stroke="#d6c7a1" stroke-width=".8"/><path d="M108 16 V96" stroke="#a8a29e" stroke-width=".8" stroke-dasharray="2 1.5"/>`+
+ VETVICKA(52,40,1.4,'#a3a380')+VETVICKA(60,74,1.1,'#a3a380')+PRSTENY(142,30,7)+PSACI(142,56,'Jana &amp; Petr',11)+radky(124,64,36,1,0,'#b8860b',1,1.4)+radky(126,70,32,3,4,'#a8a29e',.6,1.2)+
+ PRUH('svatební oznámení – dvoulist a obálka')),
+pf:()=>S('0 0 220 118',PAP(46,14,128,80,'#1e3a8a','#1e3a8a')+[[60,26,4],[150,30,3],[78,80,2.5],[160,78,3.5],[120,22,2.2],[66,54,2],[156,54,2]].map(([a,b,r])=>HVEZDA(a,b,r,'#fde68a')).join('')+T(110,60,'PF 2027',{s:22,f:'#fff',w:800})+radky(86,70,48,1,0,'#93c5fd',1,1.6)+
+ PRUH('PF – novoročenka, přání k novému roku')),
+parte:()=>S('0 0 220 118',PAP(72,6,76,94)+`<rect x="76" y="10" width="68" height="86" fill="none" stroke="#111827" stroke-width="2.4"/><path d="M110 16 V32 M104 21 H116" stroke="#111827" stroke-width="1.8"/>`+`<rect x="88" y="38" width="44" height="4" rx="1.5" fill="#111827"/>`+radky(86,48,48,6,5,'#9ca3af',.6,1.6)+VETVICKA(94,88,1.2,'#4b5563')+
+ PRUH('parte – smuteční (úmrtní) oznámení')),
+exlibris:()=>S('0 0 220 118',`<path d="M24 14 Q66 8 110 16 L110 98 Q66 90 24 96Z" fill="#fef3c7" stroke="#a16207" stroke-width=".8"/><path d="M110 16 Q154 8 196 14 L196 96 Q154 90 110 98Z" fill="#fffbeb" stroke="#a16207" stroke-width=".8"/><path d="M110 16 V98" stroke="#a16207" stroke-width="1"/>`+
+ `<rect x="44" y="24" width="48" height="62" fill="#fff" stroke="#7c2d12" stroke-width="1.2"/><rect x="47" y="27" width="42" height="56" fill="none" stroke="#7c2d12" stroke-width=".5"/>`+`<path d="M68 66 V52" stroke="#78350f" stroke-width="2"/><circle cx="68" cy="46" r="9" fill="#15803d"/><circle cx="62" cy="50" r="5" fill="#16a34a"/><circle cx="74" cy="50" r="5" fill="#16a34a"/>`+T(68,36,'EX LIBRIS',{s:5.4,f:'#7c2d12',ls:.6})+radky(54,74,28,1,0,'#7c2d12',1,1.6)+radky(122,26,62,9,7,'#cbd5e1',.6,1.6)+
+ PRUH('ex libris – knižní značka majitele knihy')),
+pilire:()=>S('0 0 220 118',[0,1,2].map(i=>`<rect x="${8+i*70}" y="8" width="64" height="72" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>`).join('')+
+ PSACI(40,44,'Aa',26,'#1f2937')+VETVICKA(26,58,1.2,'#e6007e')+
+ PAP(92,20,40,48,'#fdf6e3','#d6c7a1')+[...Array(28)].map((_,i)=>`<circle cx="${96+(i*7)%34}" cy="${24+Math.floor(i/5)*7+(i%2)*2}" r=".6" fill="#c8b98f"/>`).join('')+
+ `<path d="M182 22 L186 34 L198 34 L188 41 L192 53 L182 46 L172 53 L176 41 L166 34 L178 34Z" fill="#facc15" stroke="#b8860b" stroke-width="1"/><path d="M168 60 h28" stroke="#d4a017" stroke-width="3" stroke-linecap="round"/><path d="M196 18 l3 -3 M200 26 h4 M164 18 l-3 -3" stroke="#d4a017" stroke-width="1.2" stroke-linecap="round"/>`+
+ L(40,72,'grafika',{s:7})+L(110,78,'materiál',{s:7})+L(180,72,'zušlechtění',{s:7})+SUB(40,90,'vkusná, ve stylu')+SUB(110,90,'kvalitní papír')+SUB(180,90,'ražba, lak, výsek')+
+ PRUH('vše se přizpůsobí příležitosti')),
+zivot:()=>S('0 0 320 118',`<path d="M18 74 H302" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>`+
+ [[icoNarozeni,'narození'],[icoPrani,'přání'],[icoVizitka,'vizitka'],[icoSvatba,'svatba'],[icoPF,'PF'],[icoParte,'parte']].map(([f,t],i)=>{const x=10+i*50;return f(x,8)+`<circle cx="${x+22}" cy="74" r="3.4" fill="#e6007e"/>`+L(x+22,86,t,{s:7});}).join('')+
+ T(160,104,'osobní tiskoviny provázejí člověka celým životem',{s:7.2,f:'#334155'})),
+formaty:()=>{const k=.32;const r=(x,y,w,h,t,f='#fff')=>PAP(x,y,w*k,h*k,f)+L(x+w*k/2,y+h*k/2+2,t,{s:5.6})+SUB(x+w*k/2,y+h*k+8,w+' × '+h);
+ return S('0 0 220 118',r(8,10,105,148,'A6')+r(52,10,148,210,'A5')+r(112,10,99,210,'DL')+r(152,10,140,140,'čtverec','#fffbeb')+
+ T(110,96,'obálky: C6 (114 × 162) · C5 (162 × 229) · DL (110 × 220)',{s:5.8,w:600,f:'#475569'})+PRUH('formáty osobních tiskovin (mm)',104));},
+
+/* --- M: postup tvorby svatebního oznámení --- */
+zadani:()=>S('0 0 220 118',PAP(18,10,70,86)+radky(26,20,54,8,8,'#94a3b8',.6,1.8)+`<path d="M54 34 q6 -6 12 0" stroke="#c62828" stroke-width="1.4" fill="none"/><ellipse cx="45" cy="52" rx="14" ry="5" fill="none" stroke="#c62828" stroke-width="1.2"/>`+
+ [['jména','#1f8a4c'],['datum a čas','#1f8a4c'],['místo','#1f8a4c'],['počet kusů','#1f8a4c'],['termín','#1f8a4c']].map(([t],i)=>FAJF(112,22+i*15,5)+L(122,24.5+i*15,t,{a:'start',s:7})).join('')+
+ PRUH('zadání: texty, jména, datum, náklad, termín')),
+format:()=>{let s=SIP('aF','#0369a1')+`<rect x="34" y="14" width="152" height="78" fill="none" stroke="#c62828" stroke-width=".8" stroke-dasharray="2 1.5"/><rect x="38" y="18" width="144" height="70" fill="#fffbeb" stroke="#64748b" stroke-width=".8"/><path d="M110 12 V94" stroke="#e6007e" stroke-width="1" stroke-dasharray="3 2"/>`;
+ [[38,18],[182,18],[38,88],[182,88]].forEach(([x,y])=>{const dx=x<100?-1:1,dy=y<50?-1:1;s+=`<path d="M${x+dx*6} ${y} h${dx*8} M${x} ${y+dy*6} v${dy*8}" stroke="#111827" stroke-width=".7"/>`;});
+ s+=SIPKA(150,72,150,34,'aF','#0369a1')+SIPKA(150,34,150,72,'aF','#0369a1')+L(160,56,'směr vlákna',{a:'start',s:5.6,f:'#0369a1'})+L(110,8,'lom = bigovací rýha',{s:6,f:'#a8005c'})+L(74,52,'zadní a přední',{s:5.6,f:'#64748b'})+L(74,59,'strana',{s:5.6,f:'#64748b'})+L(28,102,'',{})+SUB(60,99,'spadávka 3 mm',{f:'#c62828',a:'start'})+SUB(190,99,'ořezové značky',{a:'end'});
+ return S('0 0 220 118',s+`<rect x="14" y="104" width="192" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,112,'rozložený dvoulist se spadávkou a lomem',{s:7.2,f:'#334155'}));},
+sazba:()=>S('0 0 220 118',PAP(66,6,88,94,'#fffbeb','#d6c7a1')+`<path d="M110 8 V98" stroke="#e6007e" stroke-width=".8" stroke-dasharray="2 1.5"/><path d="M60 53 H160" stroke="#94a3b8" stroke-width=".6" stroke-dasharray="1.5 1.5"/><path d="M60 37.3 H160" stroke="#00a3e0" stroke-width=".8"/>`+
+ PRSTENY(110,18,4.5)+PSACI(110,41,'Jana &amp; Petr',12)+radky(92,58,36,1,0,'#b8860b',1,1.6)+radky(88,66,44,3,5,'#a8a29e',.7,1.3)+radky(96,84,28,1,0,'#a8a29e',1,1.3)+
+ L(162,39,'optický střed',{a:'start',s:5.6,f:'#006e98'})+L(162,55,'geometrický střed',{a:'start',s:5.6,f:'#64748b'})+L(30,12,'středová osa',{s:5.6,f:'#a8005c'})+`<path d="M40 14 Q70 14 108 12" stroke="#e6007e" stroke-width=".5" fill="none"/>`+
+ PRUH('kompozice na středovou osu, jména v optickém středu')),
+optstred:()=>{const x0=16,y0=6,w=76,h=106,x1=x0+w,y1=y0+h,mx=x0+w/2,gy=y0+h/2,oy=y0+h/3,ax=x0+w/3,bx=x0+2*w/3;
+ return S('0 0 220 132',`<rect x="${x0+1.4}" y="${y0+1.4}" width="${w}" height="${h}" fill="#e2e8f0"/><rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="#fffbeb" stroke="#a8a29e" stroke-width=".8"/>`+
+ `<path d="M${x0} ${y0} L${x1} ${y1} M${x1} ${y0} L${x0} ${y1}" stroke="#64748b" stroke-width=".8"/>`+
+ `<path d="M${mx} ${y0} L${x0} ${y1} M${mx} ${y0} L${x1} ${y1}" stroke="#e6007e" stroke-width=".9"/>`+
+ `<path d="M${x0-4} ${oy} H${x1+4}" stroke="#00a3e0" stroke-width="1.1"/><path d="M${x0-4} ${gy} H${x1+4}" stroke="#94a3b8" stroke-width=".7" stroke-dasharray="2 1.5"/>`+
+ `<circle cx="${mx}" cy="${y0}" r="1.8" fill="#e6007e"/><circle cx="${ax}" cy="${oy}" r="2" fill="#00a3e0"/><circle cx="${bx}" cy="${oy}" r="2" fill="#00a3e0"/><circle cx="${mx}" cy="${gy}" r="2.6" fill="#64748b"/><circle cx="${mx}" cy="${oy}" r="3.4" fill="#006e98" stroke="#fff" stroke-width="1"/>`+
+ T(mx+5,gy+8,'G',{s:7,f:'#475569',a:'start',k:1})+T(mx,oy-5,'O',{s:7.5,f:'#006e98',k:1})+
+ `<path d="M${x0-8} ${y0} V${oy} M${x0-10} ${y0} h4 M${x0-10} ${oy} h4 M${x0-8} ${oy} V${y1} M${x0-10} ${y1} h4" stroke="#006e98" stroke-width=".6"/>`+T(x0-10,(y0+oy)/2+2,'1/3',{s:5.6,f:'#006e98',r:-90,k:1})+T(x0-10,(oy+y1)/2+2,'2/3',{s:5.6,f:'#006e98',r:-90,k:1})+
+ CISLO(x0+10,y0+18,'1','#64748b')+CISLO(mx-12,y0+16,'2')+CISLO(x1+8,oy-6,'3','#00a3e0')+
+ [['1','#64748b','Narýsuji obě úhlopříčky stránky.','Kříží se v geometrickém středu G.'],['2','#e6007e','Ze středu horního okraje','vedu čáry do obou dolních rohů.'],['3','#00a3e0','Průsečíky čar s úhlopříčkami spojím','vodorovnou čarou. Na středové ose'],['','','je optický střed O – ve třetině','výšky od horního okraje.']].map(([n,c,a,b],i)=>{const y=i<3?20+i*24:20+2*24+17;return (n?CISLO(110,y-2,n,c):'')+T(119,y,a,{s:6,a:'start',w:600})+T(119,y+8.5,b,{s:6,a:'start',w:600});}).join('')+
+ `<rect x="14" y="118" width="192" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,126,'konstrukce optického středu stránky',{s:7.2,f:'#334155'}));},
+grafika:()=>S('0 0 220 118',`<path d="M16 70 C30 30 60 30 70 60 S100 80 106 40" stroke="#1f2937" stroke-width="1.6" fill="none"/>`+[[16,70],[70,60],[106,40]].map(([a,b])=>`<rect x="${a-2.5}" y="${b-2.5}" width="5" height="5" fill="#fff" stroke="#0369a1"/>`).join('')+`<path d="M30 30 L16 70 M60 30 L70 60 L80 80" stroke="#0369a1" stroke-width=".5"/><circle cx="30" cy="30" r="2" fill="#0369a1"/><circle cx="60" cy="30" r="2" fill="#0369a1"/><circle cx="80" cy="80" r="2" fill="#0369a1"/>`+
+ `<rect x="122" y="14" width="40" height="32" rx="2" fill="#bae6fd"/><path d="M122 46 L136 30 L146 40 L152 34 L162 46Z" fill="#15803d"/><circle cx="152" cy="22" r="4" fill="#facc15"/>`+L(142,56,'fotka 300 ppi',{s:6})+
+ `<rect x="172" y="14" width="38" height="32" rx="2" fill="#fff" stroke="#d4a017" stroke-width="1"/>`+PRSTENY(191,30,6)+L(191,56,'vrstva ražby',{s:6,f:'#806600'})+
+ L(60,97,'vektorový ornament',{s:6.4})+PRUH('vektorová grafika, fotka 300 ppi, vrstva pro ražbu')),
+pdf:()=>S('0 0 220 118',`<path d="M30 10 H70 L84 24 V96 H30Z" fill="#fff" stroke="#c62828" stroke-width="1.2"/><path d="M70 10 V24 H84" fill="#fee2e2" stroke="#c62828" stroke-width="1"/><rect x="36" y="46" width="40" height="14" rx="2" fill="#c62828"/>`+T(56,56,'PDF',{s:10,f:'#fff',w:800})+radky(38,68,38,3,6,'#cbd5e1',.6,1.8)+
+ [['spadávka 3 mm'],['písma vložená'],['barvy CMYK + přímá'],['rozlišení obrázků']].map(([t],i)=>FAJF(108,24+i*16,5)+L(118,26.5+i*16,t,{a:'start',s:6.6})).join('')+iLupa(186,62,1)+
+ PRUH('tiskové PDF a kontrola dat (preflight)')),
+schvaleni:()=>S('0 0 220 118',PAP(30,8,86,90,'#fffbeb','#d6c7a1')+PRSTENY(73,22,5)+PSACI(73,44,'Jana &amp; Petr',11)+radky(50,52,46,4,6,'#a8a29e',.7,1.4)+iLupa(84,30,1.2)+
+ `<g transform="rotate(-12 166 50)"><rect x="132" y="34" width="68" height="28" rx="3" fill="none" stroke="#1f8a4c" stroke-width="2"/>`+T(166,52,'SCHVALUJI',{s:10,f:'#1f8a4c',w:800})+`</g><path d="M136 80 q8 -10 14 0 t14 -2 t12 2" stroke="#1f2937" stroke-width="1.2" fill="none"/>`+SUB(162,92,'podpis zákazníka')+
+ PRUH('korektura a schválení zákazníkem (imprimatur)')),
+tisk:()=>{let s=iTiskarna(16,52,58,32)+`<rect x="100" y="12" width="108" height="78" fill="#fff" stroke="#64748b" stroke-width=".8"/>`;for(let r=0;r<2;r++)for(let c=0;c<4;c++){const x=106+c*25,y=18+r*36;s+=`<rect x="${x}" y="${y}" width="22" height="31" fill="#fffbeb" stroke="#d6c7a1" stroke-width=".6"/>`+PRSTENY(x+11,y+9,3)+radky(x+5,y+17,12,3,3.2,'#a8a29e',.6,1);}
+ return S('0 0 220 118',s+L(45,96,'digitální tisk',{s:6.6})+L(154,98,'8 kusů na jednom archu',{s:6})+PRUH('malý náklad → digitální tisk, víc kusů na arch',104));},
+razba:()=>S('0 0 220 118',SIP('aR','#c62828')+`<rect x="20" y="10" width="70" height="20" rx="2" fill="#f97316"/><path d="M32 30 h10 v6 h-10z M52 30 h18 v6 h-18z" fill="#c2410c"/>`+L(55,22,'vyhřáté razidlo',{s:6,f:'#fff'})+SIPKA(100,16,100,40,'aR','#c62828')+
+ `<rect x="14" y="42" width="82" height="5" fill="#facc15"/>`+L(55,54,'fólie (zlatá)',{s:6,f:'#806600'})+`<rect x="14" y="58" width="82" height="6" fill="#fffbeb" stroke="#d6c7a1" stroke-width=".6"/>`+L(55,74,'papír',{s:6})+`<rect x="14" y="78" width="82" height="8" fill="#94a3b8"/>`+
+ PAP(122,16,84,70,'#fffbeb','#d6c7a1')+PRSTENY(164,34,7)+`<text x="164" y="62" font-size="13" fill="#d4a017" text-anchor="middle" font-family="'Great Vibes',cursive" class="keep" stroke="#b8860b" stroke-width=".3">Jana &amp; Petr</text>`+
+ PRUH('horká ražba fólií – zlaté písmo a ornament')),
+dokonceni:()=>S('0 0 220 118',[0,1,2,3].map(i=>`<rect x="${6+i*53}" y="10" width="49" height="70" rx="7" fill="#f8fafc" stroke="#e2e8f0"/>`).join('')+
+ `<path d="M14 58 H48" stroke="#94a3b8" stroke-width="1"/><path d="M18 28 L44 50" stroke="#475569" stroke-width="4" stroke-linecap="round"/><path d="M14 58 L48 58" stroke="#c62828" stroke-width="1" stroke-dasharray="2 1.5"/>`+
+ `<rect x="66" y="30" width="30" height="30" fill="#fffbeb" stroke="#d6c7a1"/><path d="M81 30 V60" stroke="#e6007e" stroke-width="1.6"/>`+
+ `<path d="M118 60 L134 26 L150 60Z" fill="#fffbeb" stroke="#d6c7a1"/><path d="M134 26 V60" stroke="#a8a29e" stroke-width=".6"/>`+
+ OBALKA(166,34,36,24,'#fef9ec')+`<rect x="174" y="26" width="20" height="18" fill="#fffbeb" stroke="#d6c7a1" stroke-width=".6"/>`+PRSTENY(184,33,2.6)+
+ L(30,74,'řez',{s:6.6})+L(81,74,'bigování',{s:6.6})+L(134,74,'skládání',{s:6.6})+L(186,74,'obálka',{s:6.6})+
+ PRUH('řez, bigování, skládání, vložení do obálky')),
+cesta:()=>S('0 0 320 118',SIP('aC','#94a3b8')+[[0,'vzorník papírů'],[1,'návrh v počítači'],[2,'tisk'],[3,'ražba'],[4,'obálka']].map(([i,t])=>{const x=8+i*62;let ic='';
+ if(i===0)ic=[0,1,2,3].map(k=>`<rect x="${x+6+k*3}" y="${22+k*4}" width="34" height="40" rx="2" fill="${['#fdf6e3','#fff','#fef3c7','#f5f5f4'][k]}" stroke="#a8a29e" stroke-width=".6" transform="rotate(${-12+k*6} ${x+23} ${60})"/>`).join('');
+ if(i===1)ic=iPC(x+6,26);
+ if(i===2)ic=iTiskarna(x+4,40,40,24);
+ if(i===3)ic=PAP(x+8,22,34,42,'#fffbeb','#d6c7a1')+PRSTENY(x+25,36,5)+radky(x+15,50,20,2,4,'#d4a017',.7,1.6);
+ if(i===4)ic=OBALKA(x+4,34,42,28,'#fef9ec')+PRSTENY(x+25,30,3);
+ return `<rect x="${x}" y="12" width="50" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>`+ic+L(x+25,86,t,{s:6.4})+(i<4?SIPKA(x+52,43,x+60,43,'aC'):'');}).join('')+T(160,106,'cesta jednoho svatebního oznámení',{s:7.2,f:'#334155'})),
+
+/* --- Y: vlastnosti papíru --- */
+plosna:()=>S('0 0 220 118',SIP('aP','#334155')+`<rect x="24" y="14" width="70" height="70" fill="#fff" stroke="#64748b" stroke-width="1"/>`+[...Array(9)].map((_,i)=>`<path d="M${24+i*8.75} 14 V84" stroke="#f1f5f9" stroke-width=".6"/>`).join('')+T(59,54,'1 m²',{s:14,f:'#334155',w:800,k:1})+L(59,93,'1 m',{k:1})+L(14,52,'1 m',{k:1,r:-90})+
+ SIPKA(102,50,128,50,'aP')+`<path d="M138 70 H198 L192 78 H144Z" fill="#94a3b8"/><rect x="146" y="58" width="44" height="12" rx="2" fill="#e2e8f0" stroke="#64748b"/><rect x="152" y="40" width="32" height="16" rx="2" fill="#1f2937"/>`+T(168,51.5,'80 g',{s:9,f:'#4ade80',w:800,k:1})+
+ L(168,90,'= 80 g/m²',{s:8,f:'#a8005c',k:1})+PRUH('plošná hmotnost (gramáž) = hmotnost 1 m²')),
+objem:()=>S('0 0 220 118',[0,1].map(j=>{const x=30+j*100,t=j?3.8:2.2;let s='';for(let i=0;i<5;i++)s+=`<rect x="${x}" y="${70-i*(t+1.2)}" width="60" height="${t}" fill="${j?'#f5f0dc':'#fff'}" stroke="#94a3b8" stroke-width=".5"/>`;return s+L(x+30,86,j?'objemný papír':'hlazený papír',{s:6.6})+SUB(x+30,94,'80 g/m²');}).join('')+
+ `<path d="M98 70 V46" stroke="#e6007e" stroke-width=".8"/><path d="M198 70 V40" stroke="#e6007e" stroke-width=".8"/>`+L(110,24,'stejná gramáž – jiná tloušťka',{s:6.8,f:'#a8005c'})+PRUH('tloušťka a objem papíru')),
+opacita:()=>S('0 0 220 118',[0,1].map(j=>{const x=24+j*100;return PAP(x,12,72,72)+radky(x+8,22,56,6,8,'#1f2937',.6,2.2)+(j?'':radky(x+14,26,50,6,8,'#94a3b8',.7,2.2).replace(/fill="#94a3b8"/g,'fill="#94a3b8" fill-opacity=".45"'))+L(x+36,94,j?'neprosvítá':'prosvítá',{s:6.8,f:j?'#1f8a4c':'#c62828'});}).join('')+
+ PRUH('opacita = neprůsvitnost papíru')),
+hladkost:()=>S('0 0 220 118',`<rect x="10" y="12" width="96" height="74" rx="6" fill="#f8fafc" stroke="#e2e8f0"/><rect x="114" y="12" width="96" height="74" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>`+
+ `<path d="M18 62 q4 -8 8 0 t8 -2 t8 3 t8 -5 t8 4 t8 -3 t8 2 t8 -4 t8 3 t8 -1 V78 H18Z" fill="#f5f0dc" stroke="#a8a29e" stroke-width=".6"/><ellipse cx="58" cy="58" rx="16" ry="5" fill="#1f2937" fill-opacity=".55"/><path d="M42 58 q-4 3 -6 7 M74 58 q4 3 6 7" stroke="#1f2937" stroke-opacity=".5" stroke-width="1.4"/>`+
+ `<rect x="122" y="60" width="80" height="18" fill="#fff" stroke="#a8a29e" stroke-width=".6"/><rect x="122" y="57" width="80" height="3" fill="#e0f2fe"/><ellipse cx="162" cy="55" rx="8" ry="2.6" fill="#1f2937"/>`+
+ L(58,26,'nenatíraný, savý',{s:6.6})+SUB(58,36,'barva se rozpije')+L(162,26,'natíraný, hladký',{s:6.6})+SUB(162,36,'ostrý bod')+L(162,50,'nátěr',{s:5.4,f:'#006e98'})+
+ PRUH('hladkost a savost papíru')),
+pevnost:()=>S('0 0 220 118',SIP('aT','#c62828')+`<rect x="34" y="34" width="60" height="30" fill="#fff" stroke="#94a3b8"/>`+SIPKA(32,49,10,49,'aT','#c62828',2)+SIPKA(96,49,118,49,'aT','#c62828',2)+L(64,78,'pevnost v tahu',{s:6.6})+
+ `<path d="M140 64 L140 34 L190 34 L190 64Z" fill="#fff" stroke="#94a3b8"/><path d="M190 34 L178 46 L190 46" fill="#e2e8f0" stroke="#94a3b8"/><path d="M178 46 L190 34" stroke="#c62828" stroke-width="1.2"/>`+L(165,78,'pevnost v lomu',{s:6.6})+SUB(165,88,'opakované přeložení')+PRUH('pevnost papíru')),
+smer:()=>S('0 0 220 118',SIP('aS','#0369a1')+`<rect x="18" y="12" width="78" height="72" fill="#fff" stroke="#64748b"/>`+[...Array(12)].map((_,i)=>`<path d="M${24+i*6} 16 q${i%2?1.5:-1.5} 32 0 64" stroke="#cbd5e1" stroke-width=".7" fill="none"/>`).join('')+SIPKA(57,96,57,90,'aS','#0369a1')+
+ `<path d="M118 14 H160 V84 H118Z" fill="#fff" stroke="#64748b"/><path d="M160 14 V84" stroke="#1f8a4c" stroke-width="1.6"/><path d="M164 14 L206 14 L206 84 L164 84 L166 74 L163 64 L167 54 L163 44 L166 34 L163 24Z" fill="#fff" stroke="#64748b"/>`+L(139,94,'rovně',{s:6.4,f:'#1f8a4c'})+L(185,94,'zubatě',{s:6.4,f:'#c62828'})+L(57,8,'vlákna',{s:6.4,f:'#0369a1'})+
+ `<rect x="14" y="104" width="192" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,112,'směr vlákna a zkouška trháním',{s:7.2,f:'#334155'})),
+vlhkost:()=>S('0 0 220 118',`<path d="M16 50 q10 -8 20 0 t20 0 t20 0 t20 0 V80 q-10 -8 -20 0 t-20 0 t-20 0 t-20 0Z" fill="#fff" stroke="#94a3b8"/>`+[[30,24],[54,18],[78,26]].map(([a,b])=>`<path d="M${a} ${b} q4 6 0 9 q-4 -3 0 -9z" fill="#38bdf8"/>`).join('')+L(56,94,'vlhkem se vlní',{s:6.6})+
+ `<rect x="120" y="70" width="70" height="8" fill="#a16207"/>`+[0,1,2,3].map(i=>`<rect x="124" y="${62-i*7}" width="62" height="7" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`).join('')+`<rect x="196" y="26" width="6" height="40" rx="3" fill="#fff" stroke="#c62828"/><circle cx="199" cy="66" r="5" fill="#c62828"/><rect x="198" y="40" width="2" height="24" fill="#c62828"/>`+
+ L(155,26,'~20 °C · ~50 %',{s:6.6,f:'#c62828',k:1})+L(155,92,'skladování naležato',{s:6.6})+PRUH('vlhkost, rozměrová stálost, skladování')),
+
+/* --- K: dělení papíru --- */
+rucni:()=>S('0 0 220 118',`<rect x="14" y="20" width="80" height="58" rx="2" fill="#a16207"/><rect x="19" y="25" width="70" height="48" fill="#e0f2fe"/>`+[...Array(14)].map((_,i)=>`<path d="M${19+i*5} 25 V73" stroke="#bae6fd" stroke-width=".5"/>`).join('')+`<path d="M24 30 q6 -2 12 0 t12 1 t12 -1 t12 1 t10 0 v36 q-6 2 -12 0 t-12 -1 t-12 1 t-12 -1 t-10 1Z" fill="#fdf6e3" stroke="#d6c7a1" stroke-width=".6"/>`+
+ `<circle cx="168" cy="50" r="28" fill="#fff" stroke="#94a3b8"/>`+[22,16,10].map(r=>`<circle cx="168" cy="50" r="${r}" fill="none" stroke="#e2e8f0"/>`).join('')+`<circle cx="168" cy="50" r="5" fill="#64748b"/><path d="M168 78 H112" stroke="#94a3b8" stroke-width="5"/>`+
+ L(54,90,'ruční – jednotlivé archy',{s:6.4})+L(162,90,'strojní – role',{s:6.4})+PRUH('dělení podle výroby: ruční × strojní')),
+vlaknina:()=>S('0 0 220 118',[['#f1e3b5','dřevitý','dřevovina'],['#ffffff','bezdřevý','buničina'],['#e5e7eb','recyklovaný','sběrový papír']].map(([c,t,s],i)=>{const x=14+i*68;let r='';for(let k=0;k<6;k++)r+=`<rect x="${x}" y="${62-k*6}" width="56" height="6" fill="${c}" stroke="#94a3b8" stroke-width=".5"/>`;
+ if(i===2)r+=[0,1,2].map(k=>{const a=k*2.09;return `<path d="M${x+28+9*Math.cos(a)} ${32+9*Math.sin(a)} A9 9 0 0 1 ${x+28+9*Math.cos(a+1.6)} ${32+9*Math.sin(a+1.6)}" stroke="#1f8a4c" stroke-width="2" fill="none"/>`;}).join('');
+ return r+L(x+28,80,t,{s:7})+SUB(x+28,90,s);}).join('')+PRUH('podle vlákninového složení')),
+hmotnost:()=>S('0 0 220 118',[['papír','do 150 g/m²',1.2,'#fff'],['karton','150–450 g/m²',4,'#fdf6e3'],['lepenka','250–4 500 g/m²',10,'#d6c7a1']].map(([t,g,h,c],i)=>{const x=12+i*70,y=56-h;let r=`<path d="M${x} ${y} L${x+14} ${y-14} L${x+64} ${y-14} L${x+50} ${y}Z" fill="${c}" stroke="#94a3b8" stroke-width=".6"/><rect x="${x}" y="${y}" width="50" height="${h}" fill="${i===2?'#b8a07a':'#e7e5e4'}" stroke="#94a3b8" stroke-width=".6"/><path d="M${x+50} ${y} L${x+64} ${y-14} L${x+64} ${y-14+h} L${x+50} ${y+h}Z" fill="#d6d3d1" stroke="#94a3b8" stroke-width=".6"/>`;
+ if(i===2)r+=[1,2,3].map(k=>`<path d="M${x} ${y+k*2.5} H${x+50}" stroke="#8b7355" stroke-width=".4"/>`).join('');
+ return r+L(x+32,74,t,{s:7.6})+L(x+32,86,g,{s:6.2,f:'#a8005c',k:1});}).join('')+PRUH('podle plošné hmotnosti: papír – karton – lepenka')),
+povrch:()=>S('0 0 220 118',`<rect x="14" y="40" width="88" height="22" fill="#fff" stroke="#a8a29e" stroke-width=".6"/><rect x="14" y="34" width="88" height="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width=".5"/><rect x="14" y="62" width="88" height="6" fill="#e0f2fe" stroke="#7dd3fc" stroke-width=".5"/>`+
+ `<rect x="118" y="40" width="88" height="22" fill="#fff" stroke="#a8a29e" stroke-width=".6"/>`+[...Array(10)].map((_,i)=>`<path d="M${122+i*8} ${42+(i%3)*5} q4 4 8 0" stroke="#d6c7a1" stroke-width=".8" fill="none"/>`).join('')+
+ L(58,26,'natíraný',{s:7})+SUB(58,82,'nátěr = hladký povrch')+L(162,26,'nenatíraný',{s:7})+SUB(162,82,'vlákna na povrchu')+PRUH('podle povrchové úpravy'))
+};
+
+
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+const MAP=[
+{k:"c",side:"left",n:"C",t:"Osobní tiskoviny",link:"#osobni",items:[
+ ["Mezi akcidencemi","Akcidence = příležitostné tiskoviny malého rozsahu. 5 skupin: osobní, společenské, hospodářsko-administrativní, propagační, speciální."],
+ ["Vyjmenuj","Vizitka, svatební oznámení, PF (novoročenka), parte, ex libris; dále oznámení o narození a přání."],
+ ["Osobní, nebo jiná?","Firemní vizitka = hospodářsko-administrativní. Diplom a pozvánka na koncert = společenské. Firemní PF může být i propagační."],
+ ["Specifika výroby","Vše podle příležitosti: vkusná grafika, kvalitní papír, zušlechtění (ražba, výsek, lak). Malý náklad – digitální tisk."],
+ ["Formáty","A6, A5, DL (99 × 210), čtverec; obálky C6, C5, DL. List × dvoulist × skládačka."]]},
+{k:"m",side:"left",n:"M",t:"Pracovní postup",link:"#postup",items:[
+ ["Příjem a kontrola dat","Texty, jména, datum, čas, místo, náklad, termín. Zkontrolovat jména a datum!"],
+ ["Nastavení stránky","Dvoulist A6 (rozložený 210 × 148 mm), spadávka 3 mm, ořezové značky, lom, karton 300 g/m²."],
+ ["Příprava sazby","Jména psacím písmem, ostatní antikvou. Kompozice na středovou osu, jména v optickém středu."],
+ ["Úprava grafiky","Ornamenty vektorově, fotky 300 ppi v CMYK, vrstva pro ražbu."],
+ ["Tiskové PDF","PDF/X, preflight: písma, barvy, rozlišení, spadávka."],
+ ["Schválení","Náhled, korektura jmen a data, imprimatur."],
+ ["Tisk","Malý náklad → digitální tisk, víc kusů na arch, personalizace."],
+ ["Zušlechtění a dokončení","Horká ražba fólií, slepotisk, výsek → řez, bigování, skládání, obálka."]]},
+{k:"y",side:"right",n:"Y",t:"Vlastnosti papíru",link:"#vlastnosti",items:[
+ ["Plošná hmotnost","Gramáž = hmotnost 1 m² v g/m². Kancelář 80 g/m², vizitka 300 g/m². A0 = 1 m²."],
+ ["Tloušťka a objem","µm, mm. Stejná gramáž, různá tloušťka: objemný × hlazený papír."],
+ ["Bělost a opacita","Bělost = jak je papír bílý. Opacita = neprůsvitnost – tisk z druhé strany neprosvítá."],
+ ["Hladkost a savost","Hladký (kalandr, nátěr) = ostrý tisk, jemný rastr. Savý papír barvu rozpije. Klížení savost snižuje."],
+ ["Pevnost, směr vlákna","Pevnost v tahu, v lomu, tuhost. Směr vlákna = ve směru pohybu síta; u oznámení rovnoběžně s lomem."],
+ ["Vlhkost, skladování","Vlhkem se vlní a mění rozměr. Skladovat v suchu, naležato, ~20 °C, ~50 % vlhkosti."]]},
+{k:"k",side:"right",n:"K",t:"Dělení papíru",link:"#deleni",items:[
+ ["Podle výroby","Ruční (síto v rámu, archy, bez směru vlákna, drahý) × strojní (papírenský stroj, role, levný)."],
+ ["Podle vlákniny","Dřevitý (dřevovina, žloutne) · bezdřevý (buničina, bílý, pevný) · recyklovaný (sběrový papír)."],
+ ["Podle hmotnosti","Papír do 150 g/m² · karton 150–450 g/m² · lepenka 250–4 500 g/m²."],
+ ["Podle povrchu","Natíraný (hladký, křídový) × nenatíraný; SC = superkalandrovaný."],
+ ["Papír pro osobní tiskoviny","Vizitka a oznámení – karton 250–350 g/m², často strukturovaný nebo ruční papír."]]}
+];
+const MM_CENTER='<div class="n">Otázka č. 25</div><div class="t">Osobní tiskovina na dobrém papíře</div><div class="s">C → M → Y → K<br>mluv v pořadí barev</div>';
+const MM_T={"c":["@#o1","@#o2","@#o2g","@#o3","@#o4"],"m":["@#p1","@#p2","@#p3","@#p4","@#p5","@#p6","@#p7","@#p8"],"y":["@#v2","@#v3","@#v4","@#v5","@#v6","@#v7"],"k":["@#d1","@#d2","@#d3","@#d4","@#d5"]};
+
+/* ---------- KVÍZ ---------- */
+const QUIZ=[
+["Do které skupiny tiskovin patří osobní tiskoviny?", ["k periodickým tiskovinám","k merkantilním tiskovinám","k akcidenčním tiskovinám","k neperiodickým publikacím"],2,"Osobní tiskoviny jsou první skupina akcidenčních (příležitostných) tiskovin."],
+["Co jsou akcidenční tiskoviny?", ["příležitostné tiskoviny malého rozsahu","pravidelně vycházející noviny a časopisy","knihy svázané v tuhých lepenkových deskách","obaly, krabičky a skládačky z kartonu"],0,"Akcidence = příležitostné tiskoviny malého rozsahu pro styk lidí a firem."],
+["Která tiskovina je osobní?", ["faktura","divadelní program","plakát na koncert","svatební oznámení"],3,"Svatební oznámení oznamuje událost ze soukromého života – je to osobní tiskovina."],
+["Kam patří firemní vizitka?", ["mezi osobní tiskoviny","mezi hospodářsko-administrativní","mezi speciální tiskoviny a ceniny","mezi periodické tiskoviny"],1,"Firemní vizitka slouží provozu firmy – hospodářsko-administrativní tiskovina. Osobní vizitka je osobní."],
+["Kam patří diplom a vysvědčení?", ["mezi společenské tiskoviny","mezi osobní tiskoviny","mezi propagační tiskoviny","mezi merkantilní tiskoviny"],0,"Diplom a vysvědčení jsou společenské tiskoviny."],
+["Co znamená zkratka PF?", ["pro firmu – firemní přání do nového roku","papírový formát pro přání","pour féliciter – pro blahopřání","první fotografie v novém roce"],2,"PF = francouzsky pour féliciter, pro blahopřání. Novoročenka."],
+["Co je parte?", ["přání k narozeninám a ke svátku","smuteční (úmrtní) oznámení","pozvánka na ples nebo na koncert","knižní značka majitele knihy"],1,"Parte oznamuje úmrtí a poslední rozloučení."],
+["Proč se parte tiskne digitálně?", ["kvůli zlaté ražbě","kvůli velkému nákladu tisíců kusů","kvůli tisku na silnou lepenku","musí být hotové za 1–2 dny"],3,"Parte se dělá velmi rychle a v malém nákladu – digitální tisk je nejrychlejší."],
+["Co je ex libris?", ["knižní značka majitele knihy","obálka knihy z kartonu","seznam literatury na konci knihy","tiráž s údaji o vydání knihy"],0,"Ex libris (latinsky „z knih“) je lístek se jménem majitele vlepený do knihy."],
+["Kam se ex libris vlepuje?", ["na hřbet knihy","na přední předsádku knihy","na přebal knihy zvenku","na poslední stránku textu"],1,"Ex libris se vlepuje na přední předsádku (přídeští)."],
+["Co obsahuje svatební oznámení?", ["ceny výrobků a kontakt na firmu","jízdní řád a mapu s trasou","seznam všech hostů a jejich adresy","jména, datum, čas a místo"],3,"Jména snoubenců, datum, čas a místo obřadu, často jména rodičů."],
+["Co je hlavní pravidlo výroby osobních tiskovin?", ["vždy co nejlevnější papír","vždy jen černobílý tisk na papír","vše se přizpůsobí příležitosti","vždy formát A4 a kancelářský papír"],2,"Grafika, papír i zušlechtění se přizpůsobí příležitosti."],
+["Které tři věci jsou u osobních tiskovin nejdůležitější?", ["náklad, cena a rychlost tisku","grafika, papír, zušlechtění","RIP, CtP a archová montáž","obálka, poštovní známka, adresa"],1,"Grafická úprava, kvalita a typ papíru, zušlechťování."],
+["Jaký formát má DL?", ["99 × 210 mm","105 × 148 mm","148 × 210 mm","90 × 50 mm"],0,"DL = 99 × 210 mm, třetina A4."],
+["Do jaké obálky se vejde složené oznámení A6?", ["do obálky C4","do obálky B4","do obálky C6","do obálky DL s okénkem"],2,"A6 se vkládá do obálky C6 (114 × 162 mm)."],
+["Co je dvoulist?", ["list bez lomu","brožura sešitá drátem","list s pěti lomy","list s jedním lomem"],3,"Dvoulist má jeden lom – typicky svatební oznámení a přání."],
+["Jak velká spadávka se přidává?", ["10 mm","0,3 mm","3 mm","30 mm"],2,"Spadávka je 3 mm (3–5 mm) na každé straně."],
+["Jaké písmo se hodí na jména snoubenců?", ["psací (kaligrafické) písmo","strojové neproporcionální písmo","úzké písmo z novinových titulků","písmo čárového kódu"],0,"Psací a kaligrafické písmo působí slavnostně – u malého množství textu se smí použít."],
+["Jakou kompozici má svatební oznámení nejčastěji?", ["do bloku jako noviny","na pravý praporek","ve čtyřech sloupcích","na středovou osu"],3,"Slavnostní tiskoviny se sázejí na středovou osu."],
+["Kam se umisťuje hlavní text (jména)?", ["přesně do geometrického středu","do optického středu","do pravého dolního rohu","do spadávky u okraje"],1,"Optický střed leží nad geometrickým středem – asi ve třetině výšky od horního okraje."],
+["V jakém rozlišení má být fotografie pro tisk?", ["300 ppi","72 ppi","30 ppi","1 200 ppi"],0,"Fotografie pro tisk má 300 ppi ve velikosti tisku."],
+["Jak se připraví podklad pro ražbu?", ["jako fotografie ve formátu JPG","jako text poslaný v e-mailu","jako vektor ve zvláštní vrstvě","jako ručně kreslený náčrt tužkou"],2,"Ražba = vektor v samostatné vrstvě (přímá barva 100 %)."],
+["Kdo schvaluje náhled oznámení?", ["tiskař u tiskového stroje","zákazník","pracovník pošty","dodavatel papíru"],1,"Schválení (imprimatur) dává zákazník – snoubenci."],
+["Jakou technikou se tiskne malý náklad oznámení?", ["rotačním hlubotiskem","kotoučovým flexotiskem","kotoučovým ofsetem","digitálním tiskem"],3,"Malý náklad – digitální tisk bez tiskové formy."],
+["Co umí digitální tisk navíc?", ["personalizaci jmen","tisk úplně bez barvy a toneru","tisk z vápencového kamene","ražbu fólií bez razidla"],0,"Variabilní data: na každé oznámení jiné jméno hosta."],
+["Co je horká ražba fólií?", ["tisk přes síto napnuté v rámu","přenos fólie vyhřátým razidlem","lepení potištěného papíru na karton","vyříznutí tvaru ocelovým nožem"],1,"Vyhřáté razidlo přenese zlatou nebo stříbrnou fólii na papír."],
+["Co je slepotisk?", ["tisk černou barvou","Braillovo písmo","tisk bez formy","reliéf bez barvy"],3,"Slepotisk = vystouplý nebo vtlačený reliéf bez barvy."],
+["Proč se karton biguje?", ["aby byl lesklejší a hladší","aby byl lehčí a levnější","aby v lomu nepraskl","aby lépe sál tiskovou barvu"],2,"Rýha v místě lomu – karton se ohne čistě a nepraská."],
+["Co je plošná hmotnost papíru?", ["tloušťka jednoho listu v milimetrech","hmotnost 1 m² papíru v gramech","hmotnost celého balíku papíru","počet listů v jednom balíku"],1,"Gramáž = hmotnost 1 m² v g/m²."],
+["Jakou gramáž má běžný kancelářský papír?", ["80 g/m²","300 g/m²","15 g/m²","1 000 g/m²"],0,"Kancelářský papír má 80 g/m²."],
+["Jakou plochu má arch A0?", ["0,5 m²","2 m²","1 m²","0,1 m²"],2,"A0 = 1 m², proto A0 papíru 80 g/m² váží 80 g."],
+["Co je opacita?", ["lesk natíraného papíru","pevnost papíru v tahu","vlhkost uloženého papíru","neprůsvitnost papíru"],3,"Opacita = neprůsvitnost – tisk z druhé strany neprosvítá."],
+["Co snižuje savost papíru?", ["rozvláknění","bělení","klížení","recyklace"],2,"Klížidla zvyšují odolnost proti vodě a snižují savost."],
+["Na jakém papíře může být rastr nejjemnější?", ["na křídovém papíře","na savém novinovém papíře","na šedém recyklovaném papíře","na hrubé vícevrstvé lepence"],0,"Čím hladší papír, tím jemnější rastr – křídový až 175 lpi."],
+["Kde vzniká směr vlákna?", ["při tisku na archovém stroji","při řezání na stohové řezačce","při ručním čerpání papíroviny","ve směru pohybu síta"],3,"Vlákna se uloží ve směru pohybu síta papírenského stroje."],
+["Jak má vést směr vlákna u svatebního oznámení?", ["kolmo na lom","rovnoběžně s lomem","šikmo pod úhlem 45°","na směru vlákna vůbec nezáleží"],1,"Rovnoběžně s lomem – karton se lépe ohne a nepraská."],
+["Jak se papír skladuje?", ["naležato, v suchu, kolem 20 °C","na přímém slunci a ve vlhkém sklepě","nastojato venku pod střechou u zdi","rozbalený na podlaze u topení"],0,"V obalu, naležato, v suchu, kolem 20 °C a 50 % vlhkosti."],
+["Jak se papír dělí podle výroby?", ["na lesklý a matný","na bílý a barevný","na ruční a strojní","na formáty řady A a B"],2,"Podle výroby: ruční × strojní."],
+["Čím se vyznačuje ruční papír?", ["vyrábí se do dlouhých rolí","archy s nerovným okrajem","je levný a vždy úplně stejný","má vždy výrazný směr vlákna"],1,"Ruční papír – archy nabírané na síto, nerovný okraj, bez výrazného směru vlákna, drahý."],
+["Kde se dodnes vyrábí ruční papír?", ["v Mohuči v Německu","v Hostinném u Trutnova","ve Štrasburku ve Francii","ve Velkých Losinách"],3,"Ruční papírna ve Velkých Losinách."],
+["Z čeho je bezdřevý papír?", ["z buničiny","z dřevoviny","ze sběrového papíru","z lepenky"],0,"Bezdřevý papír je z buničiny – bílý, pevný, nežloutne."],
+["Který papír na světle žloutne?", ["bezdřevý","dřevitý","natíraný bezdřevý","ruční hadrový"],1,"Dřevitý papír obsahuje lignin, proto žloutne."],
+["Do jaké gramáže je materiál papír?", ["do 50 g/m²","do 450 g/m²","do 1 000 g/m²","do 150 g/m²"],3,"Papír do 150 g/m²."],
+["Jakou plošnou hmotnost má karton?", ["do 150 g/m²","500–5 000 g/m²","150–450 g/m²","50–100 g/m²"],2,"Karton 150–450 g/m²."],
+["Jakou plošnou hmotnost má lepenka?", ["do 150 g/m²","250–4 500 g/m²","150–200 g/m²","jen přesně 80 g/m²"],1,"Lepenka 250–4 500 g/m²."],
+["Na jaký materiál se tiskne vizitka?", ["na karton kolem 300 g/m²","na tenký novinový papír","na lepenku 3 000 g/m²","na průsvitný hedvábný papír"],0,"Vizitka – karton kolem 300 g/m²."],
+["Z čeho jsou knižní desky?", ["z kancelářského papíru","z novinového papíru","z lepenky","z pauzovacího papíru"],2,"Knižní desky jsou z lepenky."],
+["Co je SC papír?", ["natíraný bezdřevý papír","ruční papír z hadrů","recyklovaná vlnitá lepenka","superkalandrovaný dřevitý"],3,"SC = nenatíraný dřevitý superkalandrovaný (velmi hlazený) papír."]
+];
+
+/* ---------- TEST PSANÍM ---------- */
+const WT=[
+{q:'Co jsou osobní tiskoviny? Vyjmenuj je a řekni, k čemu slouží. <span class="pill">ústní · Dělení akcidencí 5 b v písemce</span>',h:'Tip: akcidenční tiskoviny, soukromý život; vizitka, svatební oznámení, PF, parte, ex libris, oznámení o narození.',
+ p:[["akcidenční tiskoviny",["akcidenc|prilezitost"],1,"Osobní tiskoviny jsou skupina akcidenčních (příležitostných) tiskovin."],
+    ["soukromý život, jednotlivec",["soukrom|osobn.{0,20}zivot|rodin|pratel|jednotliv"],1,"Slouží jednotlivci k oznámení událostí ze soukromého života."],
+    ["vizitka",["vizit"],1,"Vizitka (osobní)."],
+    ["svatební oznámení",["svateb"],1,"Svatební oznámení."],
+    ["PF – novoročenka",["\\bpf\\b|novoroc|feliciter"],1,"PF – novoročenka."],
+    ["parte",["parte|smutec|umrt"],1,"Parte – smuteční oznámení."],
+    ["ex libris",["ex ?libris|knizni znack"],1,"Ex libris – knižní značka."],
+    ["oznámení o narození, přání",["narozen|prani|blahoprani"],0,"Dále oznámení o narození a přání."]],
+ e:[["(faktur|dodaci|jidelni|divadel|plakat|letak|kalendar)","Faktura, jídelní lístek, divadelní program, plakát nebo kalendář nejsou osobní tiskoviny – patří do jiných skupin akcidencí."],["periodick","Osobní tiskoviny nejsou periodické – patří mezi akcidence."]],
+ m:"Osobní tiskoviny jsou první skupina akcidenčních tiskovin – příležitostných tiskovin malého rozsahu. Slouží jednotlivci k oznámení událostí ze soukromého života rodině a přátelům. Patří sem vizitky, svatební oznámení, PF (novoročenky, z francouzského pour féliciter), parte neboli smuteční oznámení a ex libris – knižní značka majitele knihy. Dále oznámení o narození, přání a pozvánky na rodinné oslavy. Firemní vizitka patří mezi hospodářsko-administrativní tiskoviny."},
+{q:'Jaká jsou specifika výroby osobních a společenských tiskovin? <span class="pill">ústní · 3 body v písemce</span>',h:'Tip: přizpůsobit obsahu a druhu tiskoviny; grafická úprava, kvalita a typ papíru, zušlechťování; malý náklad.',
+ p:[["přizpůsobit obsahu a druhu tiskoviny",["prizpusob|podle prilezitost|odpovid|druh"],1,"Návrh, materiál a postup se přizpůsobí obsahu a druhu tiskoviny."],
+    ["grafická úprava",["grafick|navrh|vzhled|vkusn"],1,"Velký význam má grafická úprava."],
+    ["kvalita a typ papíru",["papir|material|karton"],1,"Kvalita a typ potiskovaného materiálu."],
+    ["zušlechťování",["zuslecht|razb|lak|vysek|zlac"],1,"Použité zušlechťování – ražba, lak, výsek."],
+    ["malý náklad, digitální tisk",["nakla|digital"],0,"Malý náklad – nejčastěji digitální tisk."]],
+ e:[["(velk|obrovsk)\\w* naklad","Osobní tiskoviny mají malý náklad (desítky až stovky kusů)."]],
+ m:"Grafický návrh, použité materiály a technologický postup výroby je nutné přizpůsobit obsahu a druhu tiskoviny – svatební oznámení vypadá jinak než parte nebo faktura. Velký význam má vkusná grafická úprava, kvalita a typ potiskovaného materiálu (často speciální, tužší, barevné nebo strukturované papíry) a použité zušlechťování – ražba, zlacení, výsek nebo lakování. Náklad je malý, proto se osobní tiskoviny tisknou hlavně digitálně."},
+{q:'Popiš pracovní postup tvorby jedné osobní tiskoviny (např. svatebního oznámení). <span class="pill">ústní</span>',h:'Tip: příjem a kontrola dat, nastavení stránky, spadávka, sazba, písmo, grafika, tiskové PDF, schválení, digitální tisk, ražba, řez, bigování, obálka.',
+ p:[["příjem a kontrola dat",["prijem|zadan|text|kontrol"],1,"Převzít a zkontrolovat texty – jména, datum, místo."],
+    ["formát, nastavení stránky",["format|strank|dvoulist|a6|a5"],1,"Nastavit formát dokumentu, např. dvoulist A6."],
+    ["spadávka",["spadav"],1,"Spadávka 3 mm a ořezové značky."],
+    ["sazba – písmo a kompozice",["sazb|pism|osu|stred"],1,"Sazba: psací písmo, kompozice na středovou osu."],
+    ["úprava grafiky",["grafik|ornament|fotk|obraz|vektor"],0,"Ornamenty vektorově, fotky 300 ppi."],
+    ["tiskové PDF a kontrola",["pdf|preflight"],1,"Tiskové PDF a jeho kontrola."],
+    ["schválení zákazníkem",["schval|nahled|korektur|imprimatur"],1,"Zákazník schválí náhled."],
+    ["tisk (digitální)",["tisk"],1,"Malý náklad – digitální tisk."],
+    ["zušlechtění a dokončení",["razb|vysek|zuslecht|rez|rizn|orez|bigov|sklad|obalk"],1,"Ražba, řez, bigování, skládání, obálka."]],
+ e:[["hlubotisk|flexotisk","Malý náklad oznámení se tiskne digitálně (větší ofsetem), ne hlubotiskem ani flexotiskem."],["spadav\\w* ?(30|10) ?mm","Spadávka je 3 mm."]],
+ m:"Nejdřív převezmu od zákazníka zadání a texty – jména, datum, čas a místo – a zkontroluji je. Domluvíme náklad, termín, formát, papír a zušlechtění. Pak nastavím stránku dokumentu: dvoulist A6, rozložený 210 × 148 mm, se spadávkou 3 mm, ořezovými značkami a vyznačeným lomem. Ve třetí fázi připravím sazbu: jména psacím písmem, ostatní text čitelnou antikvou, kompozice na středovou osu, jména v optickém středu. Upravím grafiku – ornamenty vektorově, fotografie v rozlišení 300 ppi a vrstvu pro ražbu. Vytvořím tiskové PDF a zkontroluji ho (preflight). Zákazník schválí náhled. Malý náklad se tiskne digitálně, víc kusů na jeden arch. Nakonec se oznámení zušlechtí horkou ražbou fólií, ořežou, bigují, složí a vloží do obálek."},
+{q:'Popiš přípravu sazby akcidenční tiskoviny: zdůvodni volbu písma a popiš kompozici. <span class="pill">ústní · 6 bodů v písemce</span>',h:'Tip: grafika nesmí zastínit sdělení; psaná, kaligrafická, lomená písma; středová a mimostředná osa; praporek, blok, na střed; optický střed; skládání a lak.',
+ p:[["grafika nesmí zastínit sdělení / čitelnost",["citel|zastin|sdeleni|srozumit"],1,"Grafický záměr nesmí zastínit sdělení – text musí být čitelný."],
+    ["málo textu → ozdobná písma",["malo textu|textu malo|mensi mnozstvi|kratk"],0,"Kvůli malému množství textu se smí použít i ozdobná písma."],
+    ["psaná, kaligrafická, lomená písma",["psan|psac|kaligraf|lomen|ozdob"],1,"Lze použít písma volně psaná, kaligrafická, lomená, s výraznými serify."],
+    ["středová nebo mimostředná osa",["osu|osa|symetr|asymetr|mimostred"],1,"Kompozice na střední nebo mimostřední osu."],
+    ["zarovnání: praporek, blok, na střed",["praporek|blok|na stred"],1,"Řádkování na levý nebo pravý praporek, do bloku, na střed."],
+    ["optický střed",["opticky|optick"],1,"Název se umisťuje do optického středu."],
+    ["myslet na dokončení (skládání, lak)",["sklad|lak|dokonc|lom"],0,"Je třeba myslet na dokončující zpracování – skládání, parciální lakování."]],
+ e:[["opticky stred.{0,40}(niz|pod)","Optický střed leží nad geometrickým středem – asi ve třetině výšky od horního okraje."]],
+ m:"Akcidenční sazba vyžaduje velký podíl grafické a výtvarné práce, grafický záměr ale nesmí zastínit vlastní sdělení – text musí zůstat čitelný. Protože je textu málo, lze použít i písma nevhodná pro knihy: volně psaná, kaligrafická, lomená nebo písma s výraznými serify. Při návrhu kompozice beru ohled na druh tiskoviny, množství textu a grafiky, formát a barevnost. Mohu použít kompozici na středovou osu (slavnostní, např. svatební oznámení) nebo mimostřednou (moderní). Text zarovnám na levý nebo pravý praporek, do bloku nebo na střed, zvolím vhodnou kombinaci písem a vyznačování. Název umístím do optického středu. Myslím i na dokončující zpracování – skládání nebo parciální lakování."},
+{q:'Jaké vlastnosti má papír? Vysvětli alespoň pět. <span class="pill">ústní</span>',h:'Tip: plošná hmotnost (g/m²), tloušťka, objem, bělost, opacita, hladkost, savost, pevnost, směr vlákna, vlhkost.',
+ p:[["plošná hmotnost – g/m²",["plosn|gramaz|g/m|hmotnost"],1,"Plošná hmotnost = hmotnost 1 m² v g/m²."],
+    ["tloušťka, objem",["tlou|objem"],1,"Tloušťka (µm, mm) a objem papíru."],
+    ["bělost",["belost|bil"],0,"Bělost – jak je papír bílý."],
+    ["opacita – neprůsvitnost",["opacit|nepruhled|nepruhl|nepruvit|prosvit|prusvit"],1,"Opacita = neprůsvitnost."],
+    ["hladkost",["hladk|hlaz"],1,"Hladkost povrchu."],
+    ["savost",["savost|savy|nasak"],0,"Savost – jak papír pije barvu."],
+    ["pevnost",["pevnost|pevn"],1,"Pevnost v tahu a v lomu."],
+    ["směr vlákna",["smer vlak|vlakn"],1,"Směr vlákna – ve směru pohybu síta."],
+    ["vlhkost",["vlhk"],0,"Vlhkost – papír se vlní, mění rozměr."]],
+ e:[["opacit\\w* (je |= ?)?(lesk|hladk|pevn)","Opacita je neprůsvitnost papíru."],["plosn\\w* hmotnost\\w* (je |= ?)?(tloustk|hmotnost balik)","Plošná hmotnost je hmotnost 1 m² papíru v gramech, ne tloušťka."]],
+ m:"Nejdůležitější vlastností je plošná hmotnost (gramáž) – hmotnost 1 m² papíru v gramech, jednotka g/m²; kancelářský papír má 80 g/m². Dále tloušťka (v µm nebo mm) a objem – papíry se stejnou gramáží mohou být různě tlusté. Bělost určuje, jak je papír bílý. Opacita je neprůsvitnost – tisk z druhé strany neprosvítá. Hladkost povrchu ovlivňuje ostrost tisku a jemnost rastru, savost říká, jak rychle papír pije barvu. Pevnost v tahu a v lomu a tuhost říkají, kolik papír vydrží. Směr vlákna vzniká na papírenském stroji ve směru pohybu síta. Papír také přijímá vlhkost ze vzduchu – roztahuje se a vlní, proto se skladuje v suchu při teplotě kolem 20 °C."},
+{q:'Rozděl papír podle výroby a podle vlákninového složení. <span class="pill">ústní · Vláknina 2 b v písemce</span>',h:'Tip: ruční – síto v rámu, archy, nerovný okraj, drahý; strojní – papírenský stroj, role; dřevitý – dřevovina, bezdřevý – buničina, recyklovaný.',
+ p:[["ruční papír",["rucn"],1,"Ruční papír – nabírání papíroviny na síto."],
+    ["síto v rámu, jednotlivé archy",["sit|arch|nabir|cerp"],0,"Archy se nabírají na síto v rámu."],
+    ["strojní papír – papírenský stroj",["strojn|papirensk"],1,"Strojní papír – papírenský stroj, role."],
+    ["dřevitý – dřevovina",["drevit|drevovin"],1,"Dřevitý papír z dřevoviny."],
+    ["bezdřevý – buničina",["bezdrev|bunicin"],1,"Bezdřevý papír z buničiny."],
+    ["recyklovaný – sběrový papír",["recykl|sber"],1,"Recyklovaný papír ze sběrového papíru."]],
+ e:[["bezdrev\\w*.{0,30}drevovin","Bezdřevý papír je z buničiny, dřevitý z dřevoviny."],["rucn\\w*.{0,40}(rol|levn)","Ruční papír vzniká po jednotlivých arších a je drahý. Do rolí se vyrábí strojní papír."]],
+ m:"Podle výroby dělíme papír na ruční a strojní. Ruční papír vzniká tak, že papírník nabere papírovinu z kádě na síto v rámu, arch vylisuje a usuší. Vznikají jednotlivé archy s nerovným okrajem, vlákna nemají výrazný směr a papír je drahý – svatební oznámení, ex libris, umělecké tisky. Strojní papír se vyrábí na papírenském stroji do rolí – je levný a rovnoměrný a tvoří skoro všechen papír. Podle vlákninového složení dělíme papír na dřevitý (z dřevoviny, žloutne, noviny), bezdřevý (z buničiny, bílý a pevný, knihy) a recyklovaný (ze sběrového papíru)."},
+{q:'Rozděl papír podle plošné hmotnosti, vlákninového složení a povrchové úpravy. <span class="pill">ústní · 6 bodů v písemce</span>',h:'Tip: papír do 150, karton 150–450, lepenka 250–4 500 g/m²; dřevité, bezdřevé, recyklované; natírané a nenatírané, SC.',
+ p:[["papír do 150 g/m²",["papir.{0,25}150|do 150"],1,"Papír do 150 g/m²."],
+    ["karton 150–450 g/m²",["karton.{0,25}450|450"],1,"Karton 150–450 g/m²."],
+    ["lepenka 250–4 500 g/m²",["lepenk.{0,30}(4 ?500|250)|4 ?500"],1,"Lepenka 250–4 500 g/m²."],
+    ["dřevité, bezdřevé, recyklované",["drevit|bezdrev|recykl"],1,"Podle vlákniny: dřevité, bezdřevé, recyklované."],
+    ["natírané",["natiran"],1,"Natírané bezdřevé a dřevité."],
+    ["nenatírané",["nenatiran"],1,"Nenatírané bezdřevé a dřevité."],
+    ["superkalandrované SC",["\\bsc\\b|superkaland"],0,"Nenatírané dřevité superkalandrované (SC)."]],
+ e:[["karton.{0,15}do 150","Do 150 g/m² je papír, karton má 150–450 g/m²."],["lepenk.{0,20}do 150","Lepenka má 250–4 500 g/m²."]],
+ m:"Podle plošné hmotnosti: papír do 150 g/m², karton 150–450 g/m², lepenka 250–4 500 g/m². Podle vlákninového složení: dřevité, bezdřevé a recyklované papíry. Podle povrchové úpravy: natírané bezdřevé, nenatírané bezdřevé, natírané dřevité, nenatírané dřevité a nenatírané dřevité superkalandrované (SC)."},
+{q:'Vysvětli pojem směr vlákna papíru. Jak se určuje a proč je důležitý? Uveď příklady. <span class="pill">ústní · 4 body v písemce</span>',h:'Tip: papírenský stroj, směr pohybu síta; trhání, ohyb, navlhčení; kniha – hřbet, tiskový stroj – osa válců, kalendář – svisle.',
+ p:[["směr uložení vláken",["ulozen|vlakn"],1,"Směr uložení vláken v papíru."],
+    ["na papírenském stroji ve směru pohybu síta",["sit|papirensk|stroj"],1,"Vzniká na papírenském stroji ve směru pohybu síta."],
+    ["určení – trhání, ohyb, navlhčení",["trh|ohyb|ohn|navlhc|nehet|nehty"],0,"Zkouška trháním, ohybem nebo navlhčením."],
+    ["kniha – rovnoběžně se hřbetem",["hrbet"],1,"U knihy rovnoběžně se hřbetem."],
+    ["tisk – rovnoběžně s osou válců",["osou valc|valc"],1,"V tiskovém stroji rovnoběžně s osou válců."],
+    ["kalendář – svisle",["kalendar|svisl"],1,"U nástěnného kalendáře svisle."]],
+ e:[["hrbet.{0,30}kolm|kolm.{0,30}hrbet","U knihy vede směr vlákna rovnoběžně se hřbetem, ne kolmo."],["(kolm|napric).{0,20}pohyb\\w* sit","Směr vlákna vede ve směru pohybu síta."]],
+ m:"Směr vlákna papíru je směr uložení vláken, který vzniká při výrobě na papírenském stroji ve směru pohybu síta. Určí se zkouškou: ve směru vlákna se papír trhá rovně a snáz ohne, navlhčený proužek se zkroutí do ruličky s osou ve směru vlákna. Při výrobě knih má vlákno vést rovnoběžně se hřbetem – složky se lépe skládají a kniha se nekroutí. V tiskovém stroji rovnoběžně s osou válců – papír se nevytahuje ve směru tisku. U nástěnných kalendářů svisle – listy se nekroutí. U přání a svatebních oznámení rovnoběžně s lomem."}
+];
+
+/* ---------- hry ---------- */
+const OS=[ /* 0 osobní, 1 společenská, 2 hospodářsko-administrativní, 3 propagační */
+["svatební oznámení",0,"Svatba je událost ze soukromého života."],
+["parte",0,"Smuteční oznámení posílá rodina – osobní tiskovina."],
+["divadelní program",1,"Kultura a veřejné akce = společenské tiskoviny."],
+["faktura",2,"Provoz firmy = hospodářsko-administrativní tiskovina."],
+["ex libris",0,"Knižní značka majitele knihy – osobní tiskovina."],
+["leták supermarketu",3,"Má získat zákazníka – propagační tiskovina."],
+["PF od kamarádky",0,"Osobní přání k novému roku."],
+["firemní vizitka",2,"Vizitka firmy slouží obchodní komunikaci."],
+["diplom ze soutěže",1,"Diplom vyjadřuje uznání – společenská tiskovina."],
+["oznámení o narození",0,"Narození dítěte je událost ze soukromého života."]
+];
+const VL=[ /* 0 plošná hmotnost, 1 opacita, 2 hladkost a savost, 3 směr vlákna */
+["Kolik váží 1 m² papíru.",0,"To je plošná hmotnost (gramáž) v g/m²."],
+["Text z druhé strany listu neprosvítá.",1,"Opacita = neprůsvitnost."],
+["Ve směru pohybu síta papírenského stroje.",3,"Směr vlákna."],
+["Na natíraném papíře je rastrový bod ostrý.",2,"Hladký, málo savý povrch."],
+["Vizitka má 300 g/m².",0,"Údaj v g/m² je plošná hmotnost."],
+["Papír se v jednom směru trhá rovně, v druhém zubatě.",3,"Zkouška trháním určí směr vlákna."],
+["Na novinovém papíře se barva trochu rozpije.",2,"Savý, nenatíraný papír."],
+["Přes tenký biblový papír skoro nevidíš text z druhé strany.",1,"Vysoká opacita i při nízké gramáži."]
+];
+const HM=[ /* 0 papír, 1 karton, 2 lepenka */
+["kancelářský papír 80 g/m²",0,"Do 150 g/m² = papír."],
+["vizitka 300 g/m²",1,"150–450 g/m² = karton."],
+["knižní desky 1 500 g/m²",2,"Nad 450 g/m² je už jen lepenka."],
+["novinový papír 45 g/m²",0,"Papír do 150 g/m²."],
+["obálka brožury 200 g/m²",1,"Karton."],
+["krabice 3 000 g/m²",2,"Lepenka 250–4 500 g/m²."],
+["leták 135 g/m²",0,"Stále papír – do 150 g/m²."],
+["svatební oznámení 270 g/m²",1,"Karton – v rozmezí 150–450 g/m²."]
+];
+const OG_P=["Příjem a kontrola dat (texty, jména, datum)","Nastavení stránky (dvoulist, spadávka, lom)","Příprava sazby (písmo, středová osa)","Úprava grafiky (vektor, 300 ppi, vrstva ražby)","Tiskové PDF a kontrola","Náhled a schválení zákazníkem","Digitální tisk na arch","Horká ražba fólií","Řez, bigování a skládání","Vložení do obálek"];
+
+/* ---------- krokovač postupu ---------- */
+const POSTUP=[
+["Příjem a kontrola dat","Snoubenci dodají texty – jména, datum, čas a místo obřadu. Domluví se náklad, termín, formát, papír a zušlechtění. Grafik zkontroluje pravopis jmen a datum.","zadani"],
+["Nastavení stránky dokumentu","Dvoulist A6 – rozložený 210 × 148 mm. Spadávka 3 mm, ořezové značky, vyznačený lom. Karton 300 g/m², směr vlákna rovnoběžně s lomem.","format"],
+["Příprava sazby","Jména psacím písmem, ostatní text čitelnou antikvou. Kompozice na středovou osu, jména v optickém středu.","sazba"],
+["Úprava grafiky","Ornamenty vektorově, fotografie 300 ppi v CMYK. Podklad pro ražbu jako vektor ve zvláštní vrstvě.","grafika"],
+["Tiskové PDF a kontrola dat","Export do PDF/X se spadávkou a značkami. Preflight: písma, barvy, rozlišení, spadávka.","pdf"],
+["Náhled a schválení zákazníkem","Zákazník zkontroluje jména, datum a místo a podepíše schválení (imprimatur).","schvaleni"],
+["Tisk","Malý náklad – digitální tisk. Víc oznámení na jednom archu, případně personalizace jmen hostů.","tisk"],
+["Zušlechtění a dokončení","Horká ražba zlatou fólií, pak řez na formát, bigování, skládání a vložení do obálek.","razba"]
+];
+
+/* ---------- gramáž ---------- */
+const GM=[[30,'hedvábný papír, balicí papír'],[45,'novinový papír'],[60,'papír pro časopisy (LWC)'],[80,'kancelářský papír'],[100,'dopisní papír, obálky'],[120,'obálky, ex libris, plakáty'],[140,'letáky, plakáty'],[170,'silnější letáky, obálky brožur'],[200,'obálka brožury nebo časopisu V2'],[250,'PF, přání, pohlednice'],[300,'vizitka, svatební oznámení'],[350,'luxusní vizitka, krabičky (skládačky)'],[400,'krabičky, obaly'],[450,'obaly, tuhé krabičky'],[600,'tenká lepenka – obaly, podložky'],[800,'listy leporela'],[1000,'lepenka na krabice'],[1500,'knižní desky'],[2500,'silné knižní desky'],[4500,'nejsilnější lepenka – desky velkých knih, obaly']];
+
+window.MM_T25=MM_T;
+let lastBranch=null;
+(function buildMap(){
+  const root=document.getElementById('mindmap');
+  const center=document.createElement('div');
+  center.className='mm-center';
+  center.innerHTML=MM_CENTER;
+  const pos={c:[1,1],m:[1,2],y:[3,1],k:[3,2]};
+  [MAP[0],center,MAP[2],MAP[1],MAP[3]].forEach(b=>{
+    if(b===center){root.appendChild(center);return;}
+    const el=document.createElement('div');
+    el.className='mm-branch '+b.k+' '+b.side;
+    el.dataset.k=b.k;el.id='mm-'+b.k;
+    let h='<h4><span class="num">'+b.n+'</span>'+b.t+'</h4><div class="chips">';
+    b.items.forEach((it,i)=>{h+='<button class="chip" aria-expanded="false" data-i="'+i+'">'+it[0]+'</button>';});
+    h+='</div><div class="hint" aria-live="polite"></div><a class="goto" href="'+b.link+'">→ podrobně v souhrnu</a>';
+    el.innerHTML=h;
+    const hint=el.querySelector('.hint');
+    el.querySelectorAll('.chip').forEach(ch=>{
+      ch.addEventListener('click',()=>{
+        const open=ch.getAttribute('aria-expanded')==='true';
+        el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+        if(open){hint.classList.remove('show');return;}
+        ch.setAttribute('aria-expanded','true');
+        const it=b.items[+ch.dataset.i];
+        hint.innerHTML='<b>'+it[0]+'</b>'+it[1];
+        hint.classList.add('show');lastBranch=el;
+      });
+    });
+    el.querySelector('.goto').addEventListener('click',()=>{lastBranch=el;});
+    el._b=b;
+    root.appendChild(el);
+  });
+  function reorder(){
+    const wide=window.matchMedia('(min-width:861px)').matches;
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const k=el.dataset.k;
+      el.style.gridColumn=wide?pos[k][0]:'';el.style.gridRow=wide?pos[k][1]:'';
+      el.style.order=wide?'':({c:1,m:2,y:3,k:4})[k];
+    });
+    center.style.order=wide?'':0;
+  }
+  reorder();window.addEventListener('resize',reorder);
+  document.getElementById('mmOpen').onclick=()=>{
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const b=el._b;const hint=el.querySelector('.hint');
+      hint.innerHTML=b.items.map(it=>'<b>'+it[0]+'</b>'+it[1]).join('<br style="margin-bottom:6px">');
+      hint.classList.add('show');
+      el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','true'));
+    });
+  };
+  document.getElementById('mmClose').onclick=()=>{
+    root.querySelectorAll('.hint').forEach(h=>h.classList.remove('show'));
+    root.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+  };
+})();
+
+
+/* ---------- ŠVP checklist ---------- */
+(function(){
+  const boxes=[...document.querySelectorAll('#svpList input')];
+  const out=document.getElementById('svpCount');
+  let st={};try{st=JSON.parse(store.get('t25-svp','{}'))}catch(e){}
+  function upd(){const n=boxes.filter(b=>b.checked).length;out.textContent='Umím: '+n+' / '+boxes.length+(n===boxes.length?' 🎉 Jsi připraven/a!':'');}
+  boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener('change',()=>{st[b.id]=b.checked;store.set('t25-svp',JSON.stringify(st));upd();});});
+  upd();
+})();
+
+
+/* ---------- KVÍZ ---------- */
+(function(){
+  const box=document.getElementById('quiz'),sc=document.getElementById('score');
+  document.getElementById('qCount').textContent=QUIZ.length;
+  let right=0,done=0;
+  function render(){
+    box.innerHTML='';right=0;done=0;sc.textContent='';
+    QUIZ.forEach((q,qi)=>{
+      const d=document.createElement('div');d.className='q';
+      d.innerHTML='<div class="qt">'+(qi+1)+'. '+q[0]+'</div><div class="opts">'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join('')+'</div><div class="fb"></div>';
+      d.querySelectorAll('.o').forEach(b=>b.addEventListener('click',()=>{
+        if(d.classList.contains('done'))return;
+        d.classList.add('done');done++;
+        const i=+b.dataset.i;
+        d.querySelectorAll('.o')[q[2]].classList.add('right');
+        if(i===q[2]){right++;d.querySelector('.fb').innerHTML='<b style="color:var(--ok)">Správně!</b> '+q[3];}
+        else{b.classList.add('wrong');d.querySelector('.fb').innerHTML='<b style="color:var(--bad)">Tentokrát ne.</b> '+q[3];}
+        if(done===QUIZ.length)sc.textContent='Výsledek: '+right+' / '+QUIZ.length+(right>=QUIZ.length*0.9?' · výborně, jsi připraven/a!':right>=QUIZ.length*0.7?' · dobrý výsledek, projdi si ještě otázky, ve kterých jsi chyboval/a.':' · vrať se k myšlenkové mapě a zkus to znovu.');
+      }));
+      box.appendChild(d);
+    });
+  }
+  render();document.getElementById('quizReset').onclick=render;
+})();
+
+
+/* ---------- plovoucí šipka zpět na mapu ---------- */
+(function(){
+  const fab=document.getElementById('fabMap'),mapa=document.getElementById('mapa');
+  function goBack(e){if(e)e.preventDefault();const t=lastBranch||mapa;t.scrollIntoView({behavior:'smooth',block:lastBranch?'center':'start'});}
+  fab.addEventListener('click',goBack);
+  document.querySelectorAll('[data-ret]').forEach(a=>a.addEventListener('click',goBack));
+  function upd(){fab.classList.toggle('show', mapa.getBoundingClientRect().bottom < 0);}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+
+
+/* ---------- TEST PSANÍM ---------- */
+(function(){
+  const root=document.getElementById('writeTest');
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ');
+  const test=(t,alts)=>alts.some(a=>a.split('&&').every(part=>{try{return new RegExp(part).test(t)}catch(e){return false}}));
+  WT.forEach((w,i)=>{
+    const d=document.createElement('div');d.className='wt';
+    d.innerHTML='<div class="qt">'+(i+1)+'. '+w.q+'</div><div class="qh">'+w.h+'</div>'+
+      '<textarea placeholder="Napiš odpověď vlastními slovy, jako bys psal/a test nebo mluvil/a u zkoušky…" aria-label="Odpověď na otázku '+(i+1)+'"></textarea>'+
+      '<div class="acts"><button class="btn pri" data-a="eval">Vyhodnotit</button><button class="btn" data-a="model">Ukázat vzorovou odpověď</button><button class="btn" data-a="clear">Smazat</button><span class="wc">0 slov</span></div>'+
+      '<div class="out"></div><div class="model"><b class="t">Vzorová odpověď</b>'+w.m+'</div>';
+    const ta=d.querySelector('textarea'),out=d.querySelector('.out'),model=d.querySelector('.model'),wc=d.querySelector('.wc');
+    const key='t25-wt-'+i;
+    ta.value=store.get(key,'');
+    const count=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=n+(n===1?' slovo':n>=2&&n<=4?' slova':' slov');return n;};
+    count();
+    ta.addEventListener('input',()=>{store.set(key,ta.value);count();});
+    d.querySelector('[data-a=eval]').onclick=()=>{
+      const n=count();
+      if(n<10){out.innerHTML='<div class="fbbox fb-miss"><h4>Napiš víc</h4>Na vyhodnocení je to zatím málo (počet slov: '+n+'). Napiš aspoň 3–4 věty.</div>';out.classList.add('show');return;}
+      const t=norm(ta.value);
+      const hit=[],miss=[];
+      w.p.forEach(p=>{(test(t,p[1])?hit:miss).push(p);});
+      const errs=w.e.filter(e=>{try{return new RegExp(e[0]).test(t)}catch(x){return false}});
+      const core=w.p.filter(p=>p[2]),coreHit=hit.filter(p=>p[2]).length;
+      const pct=Math.round(hit.length/w.p.length*100);
+      let v;
+      if(coreHit===core.length&&!errs.length) v='🎉 Výborně! Máš všechny hlavní body'+(miss.length?', přidej ještě bonusy níže.':' i všechny bonusy.');
+      else if(coreHit>=Math.ceil(core.length*0.6)) v='👍 Dobrý základ. Doplň chybějící body a odpověď bude na jedničku.';
+      else v='💪 Zatím chybí dost důležitých věcí. Projdi si souhrn a zkus to znovu.';
+      let h='<div class="verdict">'+v+'</div><div class="meter"><i style="width:'+pct+'%"></i></div><div class="small muted">Zmínil/a jsi '+hit.length+' z '+w.p.length+' bodů · hlavních '+coreHit+' z '+core.length+'</div>';
+      if(hit.length)h+='<div class="fbbox fb-ok"><h4>✔ Zmínil/a jsi</h4><ul>'+hit.map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+p[0]+'</li>').join('')+'</ul></div>';
+      if(miss.length)h+='<div class="fbbox fb-miss"><h4>✚ Chybí ti</h4><ul>'+miss.sort((a,b)=>b[2]-a[2]).map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+'<b>'+p[0]+'</b>: '+p[3]+'</li>').join('')+'</ul></div>';
+      if(errs.length)h+='<div class="fbbox fb-err"><h4>⚠ Zkontroluj, jestli tu nemáš chybu</h4><ul>'+errs.map(e=>'<li>'+e[1]+'</li>').join('')+'</ul></div>';
+      h+='<p class="small muted">Vyhodnocení hledá klíčová slova, takže není dokonalé. Porovnej si svou odpověď se vzorovou.</p>';
+      out.innerHTML=h;out.classList.add('show');model.classList.add('show');
+    };
+    d.querySelector('[data-a=model]').onclick=()=>model.classList.toggle('show');
+    d.querySelector('[data-a=clear]').onclick=()=>{ta.value='';store.set(key,'');count();out.classList.remove('show');model.classList.remove('show');};
+    root.appendChild(d);
+  });
+})();
+function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.innerHTML=IMG[d.dataset.img]();});}
+vyplnObrazky();
+/* ---------- obecná hra „vyber správně“ ---------- */
+function hra(boxId,scoreId,rows){
+  const box=document.getElementById(boxId),sc=document.getElementById(scoreId);let ok=0,done=0;
+  rows.forEach((r,ri)=>{
+    const d=document.createElement('div');d.className='sg-row';
+    const order=shuffle(r.opts.map((o,i)=>i));
+    d.innerHTML='<div class="sg-t">'+(ri+1)+'. '+r.q+'</div><div class="sg-b">'+order.map(i=>'<button type="button" data-i="'+i+'" style="'+(r.style||'')+'">'+r.opts[i]+'</button>').join('')+'</div><div class="sg-f small"></div>';
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(d.classList.contains('done'))return;d.classList.add('done');done++;
+      const i=+b.dataset.i,right=i===r.ok;if(right)ok++;
+      d.querySelector('button[data-i="'+r.ok+'"]').classList.add('right');if(!right)b.classList.add('wrong');
+      d.querySelector('.sg-f').innerHTML=(right?'<b style="color:var(--ok)">Správně!</b> ':'<b style="color:var(--bad)">Tentokrát ne.</b> ')+r.why;
+      sc.textContent='Správně '+ok+' z '+done+(done===rows.length?(ok===rows.length?' · výborně!':' · projdi si ještě vysvětlení u chyb.'):'');
+    });
+    box.appendChild(d);
+  });
+}
+/* ---------- navigace: aktivní sekce ---------- */
+(function(){
+  const links=[...document.querySelectorAll('nav.toc a')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+})();
+
+/* ---------- přepínač motivu ---------- */
+(function(){
+  const btn=document.getElementById('themeBtn'),r=document.documentElement;
+  const t=store.get('t25-theme','');if(t)r.setAttribute('data-theme',t);
+  btn.onclick=()=>{
+    const dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const n=dark?'light':'dark';r.setAttribute('data-theme',n);store.set('t25-theme',n);
+  };
+})();
+
+
+/* ---------- hry: seřaď ---------- */
+function seradHra(pre,LIST){
+  const pool=document.getElementById(pre+'Pool'),done=document.getElementById(pre+'Done'),msg=document.getElementById(pre+'Msg');if(!pool)return;
+  let n=0;
+  function start(){
+    n=0;done.innerHTML='';msg.textContent='';pool.innerHTML='';
+    shuffle(LIST.map((t,i)=>i)).forEach(i=>{
+      const b=document.createElement('button');b.type='button';b.className='og-card';b.textContent=LIST[i];
+      b.onclick=()=>{
+        if(i===n){const li=document.createElement('li');li.className=['c','m','k'][n%3];li.textContent=LIST[i];done.appendChild(li);b.remove();n++;
+          msg.innerHTML=n===LIST.length?'<b style="color:var(--ok)">🎉 Výborně! Postup máš ve správném pořadí.</b>':'';}
+        else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');msg.innerHTML='Tohle ještě ne. Co přijde po kroku „'+(n?LIST[n-1]:'začátek')+'“?';setTimeout(()=>b.classList.remove('shake'),450);}
+      };
+      pool.appendChild(b);
+    });
+  }
+  document.getElementById(pre+'Reset').onclick=start;start();
+}
+
+/* ---------- obecný krokovač ---------- */
+function krokovac(pre,LIST,draw){
+  const st=document.getElementById(pre+'Stage');if(!st)return;
+  let i=0;const dots=document.getElementById(pre+'Dots'),all=document.getElementById(pre+'All');
+  LIST.forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Krok '+(k+1));b.onclick=()=>{i=k;show();};dots.appendChild(b);
+    const li=document.createElement('li');li.innerHTML='<b>'+s[0]+'</b> – '+s[1];all.appendChild(li);});
+  function show(){
+    st.innerHTML=draw(i);
+    document.getElementById(pre+'No').textContent='Krok '+(i+1)+' / '+LIST.length;
+    document.getElementById(pre+'T').textContent=(i+1)+'. '+LIST[i][0];
+    document.getElementById(pre+'D').textContent=LIST[i][1];
+    document.getElementById(pre+'Prev').disabled=i===0;document.getElementById(pre+'Next').disabled=i===LIST.length-1;
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+  }
+  document.getElementById(pre+'Prev').onclick=()=>{if(i>0){i--;show();}};
+  document.getElementById(pre+'Next').onclick=()=>{if(i<LIST.length-1){i++;show();}};
+  let x0=null;st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+  st.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){if(dx<0&&i<LIST.length-1)i++;else if(dx>0&&i>0)i--;show();}x0=null;});
+  show();
+}
+
+
+
+krokovac('sp',POSTUP,i=>IMG[POSTUP[i][2]]());
+/* ---------- gramáž ---------- */
+(function(){
+  const r=document.getElementById('gmRange');if(!r)return;
+  const out=document.getElementById('gmOut'),val=document.getElementById('gmVal'),box=document.getElementById('gmSvg');
+  function cat(g){if(g<150)return ['papír','#00a3e0','do 150 g/m²'];if(g<250)return ['karton','#e6007e','150–450 g/m²'];if(g<=450)return ['karton nebo lepenka','#a16207','hranice se překrývají (250–450 g/m²)'];return ['lepenka','#78350f','250–4 500 g/m²'];}
+  function draw(){
+    const [g,ex]=GM[+r.value];const c=cat(g);
+    const h=Math.max(1,Math.min(26,Math.log(g/25)*6.2));
+    const x=60,y=74-h;
+    let s=`<rect x="10" y="96" width="280" height="10" rx="5" fill="#f1f5f9"/>`;
+    const pos=v=>10+280*Math.log(v/25)/Math.log(4500/25);
+    s+=`<rect x="${pos(25)}" y="96" width="${pos(150)-pos(25)}" height="10" fill="#bae6fd"/><rect x="${pos(150)}" y="96" width="${pos(450)-pos(150)}" height="10" fill="#fbcfe8"/><rect x="${pos(250)}" y="96" width="${pos(4500)-pos(250)}" height="5" fill="#d6c7a1"/>`;
+    s+=`<path d="M${pos(g)} 90 V110" stroke="#1f2937" stroke-width="2"/>`+T(pos(g),88,g+' g/m²',{s:8,k:1});
+    s+=[[150,'150'],[450,'450'],[250,'250']].map(([v,t])=>T(pos(v),118,t,{s:6,f:'#64748b',k:1})).join('');
+    s+=`<path d="M${x} ${y} L${x+40} ${y-26} L${x+200} ${y-26} L${x+160} ${y}Z" fill="${g>450?'#d6c7a1':g>=150?'#fdf6e3':'#fff'}" stroke="#94a3b8"/><rect x="${x}" y="${y}" width="160" height="${h}" fill="${g>450?'#b8a07a':'#e7e5e4'}" stroke="#94a3b8"/><path d="M${x+160} ${y} L${x+200} ${y-26} L${x+200} ${y-26+h} L${x+160} ${y+h}Z" fill="#d6d3d1" stroke="#94a3b8"/>`;
+    s+=T(150,14,c[0],{s:11,f:c[1],w:800,k:1});
+    box.innerHTML=S('0 0 300 122',s);
+    val.textContent=g+' g/m²';
+    out.innerHTML='<b style="color:'+c[1]+'">'+c[0]+'</b> ('+c[2]+') – <b>'+ex+'</b>';
+  }
+  r.addEventListener('input',draw);draw();
+})();
+seradHra('ogP',OG_P);
+hra('osGame','osScore',OS.map(h=>({q:h[0],opts:['osobní','společenská','hospodářsko-administrativní','propagační'],ok:h[1],why:h[2]})));
+hra('vlGame','vlScore',VL.map(h=>({q:h[0],opts:['plošná hmotnost','opacita','hladkost a savost','směr vlákna'],ok:h[1],why:h[2]})));
+hra('hmGame','hmScore',HM.map(h=>({q:h[0],opts:['papír','karton','lepenka'],ok:h[1],why:h[2]})));
+
+</script>
+<!-- ===== návrat mezi tématy (tlačítko „Zpět na téma“) ===== -->
+<style>
+.nav-back{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:40;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.92rem;border:0;border-radius:99px;padding:11px 18px 11px 14px;background:#00a3e0;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);max-width:calc(100% - 140px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-back .ar{font-size:1.15rem;line-height:1}
+.nav-back .x{margin-left:6px;opacity:.75;font-weight:800;padding:0 2px}
+@media (max-width:520px){.nav-back{bottom:68px;left:14px;transform:none;max-width:calc(100% - 28px)}}
+@media print{.nav-back{display:none!important}}
+</style>
+<script>
+(function(){
+  const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  const norm=p=>p.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  const here=norm(location.pathname);
+  const badge=document.querySelector('.badge');
+  const m=((badge&&badge.textContent)||document.title).match(/Téma č\. ?(\d+)/);
+  const name=m?'téma č. '+m[1]:'předchozí téma';
+  let st=[];try{st=JSON.parse(ss.get('navBackStack')||'[]')}catch(e){}
+  const save=()=>ss.set('navBackStack',JSON.stringify(st.slice(-10)));
+  /* vrátil/a jsem se sem: obnov místo čtení */
+  let r=null;try{r=JSON.parse(ss.get('navRestore')||'null')}catch(e){}
+  if(r&&r.path===here){
+    ss.set('navRestore','null');
+    const go=()=>window.scrollTo({top:r.y,left:0,behavior:'instant'});
+    go();window.addEventListener('load',()=>{go();setTimeout(go,250);});
+  }
+  /* záznamy, které začínají na této stránce, jsou už vyřízené */
+  while(st.length&&st[st.length-1].path===here)st.pop();
+  save();
+  /* proklik na jiné téma: zapamatuj si, odkud jdu */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    let u;try{u=new URL(a.href,location.href)}catch(x){return}
+    if(u.origin!==location.origin)return;
+    const to=norm(u.pathname);
+    if(to===here||!/\/tema-\d+[^/]*\/$/.test(to))return;
+    st.push({path:here,href:location.href.split('#')[0],y:Math.round(window.scrollY),name:name,to:to});save();
+  },true);
+  /* přišel/přišla jsem odjinud: ukaž tlačítko zpět */
+  const top=st[st.length-1];
+  if(top&&top.to===here){
+    const b=document.createElement('button');
+    b.className='nav-back';b.type='button';
+    b.setAttribute('aria-label','Zpět na '+top.name+' tam, kde jsi četl/a');
+    b.innerHTML='<span class="ar">←</span> Zpět na '+top.name+'<span class="x" title="Skrýt" aria-label="Skrýt">×</span>';
+    b.addEventListener('click',e=>{
+      if(e.target.classList.contains('x')){st.pop();save();b.remove();return;}
+      st.pop();save();
+      ss.set('navRestore',JSON.stringify({path:top.path,y:top.y}));
+      location.href=top.href;
+    });
+    document.body.appendChild(b);
+  }
+})();
+</script>
+<script id="mm-jump">
+/* ---------- skok z pojmu v myšlenkové mapě přímo na jeho podnadpis v souhrnu ----------
+   MM_T: pro každou větev (c, m, y, k) seznam cílů ve stejném pořadí jako pojmy v mapě.
+   Cíl = začátek textu podnadpisu (nebo zvýrazněné položky); "@selektor" = prvek podle CSS. */
+(function(){
+  const MM_T=window.MM_T25;
+  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+  const HEAD='h2,h3,h4,h5,summary';
+  const ANY=HEAD+',.nm,.t,.lbl,dt,th,figcaption,b,strong,li,p,dd,td';
+  const LINKS=new Set([...document.querySelectorAll('.mm-branch .goto')].map(a=>a.getAttribute('href').slice(1)));
+  const END=new Set(['svp','test','kviz','potitko','mapa','cesta']);
+  function scopeOf(sec){
+    const all=[...document.querySelectorAll('section[id]')];let i=all.indexOf(sec);
+    if(i<0)return [sec];const out=[sec];
+    for(i++;i<all.length;i++){const id=all[i].id;if(LINKS.has(id)||END.has(id))break;out.push(all[i]);}
+    return out;
+  }
+  const bad=el=>el.closest('.mm-branch,#mapa,#svp,#test,#kviz');
+  function locate(roots,target){
+    if(target.charAt(0)==='@'){for(const r of roots){const e=r.querySelector(target.slice(1));if(e&&!bad(e))return e;}return null;}
+    const n=norm(target);
+    for(const sel of [HEAD,ANY]){
+      for(const r of roots){
+        const els=[...r.querySelectorAll(sel)].filter(e=>!bad(e));
+        const ex=els.find(e=>norm(e.textContent)===n);if(ex)return ex;
+        const st=els.find(e=>norm(e.textContent).startsWith(n));if(st)return st;
+      }
+    }
+    return null;
+  }
+  function findTarget(br,i){
+    const list=MM_T[br.dataset.k];if(!list||!list[i])return null;
+    const sec=document.querySelector(br.querySelector('.goto').getAttribute('href'));if(!sec)return null;
+    return locate(scopeOf(sec),list[i])||locate([document.body],list[i]);
+  }
+  function reveal(el){
+    if(el.tagName==='SUMMARY'&&el.parentElement.tagName==='DETAILS')el.parentElement.open=true;
+    let d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+  }
+  function blockOf(el){
+    if(/^(H2|H3|H4|H5|SUMMARY)$/.test(el.tagName))return el;
+    return el.closest('li,dt,tr,p,figure,.card,.warn,.mnemo,.oneliner,.step,details')||el;
+  }
+  const css=document.createElement('style');
+  css.textContent='.hint b:not(:first-child){display:inline;margin:0}.mm-branch .hint b{display:block;margin-bottom:2px}.mm-flash{animation:mmflash 2.4s ease-out;border-radius:8px}@keyframes mmflash{0%,35%{box-shadow:0 0 0 4px #ffd400;background:rgba(255,212,0,.28)}100%{box-shadow:0 0 0 4px rgba(255,212,0,0);background:transparent}}';
+  document.head.appendChild(css);
+  document.querySelectorAll('.mm-branch').forEach(br=>{
+    const go=br.querySelector('.goto');if(!go)return;
+    const base=go.textContent;
+    const sel=()=>[...br.querySelectorAll('.chip[aria-expanded="true"]')];
+    const upd=()=>{const ch=sel();go.textContent=ch.length===1?'→ „'+ch[0].textContent+'“ podrobně v souhrnu':base;};
+    br.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setTimeout(upd,0)));
+    ['mmOpen','mmClose'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',()=>setTimeout(upd,0));});
+    go.addEventListener('click',e=>{
+      const ch=sel();if(ch.length!==1)return; /* žádný nebo všechny pojmy → začátek tématu jako dřív */
+      const hit=findTarget(br,+ch[0].dataset.i);if(!hit)return;
+      e.preventDefault();
+      reveal(hit);
+      const blk=blockOf(hit);
+      const top=blk.getBoundingClientRect().top+window.scrollY-80;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+      blk.classList.remove('mm-flash');void blk.offsetWidth;blk.classList.add('mm-flash');
+      setTimeout(()=>blk.classList.remove('mm-flash'),2600);
+    });
+  });
+  window.__mmTarget=findTarget;
+})();
+</script>
+<!-- zpet-v1: tlačítko Zpět na stránku, odkud žák přišel -->
+<a id="zpetBtn" href="#" style="position:fixed;left:14px;bottom:70px;z-index:60;display:none;align-items:center;gap:6px;max-width:calc(100vw - 90px);background:#1d1d24;color:#fff;border-radius:22px;padding:9px 14px;font:600 14px/1.2 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.28)"><span aria-hidden="true">←</span><span id="zpetTxt" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span></a>
+<script>
+(function(){
+  var K='zpetStack', R='zpetRestore', st=[];
+  try{ st=JSON.parse(sessionStorage.getItem(K)||'[]'); }catch(e){ st=[]; }
+  function page(u){ var a=document.createElement('a'); a.href=u; return a.origin+a.pathname.replace(/index\.html$/,''); }
+  function save(){ try{ sessionStorage.setItem(K, JSON.stringify(st.slice(-20))); }catch(e){} }
+  function name(){
+    var t=document.title||'předchozí stránka', m=t.match(/^Téma č\.\s*\d+/);
+    if(m) return m[0]+(/jednoduše|výluh/i.test(t)||/jednoduse/.test(location.pathname)?' (jednoduše)':'');
+    if(/25 okruhů/.test(t)) return 'Rozcestník';
+    return t.split(/\s[·|–]\s/)[0].slice(0,40);
+  }
+  var here=page(location.href);
+  while(st.length && page(st[st.length-1].u)===here){ st.pop(); }
+  save();
+  try{
+    var r=JSON.parse(sessionStorage.getItem(R)||'null');
+    if(r && page(r.u)===here){ sessionStorage.removeItem(R); window.addEventListener('load',function(){ setTimeout(function(){ window.scrollTo(0,r.y); },60); }); }
+  }catch(e){}
+  var btn=document.getElementById('zpetBtn');
+  if(st.length){
+    var top=st[st.length-1];
+    document.getElementById('zpetTxt').textContent='Zpět: '+top.t;
+    btn.title='Zpět na: '+top.t;
+    btn.style.display='inline-flex';
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); var t=st.pop(); save();
+      try{ sessionStorage.setItem(R, JSON.stringify(t)); }catch(x){}
+      location.href=t.u.split('#')[0];
+    });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]');
+    if(!a || a.id==='zpetBtn') return;
+    var h=a.getAttribute('href'); if(!h || h.charAt(0)==='#' || /^(mailto|tel|javascript):/i.test(h)) return;
+    var u; try{ u=new URL(a.href, location.href); }catch(x){ return; }
+    var same = (u.origin===location.origin && location.protocol!=='file:') || (location.protocol==='file:' && u.protocol==='file:');
+    if(!same || page(u.href)===here) return;
+    if(location.hostname.indexOf('github.io')>-1 && u.pathname.split('/')[1]!==location.pathname.split('/')[1]) return;
+    a.removeAttribute('target');
+    st.push({u:location.href.split('#')[0], y:window.scrollY, t:name()}); save();
+  }, true);
+})();
+</script>
+<!-- /zpet-v1 -->
+</body>
+</html>
