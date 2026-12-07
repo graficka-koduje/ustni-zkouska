@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téma č. 24 – Historický vývoj tisku – vynález knihtisku, historie tiskových technik · Polotuhé knižní vazby – dělení knižních vazeb, příklady a výroba vazeb, leporelo</title>
+<meta name="description" content="Příprava k ústní zkoušce, obor reprodukční grafik: vynález knihtisku (Gutenberg, pohyblivé kovové litery, 42řádková bible), historie tiskových technik (z výšky, z hloubky, z plochy, průtisk, digitální tisk), dělení knižních vazeb, polotuhé vazby V5 a V6, výroba vazeb V3, V4, V5 a leporelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f4; --surface:#ffffff; --surface2:#f0f0ec; --ink:#1b1c1f; --muted:#5d6068; --line:#dcdcd6;
+  --c:#00a3e0; --c-soft:#e3f5fc; --c-ink:#006e98;
+  --m:#e6007e; --m-soft:#fde6f2; --m-ink:#a8005c;
+  --y:#f2c500; --y-soft:#fff8d6; --y-ink:#806600;
+  --k:#1b1c1f; --k-soft:#ececea; --k-ink:#1b1c1f;
+  --ok:#1f8a4c; --bad:#c62828;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+    --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+    --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+    --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131417; --surface:#1c1d21; --surface2:#24262b; --ink:#ececec; --muted:#a3a6ad; --line:#34363c;
+  --c-soft:#0c2a36; --c-ink:#5fd0ff; --m-soft:#3a0f25; --m-ink:#ff6fb9;
+  --y-soft:#342b06; --y-ink:#ffd84d; --k:#e4e4e4; --k-soft:#2a2b30; --k-ink:#f0f0f0;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block;border-radius:10px;margin:0 auto}
+figure.pic img{max-height:420px;width:auto}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(1.45rem,4vw,2rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:700;margin-top:1.4em}
+p{margin:.4em 0 .9em}
+ul{padding-left:1.2em;margin:.3em 0 1em} li{margin:.2em 0}
+b,strong{font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+
+/* registrační proužek */
+.cmyk-bar{height:6px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,#1b1c1f 75%)}
+
+/* hero */
+header.hero{padding:34px 0 26px;background:var(--surface);border-bottom:1px solid var(--line)}
+.back{display:inline-block;font-size:.9rem;color:var(--muted);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+.badge{display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--bg);padding:4px 10px;border-radius:99px}
+.hero h1{font-size:clamp(1.7rem,5.5vw,2.8rem);font-weight:800;letter-spacing:-.02em;margin:.35em 0 .3em}
+.hero h1 .sep{color:var(--m)}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:720px;margin:0}
+.reg{display:inline-block;width:22px;height:22px;vertical-align:-3px;margin-right:6px}
+
+/* nav */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:9px;padding-bottom:9px;scrollbar-width:none}
+nav.toc .wrap::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line)}
+nav.toc a.active{background:var(--k);color:var(--bg);border-color:var(--k)}
+
+section{padding:44px 0 10px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.dot{width:16px;height:16px;border-radius:50%;flex:0 0 auto}
+.dot.c{background:var(--c)} .dot.m{background:var(--m)} .dot.y{background:var(--y)} .dot.k{background:var(--k)}
+.kicker{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);margin:14px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.grid2>.card,.grid3>.card{margin:0}
+
+.oneliner{border-left:6px solid var(--k);background:var(--surface);padding:14px 18px;border-radius:0 12px 12px 0;font-size:1.05rem;margin:14px 0;box-shadow:var(--shadow)}
+.oneliner .lbl{display:block;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.oneliner.c{border-color:var(--c)} .oneliner.m{border-color:var(--m)} .oneliner.y{border-color:var(--y)} .oneliner.k{border-color:var(--k)}
+
+.tip,.warn,.say{border-radius:12px;padding:12px 16px;margin:14px 0;font-size:.97rem}
+.tip{background:var(--c-soft)} .warn{background:var(--m-soft)} .say{background:var(--y-soft)}
+.tip b.t,.warn b.t,.say b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;margin-bottom:2px}
+.tip b.t{color:var(--c-ink)} .warn b.t{color:var(--m-ink)} .say b.t{color:var(--y-ink)}
+
+figure{margin:14px 0}
+figure.pic{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:6px;padding:0 4px}
+figure.pic figcaption{color:#5d6068}
+.svgfig{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.svgfig svg{width:100%;height:auto;display:block}
+
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tablewrap table{min-width:640px}
+
+details.qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:8px 0}
+details.qa summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;position:relative;padding-right:40px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";position:absolute;right:16px;top:9px;font-size:1.3rem;color:var(--muted)}
+details.qa[open] summary::after{content:"–"}
+details.qa .ans{padding:0 16px 14px;color:var(--ink)}
+
+/* MYŠLENKOVÁ MAPA */
+.mm-tools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+button.btn{font:inherit;font-weight:600;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:7px 14px;cursor:pointer}
+button.btn:hover{border-color:var(--ink)}
+.mindmap{display:grid;grid-template-columns:1fr 240px 1fr;grid-template-rows:auto auto;gap:18px 34px;align-items:start;position:relative}
+.mm-center{grid-column:2;grid-row:1 / span 2;align-self:center;text-align:center;background:var(--k);color:var(--bg);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:26px;position:relative;z-index:2}
+.mm-center .n{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.mm-center .t{font-weight:800;font-size:1.12rem;line-height:1.25;margin:6px 0}
+.mm-center .s{font-size:.8rem;opacity:.85}
+.mm-branch{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 14px 12px;position:relative;box-shadow:var(--shadow)}
+.mm-branch.c{border-color:var(--c)} .mm-branch.m{border-color:var(--m)} .mm-branch.y{border-color:var(--y)} .mm-branch.k{border-color:var(--k)}
+.mm-branch::after{content:"";position:absolute;top:50%;width:34px;height:3px}
+.mm-branch.left::after{right:-36px} .mm-branch.right::after{left:-36px}
+.mm-branch.c::after{background:var(--c)} .mm-branch.m::after{background:var(--m)} .mm-branch.y::after{background:var(--y)} .mm-branch.k::after{background:var(--k)}
+.mm-branch h4{display:flex;align-items:center;gap:8px;font-size:1.02rem;margin:0 0 10px}
+.mm-branch h4 .num{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;color:#fff;flex:0 0 auto}
+.mm-branch.c .num{background:var(--c)} .mm-branch.m .num{background:var(--m)} .mm-branch.y .num{background:var(--y);color:#1b1c1f} .mm-branch.k .num{background:#1b1c1f}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:.85rem;font-weight:600;border-radius:99px;padding:5px 11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;text-align:left}
+.mm-branch.c .chip[aria-expanded="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+.mm-branch.m .chip[aria-expanded="true"]{background:var(--m);color:#fff;border-color:var(--m)}
+.mm-branch.y .chip[aria-expanded="true"]{background:var(--y);color:#1b1c1f;border-color:var(--y)}
+.mm-branch.k .chip[aria-expanded="true"]{background:#1b1c1f;color:#fff;border-color:#1b1c1f}
+.hint{font-size:.9rem;margin-top:10px;padding:9px 11px;border-radius:10px;background:var(--surface2);display:none}
+.hint.show{display:block}
+.hint b{display:block;margin-bottom:2px}
+.mm-branch .goto{display:inline-block;margin-top:10px;font-size:.84rem;font-weight:600;color:var(--muted)}
+@media (max-width:860px){
+  .mindmap{grid-template-columns:1fr;gap:14px;padding-left:18px}
+  .mindmap::before{content:"";position:absolute;left:4px;top:40px;bottom:30px;width:3px;background:linear-gradient(var(--k),var(--c),var(--m),var(--y),var(--k));border-radius:3px}
+  .mm-center{grid-column:1;grid-row:auto;border-radius:18px;aspect-ratio:auto;padding:18px}
+  .mm-branch.left::after,.mm-branch.right::after{left:-16px;right:auto;width:14px}
+}
+
+/* cesta zakázky */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0}
+.step{flex:1 1 120px;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--k);border-radius:12px;padding:10px 12px;position:relative}
+.step .no{font-size:.72rem;font-weight:800;color:var(--muted)}
+.step .nm{font-weight:800;font-size:1rem}
+.step .ds{font-size:.82rem;color:var(--muted);line-height:1.35}
+.step.c{border-top-color:var(--c)} .step.m{border-top-color:var(--m)} .step.y{border-top-color:var(--y)} .step.k{border-top-color:var(--k)}
+.mnemo{font-size:1.15rem;font-weight:700;background:var(--surface);border:2px dashed var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+.mnemo span.L{font-size:1.4rem;font-weight:800}
+
+/* timeline potítko */
+.timeline{list-style:none;padding:0;margin:10px 0}
+.timeline li{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.timeline .tm{font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:12px;border-radius:99px;overflow:hidden;display:flex;margin:6px 0 2px}
+.bar i{display:block;height:100%}
+
+/* checklist */
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--m);flex:0 0 auto}
+
+/* kvíz */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.q .qt{font-weight:700;margin-bottom:10px}
+.q .opts{display:grid;gap:7px}
+.q button.o{font:inherit;text-align:left;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.q button.o.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.q button.o.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.q .fb{display:none;margin-top:10px;font-size:.93rem}
+.q.done .fb{display:block}
+.score{font-weight:800;font-size:1.1rem}
+
+.pill{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);margin:2px 2px 2px 0}
+.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+audio{width:100%;margin-top:8px}
+footer{padding:40px 0 60px;color:var(--muted);font-size:.86rem}
+.theme-toggle{position:fixed;right:14px;bottom:14px;z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow)}
+@media print{nav.toc,.theme-toggle,.mm-tools{display:none} .hint{display:block} details.qa .ans{display:block}}
+
+/* ===== doplňky pro téma 2 ===== */
+.fab-map{position:fixed;left:14px;bottom:14px;z-index:30;display:none;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.9rem;border:0;border-radius:99px;padding:11px 16px 11px 13px;background:var(--m);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fab-map.show{display:inline-flex}
+.fab-map .ar{font-size:1.15rem;line-height:1}
+.ret{display:inline-block;margin:6px 0 0;font-size:.85rem;font-weight:600;color:var(--m-ink);text-decoration:none}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.calc .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.calc .st:last-child{border-bottom:0}
+.calc .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+.calc .res{font-weight:800;background:var(--y-soft);padding:2px 8px;border-radius:6px}
+.eq{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:600;background:var(--surface2);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.sim-ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.sim-ctrl button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:6px 13px;cursor:pointer}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}
+.sheet .h{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.sheet .row{display:flex;align-items:center;gap:6px;margin:4px 0;font-size:.82rem}
+.sheet .row .lb{width:30px;color:var(--muted);font-weight:700}
+.sheet .pg{flex:1;display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.sheet .pg span{flex:1;text-align:center;font-weight:800;padding:5px 0}
+.sheet .pg span:first-child{border-right:1.5px dashed var(--m)}
+.sheet .sum{font-size:.75rem;color:var(--muted);margin-top:4px}
+.inline-in{font:inherit;font-weight:700;width:90px;padding:7px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+/* test psaním */
+.wt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.wt .qt{font-weight:800;font-size:1.05rem;margin-bottom:4px}
+.wt .qh{font-size:.88rem;color:var(--muted);margin-bottom:10px}
+.wt textarea{width:100%;min-height:150px;font:inherit;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.wt textarea:focus{outline:none;border-color:var(--m)}
+.wt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wt .acts .wc{font-size:.82rem;color:var(--muted);margin-left:auto}
+button.btn.pri{background:var(--m);border-color:var(--m);color:#fff}
+.wt .out{display:none;margin-top:14px}
+.wt .out.show{display:block}
+.meter{height:12px;border-radius:99px;background:var(--surface2);overflow:hidden;margin:6px 0 4px}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--m));border-radius:99px;transition:width .5s}
+.verdict{font-weight:800;font-size:1.02rem}
+.fbbox{border-radius:12px;padding:10px 14px;margin:10px 0}
+.fbbox h4{margin:0 0 6px;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.fbbox ul{margin:0;padding-left:1.1em}
+.fbbox li{margin:.3em 0;font-size:.94rem}
+.fb-ok{background:color-mix(in srgb,var(--ok) 12%,transparent)} .fb-ok h4{color:var(--ok)}
+.fb-miss{background:var(--y-soft)} .fb-miss h4{color:var(--y-ink)}
+.fb-err{background:var(--m-soft)} .fb-err h4{color:var(--m-ink)}
+.star{color:var(--m);font-weight:800}
+.model{display:none;border-left:5px solid var(--c);background:var(--c-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin-top:10px;font-size:.96rem}
+.model.show{display:block}
+.model b.t{display:block;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--c-ink);margin-bottom:4px}
+.svgfig text{font-family:Inter,system-ui,sans-serif}
+.legend-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--muted);margin-top:6px}
+@media print{.fab-map{display:none!important}}
+
+.svgfig.wide{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:700px){.svgfig.wide svg{min-width:640px}.svgfig.wide::after{content:"↔ obrázek posuň do strany";display:block;font-size:.78rem;color:var(--muted);margin-top:4px;position:sticky;left:0}}
+
+
+.check li{flex-wrap:wrap}.check li label{flex:1 1 220px}
+.svp-go{margin-left:auto;align-self:center;white-space:nowrap;font-size:.82rem;font-weight:700;color:var(--m-ink);text-decoration:none;padding:2px 0 2px 30px}
+/* ===== doplňky pro téma 6 ===== */
+.ctrl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0 12px}
+.ctrl label{font-size:.9rem;font-weight:600}
+.ctrl input[type=range]{flex:1 1 200px;accent-color:var(--m)}
+.ctrl output{font-weight:800;min-width:70px}
+canvas.demo{width:100%;height:auto;display:block;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.bits{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.04em}
+.bits i{font-style:normal;display:inline-block;min-width:1.05em;text-align:center;border-radius:4px;margin:1px}
+.bits i.b1{background:#1b1c1f;color:#fff}.bits i.b0{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+.pxgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:2px;max-width:260px;margin:6px auto}
+.pxgrid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;font-weight:700;border:1px solid #c9ccd1}
+.steps-bar{display:flex;height:46px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.steps-bar i{flex:1;display:block}
+.big{font-size:1.5rem;font-weight:800}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.vs{grid-template-columns:1fr}}
+.pro{color:var(--ok);font-weight:700}.con{color:var(--bad);font-weight:700}
+.swatch{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.15)}
+.calc,.card{overflow-wrap:anywhere}
+@media (max-width:560px){.eq{white-space:normal}}
+.angle-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.angle-row .a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 4px}
+.angle-row .a b{display:block;font-size:1.25rem}
+.angle-row svg{width:56px;height:56px;display:block;margin:0 auto 4px}
+@media (max-width:420px){.angle-row{grid-template-columns:repeat(2,1fr)}}
+/* ===== doplňky pro téma 7 ===== */
+.photo-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.photo-strip figure{margin:0}
+.photo-strip img{aspect-ratio:4/3;object-fit:cover;width:100%;max-height:none}
+@media (max-width:860px){.photo-strip{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
+figure.pic img{max-height:340px}
+.game{background:var(--surface);border:2px dashed var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}
+.game-h{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}
+.og-done{margin:0 0 10px;padding-left:1.6em;display:grid;gap:4px}
+.og-done li{font-weight:600;font-size:.92rem;padding:4px 10px;border-radius:8px;background:var(--surface2);border-left:5px solid var(--k)}
+.og-done li.c{border-left-color:var(--c)} .og-done li.m{border-left-color:var(--m)} .og-done li.k{border-left-color:#1b1c1f}
+.og-pool{display:flex;flex-wrap:wrap;gap:8px}
+.og-card{font:inherit;font-weight:600;font-size:.9rem;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.og-card:hover{border-color:var(--ink)}
+.shake{animation:shake .4s;background:#c62828!important;color:#fff!important;border-color:#c62828!important}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sg-row{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.sg-t{font-weight:600;font-size:.95rem}
+.sg-b{display:flex;gap:5px;flex-wrap:wrap}
+.sg-b button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer}
+.sg-b button.right{background:#1f8a4c;border-color:#1f8a4c;color:#fff}
+.sg-b button.wrong{background:#c62828;border-color:#c62828;color:#fff}
+.sg-f{grid-column:1 / -1;display:none}
+.sg-row.done .sg-f{display:block}
+@media (max-width:560px){.sg-row{grid-template-columns:1fr}}
+#ppiOut .st{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--line)}
+#ppiOut .st:last-child{border-bottom:0}
+#ppiOut .st .n{width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem}
+h4{font-size:1.02rem;margin-top:1.3em}
+/* ===== doplňky pro téma 8 ===== */
+select.inline-in{width:auto}
+.svgfig svg circle[role=button]:focus{outline:none;stroke:#888;stroke-width:3}
+#sepSvg,#regSvg{max-height:360px}
+.castStep:focus{outline:none}
+.mir{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0;min-height:52px}
+.mir span{display:inline-flex;align-items:center;justify-content:center;width:34px;height:46px;border-radius:4px;font:700 1.5rem/1 Georgia,serif}
+.mir:not(.print) span{background:#8fb8a3;color:#5b3d12;border:1px solid #3f6b55}
+.mir:not(.print) span i{font-style:normal;display:inline-block;transform:scaleX(-1)}
+.mir.print span{background:#fff;color:#1b1c1f;border:1px dashed var(--line);width:28px}
+.timeline.evo li{grid-template-columns:96px 1fr}
+@media (max-width:480px){.timeline.evo li{grid-template-columns:1fr;gap:2px}}
+#fpSvg [data-p]{transition:opacity .3s}
+
+/* ===== doplňky pro téma 15 ===== */
+figure.pic>div>svg,figure.pic>div{display:block;width:100%}
+figure.pic svg{width:100%;height:auto;display:block;max-height:340px}
+#obrStroj svg{max-height:none}
+@media (max-width:700px){figure.svgfig.wide #obrStroj svg{min-width:560px}}
+figure.pic.svgfig{background:#fff}
+.pisemka{border:2px solid #1f8a4c;background:color-mix(in srgb,#1f8a4c 9%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0;font-size:.95rem}
+.pisemka .stitek{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#1f8a4c;margin-bottom:4px}
+:root[data-theme="dark"] .pisemka .stitek{color:#5fd38d}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pisemka .stitek{color:#5fd38d}}
+.pro{color:var(--ok)} .con{color:var(--bad)}
+.sim-ctrl{justify-content:center}
+h4[id]{margin-top:1.2em;font-size:1.02rem}
+.am-in{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}
+.am-in label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700;color:var(--muted);gap:4px}
+@media(max-width:600px){.am-in{grid-template-columns:1fr}}
+.tablewrap[style] table{min-width:var(--mw)}
+
+/* ===== doplňky pro téma 16 ===== */
+/* krokovač */
+.stepper{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:14px 0;box-shadow:var(--shadow)}
+.sp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sp-g{padding:2px 9px;border-radius:99px;background:var(--surface2)}
+.sp-g.blok{background:var(--c-soft);color:var(--c-ink)}.sp-g.desky{background:var(--y-soft);color:var(--y-ink)}.sp-g.spojeni{background:var(--m-soft);color:var(--m-ink)}
+.sp-stage{background:#fff;border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px;touch-action:pan-y}
+.sp-stage svg{display:block;width:100%;height:auto;max-height:340px}
+.sp-stage svg text{font-family:Inter,system-ui,sans-serif}
+.sp-t{font-size:1.15rem;margin:.2em 0 .3em}
+.sp-d{min-height:4.8em}
+.sp-nav{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.sp-nav .btn:disabled{opacity:.4;cursor:default}
+.sp-dots{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;flex:1 1 140px}
+.sp-dots button{width:12px;height:12px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
+.sp-dots button.on{background:var(--m);transform:scale(1.25)}
+.sp-all{margin-top:12px;font-size:.92rem}
+.sp-all summary{cursor:pointer;font-weight:700;color:var(--muted)}
+.sp-all li{margin:.35em 0}
+.sim-ctrl button{margin:0}
+#ptSvg svg,#obSvg svg{display:block;width:100%;height:auto}
+@media (max-width:700px){#ptSvg svg{min-width:560px}}
+.form label span{font-weight:600;color:var(--ink)}
+@media print{.sp-nav,.sp-dots{display:none}.sp-all{display:block}}
+.sp-g:empty{display:none}
+@media (max-width:560px){.sp-dots{order:-1;flex-basis:100%;margin-bottom:6px}}
+.mixbox svg{display:block;width:100%;height:auto;border-radius:10px}
+#mixAddBtns button.on,#mixSubBtns button.on{background:var(--bc);border-color:var(--bc);color:#fff}
+#mixSubBtns button.on[data-k="Y"],#mixAddBtns button.on[data-k="G"]{color:#1b1c1f}
+.sim-ctrl{justify-content:center}
+.labout{display:flex;gap:12px;align-items:center;margin-top:6px}
+.labsw{flex:0 0 72px;height:72px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow)}
+#sepSvg svg{display:block;margin:0 auto;width:100%;max-width:420px;height:auto}
+.ctrl label{min-width:150px}
+
+/* ===== doplňky pro téma 17 ===== */
+.sg-b button{white-space:normal;line-height:1.25}
+.game .sg-t{font-size:.98rem}
+#drGame .sg-t span{display:inline-block;margin-top:4px;color:var(--ink)}
+.ctrl label{min-width:150px}
+/* ===== doplňky pro téma 18 ===== */
+.soon{display:inline-block;font-size:.74rem;font-weight:700;padding:1px 8px;border-radius:99px;background:#e5e7eb;color:#4b5563;border:1px solid #d1d5db;vertical-align:1px;white-space:nowrap}
+details.qa summary .soon{margin-left:6px}
+.og-done li.m{border-left-color:var(--m)}
+.flow .step .nm{font-size:.95rem}
+figure.pic img{max-height:560px;width:auto}
+.galrow{margin:10px 0;border-left:6px solid var(--line);padding-left:10px}
+.galrow.c{border-color:var(--c)}.galrow.m{border-color:var(--m)}.galrow.y{border-color:var(--y)}.galrow.k{border-color:#1b1c1f}.galrow.p{border-color:#0f766e}
+.galh{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.tile{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center}
+.tile img{height:110px;width:100%;object-fit:contain;border-radius:6px}
+.tile figcaption{font-size:.78rem;color:#3f434a;margin-top:4px;line-height:1.25}
+#zarGame .sg-t{display:flex;align-items:center}
+.top3{background:#1d1d24;color:#fff;border-radius:14px;padding:12px 16px;margin:12px 0}
+.top3 h4{margin:.1em 0 .5em;color:var(--y);font-size:1.1em}
+.top3 ol{margin:0;padding-left:1.3em}
+.top3 b{color:#fff}
+#tpStage svg{max-height:300px}
+/* ===== doplňky pro téma 20 ===== */
+#varSvg svg,#zonaSvg svg,#fxStage svg{display:block;width:100%;height:auto}
+#fxStage svg{max-height:300px}
+.uhk{border:2px solid #00a3e0;background:color-mix(in srgb,#00a3e0 7%,var(--surface));border-radius:12px;padding:10px 14px;margin:14px 0}
+.uhk-l{display:block;font-size:.76rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#006e98;margin-bottom:4px}
+.uhk .pic img{max-height:none;width:100%}
+.uhk-src{font-size:.75rem;color:var(--muted);margin:6px 0 0}
+/* ===== doplňky pro téma 21 a 22 ===== */
+#merSvg svg,#krStage svg{display:block;width:100%;height:auto}
+#krStage svg{max-height:320px}
+#merSvg{max-width:620px;margin:0 auto}
+.sim-ctrl button.on{background:var(--m);border-color:var(--m);color:#fff}
+.flow .step .no{font-size:.8rem}
+#pbSvg svg,#fxSvg svg,#rvSvg svg,#tjStage svg{max-height:420px}
+#pbSvg{max-width:680px;margin:0 auto}
+#pbSvg [role=button]:focus{outline:none;stroke:#f59e0b}
+figure.pic img{max-height:520px}
+</style>
+<style>
+/* ===== doplňky pro téma 24 ===== */
+.osa{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.osa-b{width:100%;font:inherit;text-align:left;cursor:pointer;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:6px solid var(--oc);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:1px}
+.osa-b:hover{border-color:var(--oc)}
+.osa-b.on{background:color-mix(in srgb,var(--oc) 14%,var(--surface));border-color:var(--oc)}
+.osa-r{font-weight:800;font-size:.95rem;font-variant-numeric:tabular-nums}
+.osa-n{font-weight:700;font-size:.9rem}
+.osa-g{font-size:.74rem;color:var(--muted)}
+.osa-out{background:var(--y-soft);border-radius:12px;padding:10px 14px;font-size:.95rem;margin:6px 0 14px;min-height:2.6em}
+.osa-out a{font-weight:700;color:var(--m-ink)}
+#dlStage svg,#v5Stage svg{max-height:300px}
+#lepSvg svg{display:block;width:100%;height:auto}
+.grid3>.card{font-size:.94rem}
+</style>
+</head>
+<body>
+<div class="cmyk-bar"></div>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../">← zpět na rozcestník</a><br>
+    <span class="badge">Ústní zkouška · Téma č. 24</span>
+    <h1>Historický vývoj tisku – vynález knihtisku, historie tiskových technik <span class="sep">/</span> Polotuhé knižní vazby – dělení knižních vazeb, příklady a výroba vazeb, leporelo</h1>
+    <p class="lead">Všechno, co potřebuješ, abys u zkoušky 15 minut mluvil/a v souvislostech a ne v heslech. Nejdřív si přečti, o čem otázka je, pak si projdi myšlenkovou mapu, potom souhrn a nakonec se vyzkoušej.</p>
+    <a class="easy-link" href="jednoduse.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:6px;background:#e6007e;color:#fff;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:12px;font-size:1.02rem">⚡ Jednoduše: jen to hlavní (obrázky, hesla, samozkoušení)</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Obsah">
+  <div class="wrap">
+    <a href="jednoduse.html">⚡ Jednoduše</a>
+    <a href="#potitko">Jak na potítko</a>
+    <a href="#mapa">Myšlenková mapa</a>
+    <a href="#cesta">Cesta knihy</a>
+    <a href="#knihtisk">Vynález knihtisku</a>
+    <a href="#techniky">Historie technik</a>
+    <a href="#deleni">Dělení vazeb</a>
+    <a href="#vyroba">Příklady a výroba</a>
+    <a href="#leporelo">Leporelo</a>
+    <a href="#svp">Co musím umět</a>
+    <a href="#test">Test psaním</a>
+    <a href="#kviz">Kvíz</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ POTÍTKO ============ -->
+<section id="potitko">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">Než začneš</span></div>
+  <h2>Jak o otázce přemýšlet na potítku</h2>
+  <p>Otázka má dvě části a spojuje je <b>kniha</b>. První část vypráví, <b>jak se lidé naučili tisknout</b>. Dlouho se knihy jen ručně opisovaly. Kolem roku 1450 vynalezl <b>Johannes Gutenberg knihtisk</b> – tisk z <b>pohyblivých kovových liter</b>. Potom vznikaly další tiskové techniky: <b>z hloubky</b> (měďryt, hlubotisk), <b>z plochy</b> (litografie, ofset), <b>průtisk</b> (sítotisk) a nakonec <b>digitální tisk</b>. Druhá část říká, <b>co se stane s vytištěnými archy</b>: svážou se do knihy. Knižní vazby se dělí na <b>měkké, polotuhé, tuhé a speciální</b>. <b>Polotuhá vazba</b> stojí mezi měkkou a tuhou – má <b>desky z lehčí lepenky</b>. Patří sem vazba <b>V5</b> a <b>V6 – leporelo</b>.</p>
+  <p>Začni <b>vynálezem knihtisku</b>: kdo, kdy, kde a v čem byl vynález. Pak projdi <b>historii tiskových technik</b> po skupinách: z výšky, z hloubky, z plochy, průtisk a digitální tisk. Ve druhé části <b>rozděl knižní vazby</b>, vysvětli <b>polotuhé vazby</b>, uveď <b>příklady</b> a popiš <b>výrobu vazeb</b> (V5, V3, V4). Nakonec popiš <b>leporelo</b>.</p>
+  <div class="tip"><b class="t">Část otázky už znáš</b>Gutenberga a knihtisk máš podrobně v <a href="../tema-08-barevna-reprodukce/#knihtisk">tématu 8</a>, tisk v Číně v <a href="../tema-01-pismo-a-papir/#tisk-cina">tématu 1</a>, litografii a Senefeldera v <a href="../tema-10-color-management/#b-senefelder">tématu 10</a> a <a href="../tema-09-teorie-barevnosti/#b-historie">tématu 9</a>, měďryt a Karla Klíče v <a href="../tema-11-ctf-ctp-ctpr-cts/#b-historie">tématu 11</a>, historii flexotisku v <a href="../tema-08-barevna-reprodukce/#flexohistorie">tématu 8</a> a sítotisku v <a href="../tema-12-casti-publikace-a-prutisk/#b-sablonovy">tématu 12</a>. Dělení vazeb je v <a href="../tema-03-dtp-studio-a-knizni-vazba/#tabulka-vazeb">tématu 3</a> a <a href="../tema-16-barvove-prostory-a-vazby/#b1">tématu 16</a>, vazby V1 a V2 v <a href="../tema-22-nahled-a-natisk/#z2">tématu 22</a>, vazba V8 v <a href="../tema-16-barvove-prostory-a-vazby/#b5">tématu 16</a>. Tady najdeš <b>krátká shrnutí a prokliky</b>. <b>Nové</b> je hlavně: <a href="#t1">časová osa tiskových technik</a>, <a href="#d3">polotuhé vazby</a>, <a href="#d4">vazba V5</a>, <a href="#v4">výroba vazeb V3 a V4</a> a <a href="#leporelo">leporelo</a>.</div>
+
+  <div class="oneliner k"><span class="lbl">Tvoje úvodní věta</span>„<b>Knihtisk</b> vynalezl <b>Johannes Gutenberg</b> v Mohuči kolem roku <b>1450</b>. Jeho vynálezem byl tisk z <b>pohyblivých kovových liter</b> – každé písmeno se odlilo zvlášť, litery se skládaly do řádků a po tisku se daly použít znovu. Z knihtisku a dalších starých technik se vyvinuly dnešní tiskové techniky. Vytištěné archy se nakonec svážou do knihy. Knižní vazby se dělí na měkké, polotuhé a tuhé. <b>Polotuhá vazba</b> má desky z lehčí lepenky – patří sem vazba <b>V5</b> a <b>leporelo V6</b>.“</div>
+
+  <div class="grid2">
+    <div class="card">
+      <h3 style="margin-top:0">Co si načrtnout na papír (5 minut)</h3>
+      <ol>
+        <li><b>Knihtisk:</b> Gutenberg · Mohuč · kolem 1450 · pohyblivé kovové litery · liteřina · lis · 42řádková bible (1452–1455).</li>
+        <li><b>Časová osa:</b> deskotisk → měďryt (~1420) → knihtisk (~1450) → litografie (1796) → ofset (1904) → sítotisk (1907) → digitální tisk (1993).</li>
+        <li><b>Dělení vazeb:</b> měkké V1–V4 · polotuhé V5–V6 · tuhé V7–V9 · speciální (kroužková, spirálová, hřebenová).</li>
+        <li><b>Výroba a leporelo:</b> blok → obal → spojení a ořez · V5 = blok + desky z lehčí lepenky · V3 skobky shora · V4 nit · leporelo = karton složený cik-cak.</li>
+      </ol>
+      <p class="muted small">Náčrtek je tvůj tahák: když se zasekneš, podíváš se na něj a pokračuješ dál.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Rozvrh 15 minut mluvení</h3>
+      <div class="bar" aria-hidden="true"><i style="flex:1;background:#888"></i><i style="flex:4;background:var(--c)"></i><i style="flex:3;background:var(--m)"></i><i style="flex:3;background:var(--y)"></i><i style="flex:3;background:#1b1c1f"></i><i style="flex:1;background:#888"></i></div>
+      <ul class="timeline">
+        <li><span class="tm">0–1</span><span>Úvod: jak se lidé naučili tisknout a proč se knihy vážou</span></li>
+        <li><span class="tm">1–5</span><span><b>Vynález knihtisku</b> (C): před Gutenbergem, Gutenberg, 6 věcí vynálezu, bible, význam</span></li>
+        <li><span class="tm">5–8</span><span><b>Historie tiskových technik</b> (M): z výšky, z hloubky, z plochy, průtisk, digitál</span></li>
+        <li><span class="tm">8–11</span><span><b>Dělení vazeb</b> (Y): měkké, polotuhé, tuhé, speciální, vazba V5</span></li>
+        <li><span class="tm">11–14</span><span><b>Příklady, výroba vazeb, leporelo</b> (K): V5, V3, V4, leporelo</span></li>
+        <li><span class="tm">14–15</span><span>Závěr: od Gutenbergova lisu k dnešní knize</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAPA ============ -->
+<section id="mapa">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">1 · Myšlenková mapa</span></div>
+  <h2>Mapa otázky ve čtyřech barvách CMYK</h2>
+  <p>Každá větev má jednu tiskovou barvu a <b>mluv v pořadí C → M → Y → K</b>, stejně jako se barvy tisknou. Klepni na heslo a uvidíš, co k němu říct. Když je vybrané jedno heslo, odkaz pod větví tě pošle přímo na jeho podnadpis v souhrnu.</p>
+  <div class="mm-tools">
+    <button class="btn" id="mmOpen">Rozbalit všechna hesla</button>
+    <button class="btn" id="mmClose">Sbalit</button>
+  </div>
+  <div class="mindmap" id="mindmap"></div>
+</section>
+
+<!-- ============ CESTA ============ -->
+<section id="cesta">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Červená nit otázky</span></div>
+  <h2>Cesta knihy: od ručního opisování k dnešní knize</h2>
+  <figure class="pic"><div data-img="cesta"></div><figcaption>Ve středověku se knihy opisovaly ručně, Gutenberg je začal tisknout, dnes se tisknou ofsetem nebo digitálně a potom se svážou.</figcaption></figure>
+  <p>Představ si jednu pohádkovou knížku a pošli ji časem. <b>Ve středověku</b> by ji mnich opisoval brkem na pergamen i rok a existoval by jen jeden kus. <b>Kolem roku 1450</b> by ji Gutenberg vysázel z kovových liter a vytiskl by jich stovky. <b>V 19. století</b> by se tiskla na parních strojích v tisících kusů. <b>Dnes</b> se vytiskne ofsetem nebo digitálně a v knihárně se sváže. Pro nejmenší děti by z ní mohlo být <b>leporelo</b> – skládanka z pevného kartonu, které se dítě jen tak neroztrhne. To je polotuhá vazba V6.</p>
+  <div class="tablewrap" style="--mw:560px"><table>
+    <tr><th>Doba</th><th>Jak kniha vznikla</th><th>Kolik kusů</th></tr>
+    <tr><td>středověk</td><td>ruční opis, deskotisk</td><td>jeden kus za měsíce až roky</td></tr>
+    <tr><td><b>kolem 1450</b></td><td><b>knihtisk</b> – pohyblivé kovové litery, ruční lis</td><td>stovky kusů</td></tr>
+    <tr><td>19. století</td><td>parní rychlolis, rotačka, litografie</td><td>tisíce kusů</td></tr>
+    <tr><td>20. století</td><td>ofset, fotosazba, počítač (DTP)</td><td>desetitisíce kusů</td></tr>
+    <tr><td><b>dnes</b></td><td>ofset nebo digitální tisk + <b>knižní vazba</b></td><td>od jednoho kusu po miliony</td></tr>
+  </table></div>
+</section>
+
+<!-- ============ C: VYNÁLEZ KNIHTISKU ============ -->
+<section id="knihtisk">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">2 · Souhrn · větev C</span></div>
+  <h2>Historický vývoj tisku – vynález knihtisku</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Knihtisk vynalezl <b>Johannes Gutenberg</b> v <b>Mohuči</b> (Německo) kolem roku <b>1450</b>.</li>
+      <li>Vynález = tisk z <b>pohyblivých kovových liter</b>: každé písmeno zvlášť, litery se skládají do řádků a po tisku se použijí znovu. Litery jsou z <b>liteřiny</b> (olovo, cín, antimon).</li>
+      <li>První velká kniha: <b>42řádková bible</b> (1452–1455). Knihy <b>zlevnily</b> a rozšířilo se <b>vzdělání</b>.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Gutenbergův vynález = <span class="L">4× L</span> + B + T: <b>L</b>itery, <b>L</b>iteřina, <b>L</b>icí nástroj, <b>L</b>is + <b>B</b>arva, <b>T</b>amponky.</div>
+
+  <h3 id="h1">Jak se tisklo před Gutenbergem</h3>
+  <figure class="pic"><div data-img="predGut"></div></figure>
+  <ul>
+    <li><b>Rukopisy</b> – knihy ručně opisovali písaři, hlavně <b>mniši v klášterech</b>, husím brkem na pergamen. Opis jedné bible trval i několik let. Kniha byla velmi drahá.</li>
+    <li><b>Deskotisk (xylografie)</b> – celá stránka, text i obrázek, se zrcadlově vyřezala do <b>dřevěné desky</b> a tiskla se <b>z výšky</b>. Takto se tiskly obrázky svatých, hrací karty a tenké blokové knihy. Nevýhoda: jedna deska = jedna stránka, chyba = nová deska.</li>
+    <li><b>Asie</b> – nejstarší datovaná tištěná kniha je čínská <b>Diamantová sútra</b> z roku <b>868</b> (deskotisk). Kolem roku <b>1040</b> sestavil v Číně <b>Pi Šeng</b> pohyblivé znaky z <b>pálené hlíny</b>. V Koreji vytiskli v roce 1377 knihu z kovových znaků. Písmo má ale tisíce znaků, proto se tento způsob tolik nerozšířil.</li>
+  </ul>
+  <p class="small">Podrobně: rukopisy a deskotisk – <a href="../tema-08-barevna-reprodukce/#predgutenberg">téma 8</a> · Pi Šeng a hliněné znaky – <a href="../tema-01-pismo-a-papir/#tisk-cina">téma 1</a> · papyrus, pergamen a papír – <a href="../tema-01-pismo-a-papir/#papir">téma 1</a>.</p>
+
+  <h3 id="h2">Johannes Gutenberg – kdo, kdy a kde</h3>
+  <figure class="pic"><div data-img="gutenberg"></div></figure>
+  <ul>
+    <li><b>Johannes Gutenberg</b> (asi 1400–1468) byl <b>zlatník z Mohuče</b>. Uměl pracovat s kovem – rýt, razit a odlévat. To při vynálezu využil.</li>
+    <li>První pokusy dělal kolem roku <b>1439 ve Štrasburku</b>. Kolem roku <b>1450</b> založil tiskárnu v <b>Mohuči</b>, peníze si půjčil od Johanna Fusta.</li>
+    <li>Na vynálezu pracoval asi <b>16 let</b> (1439–1455). V roce 1455 ho Fust zažaloval kvůli dluhům a tiskárnu převzal.</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#gutenberg">téma 8 – Johannes Gutenberg: 16 let práce</a>.</p>
+
+  <h3 id="h3">V čem spočíval vynález knihtisku</h3>
+  <figure class="pic"><div data-img="vynalez"></div></figure>
+  <p>Gutenberg <b>nevynalezl tisk</b> (deskotisk už existoval) <b>ani lis</b>. Vynalezl <b>celou soustavu</b>, díky které šlo rychle a levně tisknout knihy z <b>pohyblivých kovových liter</b>. Musel vymyslet <b>šest věcí</b>:</p>
+  <div class="grid3">
+    <div class="card"><b>1 · Pohyblivé litery</b><br>Každé písmeno je samostatná <b>litera</b>. Skládají se do řádků a stránek, po tisku se rozeberou a použijí znovu. Všechny mají stejnou výšku.</div>
+    <div class="card"><b>2 · Liteřina</b><br>Slitina <b>olova, cínu a antimonu</b>. Taje při nízké teplotě, rychle tuhne a je dost tvrdá na tlak lisu.</div>
+    <div class="card"><b>3 · Licí nástroj</b><br>Ruční <b>licí nástroj s matricí</b> – rychle se z něj odlijí tisíce úplně stejných písmen.</div>
+    <div class="card"><b>4 · Mastná barva</b><br>Barva ze <b>sazí a lněného oleje</b>. Vodová barva z deskotisku na kovu nedržela.</div>
+    <div class="card"><b>5 · Tamponky</b><br>Kožené míčky na rukojeti – tiskař jimi barvu rovnoměrně „naťukal“ na formu.</div>
+    <div class="card"><b>6 · Tiskařský lis</b><br>Upravil <b>šroubový lis na víno</b>: přidal pojízdný stůl s formou a rám s papírem.</div>
+  </div>
+  <figure class="pic"><div data-img="sazba"></div></figure>
+  <figure class="pic"><div data-img="lis"></div></figure>
+  <h4 id="h3g">🧪 Vyzkoušej si: co vynalezl Gutenberg a co už existovalo?</h4>
+  <div class="game"><div id="gtGame"></div><p class="score small" id="gtScore"></p></div>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#vynalez">šest částí vynálezu</a> · <a href="../tema-08-barevna-reprodukce/#litery">litera a kuželka</a> · <a href="../tema-08-barevna-reprodukce/#liti">odlévání liter</a> · <a href="../tema-08-barevna-reprodukce/#literina">liteřina</a> · <a href="../tema-08-barevna-reprodukce/#lis">tiskařský lis</a> – vše v tématu 8.</p>
+
+  <h3 id="h4">Jak se tisklo v Gutenbergově dílně</h3>
+  <p class="small">Projdi tisk krok za krokem. Šipkami nebo tečkami přepínáš kroky.</p>
+  <div class="stepper" id="dlBox">
+    <div class="sp-top"><span id="dlNo">Krok 1 / 6</span><span class="sp-g"></span></div>
+    <div class="sp-stage" id="dlStage"></div>
+    <h4 class="sp-t" id="dlT"></h4>
+    <p class="sp-d" id="dlD"></p>
+    <div class="sp-nav"><button class="btn" id="dlPrev" type="button">← Zpět</button><div class="sp-dots" id="dlDots"></div><button class="btn pri" id="dlNext" type="button">Další →</button></div>
+    <details class="sp-all"><summary>Zobrazit všechny kroky najednou (přehled)</summary><ol id="dlAll"></ol></details>
+  </div>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#postup">postup tisku ve středověku</a> a <a href="../tema-08-barevna-reprodukce/#forma">příprava tiskové formy</a> – téma 8.</p>
+
+  <h3 id="h5">42řádková bible a první české tisky</h3>
+  <figure class="pic"><div data-img="bible"></div></figure>
+  <ul>
+    <li><b>42řádková bible</b> (1452–1455) je první velká kniha tištěná pohyblivou kovovou sazbou. Každá strana má <b>2 sloupce po 42 řádcích</b>. Vytisklo se asi <b>180 výtisků</b> – na papír i na pergamen.</li>
+    <li>Gutenberg chtěl, aby tištěná kniha vypadala jako drahý rukopis. Proto použil <b>lomené písmo</b>. Červené nadpisy a zdobené <b>iniciály</b> se dokreslovaly ručně.</li>
+    <li><b>Inkunábule (prvotisk)</b> = kniha vytištěná od vynálezu knihtisku do konce roku <b>1500</b>. Z latinského <i>incunabula</i> = kolébka.</li>
+    <li><b>První česká tištěná kniha</b>: <b>Kronika trojánská</b> (Plzeň, kolem roku 1470, tradičně se uvádí 1468). Celá bible česky vyšla poprvé v roce <b>1488</b> (<b>Pražská bible</b>). Jednota bratrská vytiskla <b>Bibli kralickou</b> (1579–1594).</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#bible">téma 8 – 42řádková bible a prvotisky</a> · lomené písmo a vývoj latinky: <a href="../tema-01-pismo-a-papir/#vyvoj">téma 1</a>.</p>
+
+  <h3 id="h6">Jak knihtisk změnil svět</h3>
+  <figure class="pic"><div data-img="vliv"></div></figure>
+  <ul>
+    <li><b>Levnější knihy</b> – místo jednoho opisu stovky stejných výtisků. Knihy si mohli koupit i měšťané a studenti.</li>
+    <li><b>Vzdělání</b> – víc knih, víc škol a víc lidí, kteří umějí číst.</li>
+    <li><b>Šíření myšlenek</b> – tištěné knihy a letáky rychle šířily nové názory (reformace).</li>
+    <li><b>Rozvoj vědy</b> – každý výtisk je stejný, bez chyb z opisování.</li>
+    <li><b>Sjednocení jazyka</b> – tiskaři ustálili pravopis, tisklo se i v jazyce lidu, ne jen latinsky.</li>
+    <li><b>Nová řemesla</b> – písmolijec, sazeč, tiskař, korektor, knihař. Začala <b>polygrafie</b>. Na začátku 17. století vznikly první tištěné noviny.</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#vliv">téma 8 – jak knihtisk změnil svět</a>.</p>
+
+  <h3 id="h7">Knihtisk dříve a dnes</h3>
+  <figure class="pic"><div data-img="drivDnes"></div></figure>
+  <ul>
+    <li><b>Dříve</b>: knihtisk byl <b>hlavní technika</b> pro knihy, noviny i tiskopisy – skoro 500 let. Sazba byla z kovových liter (ručně, později strojně – linotyp, monotyp).</li>
+    <li>Ve 2. polovině 20. století knihtisk <b>vytlačil ofset</b> a místo kovové sazby přišla fotosazba a počítač.</li>
+    <li><b>Dnes</b>: <b>umělecký knihtisk</b> (letterpress) – vizitky, svatební oznámení, přání, bibliofilie. Tiskne se z <b>fotopolymerních desek</b>, hluboký otlak je záměrný efekt. Tiglové stroje se používají na výsek, ražbu a číslování.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Knihtisk (2 body):</b> knihtisk je <b>nejstarší tisková technika</b>, řadí se k technikám <b>tisku z výšky</b>. Jde o metodu tisku ze <b>samostatných libovolně sestavitelných liter</b> – pro reprodukci textu byla vynalezena ruční kovová sazba. <b>Dříve</b> se touto technikou tiskly <b>knihy</b>, <b>dnes</b> se tento pojem používá pro každou tiskovou techniku, při níž se tiskne z vyvýšených reliéfních a sestavitelných liter.</div>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Nebezpečné látky při knihtisku (2 body):</b> tiskové formy už <b>neobsahují olovo, zinek, hořčík a měď</b> a nejsou leptány kyselinou dusičnou a chromovou. Kovové tiskové formy byly nahrazeny <b>fotopolymerními</b>. Knihtiskové barvy už <b>neobsahují VOC</b> (těkavé organické látky).</div>
+  <p class="small">Vývoj knihtisku krok za krokem: <a href="../tema-08-barevna-reprodukce/#vyvoj">téma 8</a> · tisk z výšky a knihtisk dnes: <a href="../tema-08-barevna-reprodukce/#knihtisk">téma 8</a>.</p>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Před vynálezem knihtisku se knihy ručně opisovaly, hlavně v klášterech, a byly velmi drahé. Znal se jen deskotisk – celá stránka se vyřezala do dřevěné desky. Knihtisk vynalezl Johannes Gutenberg, zlatník z Mohuče, kolem roku 1450. Na vynálezu pracoval asi 16 let. Nevynalezl tisk ani lis, ale celou soustavu: pohyblivé kovové litery, které se skládají do řádků a po tisku se použijí znovu, liteřinu ze slitiny olova, cínu a antimonu, ruční licí nástroj, mastnou barvu, tamponky na nanášení barvy a tiskařský lis upravený z lisu na víno. První velkou knihou byla 42řádková bible z let 1452 až 1455. Knihy vytištěné do roku 1500 se jmenují inkunábule. První česká tištěná kniha je Kronika trojánská z Plzně. Knihtisk zlevnil knihy, rozšířil vzdělání a pomohl vědě. Je to nejstarší technika tisku z výšky. Dnes se z fotopolymerních desek tisknou hlavně umělecké tiskoviny, třeba vizitky.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ M: HISTORIE TECHNIK ============ -->
+<section id="techniky">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">2 · Souhrn · větev M</span></div>
+  <h2>Historický vývoj tisku – historie tiskových technik</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Každá skupina tisku má svůj začátek: <b>z výšky</b> – dřevořez a knihtisk, <b>z hloubky</b> – měďryt, <b>z plochy</b> – litografie, <b>průtisk</b> – šablony a sítotisk.</li>
+      <li>Důležité vynálezy: <b>knihtisk ~1450</b> (Gutenberg), <b>litografie 1796</b> (Senefelder), <b>rotační hlubotisk ~1890</b> (Karel Klíč), <b>ofset 1904</b> (Rubel, Hermann).</li>
+      <li><b>19. století</b> = stroje (rychlolis, rotačka, sazecí stroje). <b>20. století</b> = fotografie a počítač (fotosazba, DTP, CtP, <b>digitální tisk</b>).</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 První tiskové formy: <span class="L">D</span>řevo – <span class="L">M</span>ěď – <span class="L">K</span>ámen – <span class="L">Š</span>ablona = z výšky – z hloubky – z plochy – průtisk.</div>
+  <figure class="pic"><div data-img="skupiny"></div></figure>
+
+  <h3 id="t1">🧪 Časová osa tiskových technik</h3>
+  <p class="small">Vyber skupinu a klepni na událost. Uvidíš, co se stalo a kde se o tom dozvíš víc.</p>
+  <div class="sim-ctrl" id="osaBtns" role="group" aria-label="Skupina tisku">
+    <button type="button" data-g="vse" class="on">Vše</button><button type="button" data-g="v">Z výšky</button><button type="button" data-g="h">Z hloubky</button><button type="button" data-g="p">Z plochy</button><button type="button" data-g="s">Průtisk</button><button type="button" data-g="d">Fotografie a počítač</button>
+  </div>
+  <ol class="osa" id="osa"></ol>
+  <div id="osaOut" class="osa-out" aria-live="polite">Klepni na událost na ose.</div>
+  <div class="game" id="ogTGame">
+    <div class="game-h"><b>Hra: seřaď vynálezy od nejstaršího</b><span class="small muted">Klepej na události v pořadí, v jakém vznikly.</span></div>
+    <ol class="og-done" id="ogTDone"></ol>
+    <div class="og-pool" id="ogTPool"></div>
+    <p class="small" id="ogTMsg" aria-live="polite"></p>
+    <button class="btn" id="ogTReset">Zamíchat znovu</button>
+  </div>
+
+  <h3 id="t2">Tisk z výšky: od dřevořezu k flexotisku</h3>
+  <figure class="pic"><div data-img="vyska"></div></figure>
+  <ul>
+    <li><b>Dřevořez a deskotisk</b> – nejstarší způsob tisku. V Číně se tisklo z dřevěných desek už v 7.–9. století, v Evropě kolem roku 1400.</li>
+    <li><b>Knihtisk (~1450)</b> – Gutenbergovy pohyblivé kovové litery. Ruční lis se pak 350 let skoro neměnil.</li>
+    <li><b>19. století – stroje:</b> celokovový lis (~1800), <b>parní rychlolis</b> Friedricha Koeniga (1811–1814), <b>rotační stroj</b> (1846, tisk z kotouče 1865), sazecí stroje <b>linotyp</b> (1886) a <b>monotyp</b> (1887). <b>Autotypie</b> (1882) umožnila tisknout fotografie rastrem.</li>
+    <li><b>Flexotisk</b> se vyvinul z knihtisku. Dříve se mu říkalo <b>gumotisk</b> nebo <b>anilinový tisk</b>. První anilinový tiskový lis byl postaven v roce <b>1890</b> v Anglii, název <b>flexografie</b> se používá od roku <b>1952</b>.</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-08-barevna-reprodukce/#vyvoj">vývoj knihtisku až do současnosti</a> · <a href="../tema-08-barevna-reprodukce/#flexohistorie">historie flexotisku</a> – téma 8 · flexotisk dnes: <a href="../tema-20-firemni-tiskoviny/">téma 20</a>.</p>
+
+  <h3 id="t3">Tisk z hloubky: od mědirytu k hlubotisku</h3>
+  <figure class="pic"><div data-img="hloubka"></div></figure>
+  <ul>
+    <li><b>Měďryt</b> (kolem roku <b>1420</b>, Německo) – nejstarší hlubotisková technika. Rytec vyryje obraz <b>rydlem</b> do měděné destičky, barvu setře z povrchu a pod lisem otiskne. Proslavil ho <b>Albrecht Dürer</b>.</li>
+    <li><b>Lept</b> (od 16. století) – jamky se do kovu nevyrývají, ale <b>vyleptají kyselinou</b>.</li>
+    <li><b>Karel Klíč</b> – český malíř a vynálezce, rodák z <b>Hostinného</b> (Královéhradecký kraj). V roce <b>1878</b> vynalezl <b>heliogravuru</b> (obraz se do mědi přenese fotograficky a vyleptá) a kolem roku <b>1890</b> <b>rotační hlubotisk</b> – měděný válec a stírací nůž (rakle). Tak vznikl dnešní strojní hlubotisk.</li>
+    <li><b>Tamponový tisk</b> – nepřímý tisk z hloubky. Želatinovými tampony potiskovali švýcarští hodináři ciferníky. Rozšířil se v <b>60. letech 20. století</b>, když přišly <b>silikonové tampony</b>.</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-11-ctf-ctp-ctpr-cts/#b-historie">téma 11 – měďryt, Albrecht Dürer, Karel Klíč</a> · hlubotisk: <a href="../tema-18-akcidencni-tiskovina/">téma 18</a> · tamponový tisk: <a href="../tema-19-casopis/#tampon">téma 19</a>.</p>
+
+  <h3 id="t4">Tisk z plochy: od kamene k ofsetu</h3>
+  <figure class="pic"><div data-img="plocha"></div></figure>
+  <ul>
+    <li><b>Litografie (kamenotisk)</b> – vynalezl ji <b>Alois Senefelder</b> v Mnichově v letech <b>1796–1798</b>. Tiskovou formou byl <b>vápencový kámen</b>. Kresba mastnou tuší přijímá barvu, navlhčený kámen kolem ní barvu odpuzuje. Je to <b>přímý tisk</b> – obraz na kameni je <b>zrcadlový</b>.</li>
+    <li>V 19. století byla litografie hlavní technikou pro tisk obrázků, map, not a plakátů. Později kámen nahradila <b>tenká plechová deska na válci</b>.</li>
+    <li><b>Světlotisk</b> – také přímý tisk z plochy. Formou je skleněná deska se <b>světlocitlivou želatinou</b>, tiskne jemné tóny fotografií bez rastru. Dnes se litografie i světlotisk používají jako <b>ruční grafické techniky</b>.</li>
+    <li><b>Ofset (1904)</b> – v USA <b>Ira W. Rubel</b>, v Evropě <b>Kaspar Hermann</b>, rodák z Kynšperku nad Ohří. Mezi desku a papír přidali <b>gumový válec</b> – vznikl <b>nepřímý tisk</b>. Dnes je ofset nejpoužívanější analogová tisková technika.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Litografie a světlotisk (4 body):</b> litografie (<b>kamenotisk</b>) a světlotisk jsou metody <b>přímého tisku</b>, <b>předchůdci ofsetové techniky</b> (tisku z plochy). Dnes se používají jako <b>ruční grafické techniky</b>. Obraz se přenáší rovnou na papír, proto musí být obraz na formě <b>nečitelný</b> (zrcadlový).</div>
+  <p class="small">Podrobně: <a href="../tema-10-color-management/#b-senefelder">téma 10 – Alois Senefelder</a> · <a href="../tema-09-teorie-barevnosti/#b-historie">téma 9 – litografie a vznik ofsetu</a> · ofset dnes: <a href="../tema-23-prebal-knihy/#ofset">téma 23</a>.</p>
+
+  <h3 id="t5">Průtisk: od šablony k sítotisku</h3>
+  <figure class="pic"><div data-img="prutisk"></div></figure>
+  <ul>
+    <li><b>Sítotisk</b> je jedna z <b>nejstarších tiskových technik</b>. Šablony se používaly už v Číně za dynastie Sung (960–1279).</li>
+    <li>V <b>Japonsku</b> se šablony z tenkého papíru lepily na síť z lidských vlasů, později z <b>hedvábí</b> – tak vzniklo <b>síto</b>.</li>
+    <li>Na začátku 20. století byl sítotisk patentován (1907, Anglie). U nás ho začala rozvíjet firma <b>Baťa</b> (1938–1940) pro levnou reklamu. V 60. letech ho proslavil pop art (Andy Warhol).</li>
+  </ul>
+  <p class="small">Podrobně: <a href="../tema-12-casti-publikace-a-prutisk/#b-sablonovy">téma 12 – průtisk, šablony a historie</a> · sítotisk dnes: <a href="../tema-13-bitmapova-a-vektorova-grafika/">téma 13</a>.</p>
+
+  <h3 id="t6">Od fotografie k počítači</h3>
+  <figure class="pic"><div data-img="pocitac"></div></figure>
+  <ul>
+    <li><b>Fotografie (1839)</b> a <b>autotypie (1882)</b> – fotografii jde rozložit na <b>rastrové body</b> a vytisknout.</li>
+    <li><b>Fotosazba</b> (1950–1980) – písmo se exponuje světlem na film. Končí kovová (horká) sazba.</li>
+    <li><b>DTP (1985)</b> – sazba na stolním počítači (Apple Macintosh, PostScript, PageMaker).</li>
+    <li><b>CtF – Computer to Film</b> (80. léta) – data z počítače se v osvitové jednotce osvítí na <b>film</b> a film se pak kopíruje na tiskovou desku. Dva kroky: data → film → deska.</li>
+    <li><b>CtP – Computer to Plate</b> (90. léta) – laser osvítí <b>desku přímo z dat</b>, film už není potřeba. Jeden krok: data → deska.</li>
+    <li><b>Digitální tisk</b> – tiskne přímo z dat <b>bez tiskové formy</b>. Základ položil vynález <b>elektrografie (1938)</b>. První digitální barevné tiskové stroje (Indigo, Xeikon) se objevily v roce <b>1993</b>.</li>
+  </ul>
+  <p class="small">Podrobně: vývoj sazby – <a href="../tema-08-barevna-reprodukce/#vyvoj">téma 8</a> · DTP studio – <a href="../tema-03-dtp-studio-a-knizni-vazba/">téma 3</a> · <a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctf">CtF</a> a <a href="../tema-11-ctf-ctp-ctpr-cts/#a-ctp">CtP</a> – téma 11 · digitální tisk – <a href="../tema-17-typografie-a-tisk/#digitalni">téma 17</a>.</p>
+  <h4 id="t6g">🧪 Vyzkoušej si: kdo to vynalezl?</h4>
+  <div class="game"><div id="kdoGame"></div><p class="score small" id="kdoScore"></p></div>
+  <details class="qa"><summary>Může padnout: Proč se ofset vyvinul z litografie?</summary><div class="ans">Obě techniky jsou <b>tisk z plochy</b> a využívají, že se <b>mastnota a voda odpuzují</b>. U litografie se tiskne přímo z kamene, obraz na kameni je proto zrcadlový a kámen se rychle opotřebí. Ofset přidal <b>gumový válec</b>: deska se nedotýká papíru, méně se opotřebí a guma se přizpůsobí i hrubšímu papíru. Tisk je <b>nepřímý</b> a obraz na desce je čitelný.</div></details>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Nejstarší je tisk z výšky – dřevořez a deskotisk, potom Gutenbergův knihtisk kolem roku 1450. V 19. století přišly stroje: parní rychlolis, rotačka a sazecí stroje linotyp a monotyp. Z knihtisku se vyvinul flexotisk, dříve gumotisk. Nejstarší technikou tisku z hloubky je měďryt z doby kolem roku 1420. Český vynálezce Karel Klíč vynalezl heliogravuru a kolem roku 1890 rotační hlubotisk s měděným válcem a raklí. K tisku z hloubky patří i tamponový tisk. Tisk z plochy začal litografií – vynalezl ji Alois Senefelder v roce 1796, tiskovou formou byl kámen. Litografie a světlotisk jsou přímý tisk, předchůdci ofsetu. Ofset vznikl v roce 1904 – přidal gumový válec, a proto je to nepřímý tisk. Průtisk začal šablonami v Číně a Japonsku, ze kterých se vyvinul sítotisk. Ve 20. století přišla fotosazba a počítačová sazba DTP. Tiskové desky se nejdřív dělaly přes film – CtF, potom laser osvítil desku přímo z dat – CtP. Nakonec přišel digitální tisk bez tiskové formy.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ Y: DĚLENÍ VAZEB ============ -->
+<section id="deleni">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">2 · Souhrn · větev Y</span></div>
+  <h2>Polotuhé knižní vazby – dělení knižních vazeb</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Knižní vazba</b> = postup, kterým se z listů a složek vytvoří <b>knižní blok</b>, a <b>obal</b>, který ho chrání.</li>
+      <li>Dělení: <b>měkké V1–V4</b>, <b>polotuhé V5–V6</b>, <b>tuhé V7–V9</b> a <b>speciální</b> (kroužková, spirálová, hřebenová).</li>
+      <li><b>Polotuhá vazba</b> stojí mezi měkkou a tuhou: <b>desky z lehčí lepenky</b> s papírovým potahem, hřbet bývá přelepený plátnem. Patří sem <b>V5</b> a <b>V6 – leporelo</b>.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Čím vyšší číslo, tím tvrdší vazba: <span class="L">1–4</span> měkké · <span class="L">5–6</span> polotuhé · <span class="L">7–9</span> tuhé.</div>
+
+  <h3 id="d1">Co je knižní vazba</h3>
+  <figure class="pic"><div data-img="vazba"></div></figure>
+  <ul>
+    <li>Knižní vazbou rozumíme 1) <b>postup</b>, kterým se z jednotlivých listů nebo složek vytvoří pevný celek – <b>knižní blok</b>, a 2) <b>obal</b>, který knihu chrání a zdobí.</li>
+    <li>Kniha se váže, aby listy držely pohromadě, byly ve správném pořadí a kniha vydržela dlouhé používání.</li>
+  </ul>
+  <p class="small">Proč knihu vážeme: <a href="../tema-02-polygraficka-montaz-a-knihy/#duvod-vazby">téma 2</a> · co je knižní vazba: <a href="../tema-03-dtp-studio-a-knizni-vazba/#tabulka-vazeb">téma 3</a>.</p>
+
+  <h3 id="d2">Dělení knižních vazeb</h3>
+  <figure class="pic"><div data-img="deleni"></div></figure>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th>Skupina</th><th>Vazby</th><th>Obal</th></tr>
+    <tr><td><b>měkké</b></td><td>V1 sešitová, V2 lepená, V3 bloková, V4 šitá</td><td>papírová nebo kartonová obálka</td></tr>
+    <tr><td><b>polotuhé</b></td><td><b>V5 polotuhá vazba</b>, <b>V6 leporelo</b></td><td>desky z lehčí lepenky, karton</td></tr>
+    <tr><td><b>tuhé</b></td><td>V7 poloplátěná, V8 s jednodílným potahem, V9 s plastovými deskami</td><td>desky z tuhé lepenky nebo plastu</td></tr>
+    <tr><td><b>speciální</b></td><td>kroužková, spirálová, hřebenová</td><td>listy s otvory, kroužky nebo spirála</td></tr>
+  </table></div>
+  <ul>
+    <li>Podle <b>spojení bloku</b> se vazby dělí na <b>šité</b> (drátem nebo nití) a <b>lepené</b>.</li>
+    <li>Měkké vazby (hlavně V1, V2 a V3) se používají také pro <b>časopisy</b>.</li>
+  </ul>
+  <p class="small">Přehled vazeb V1–V9 s fotografiemi: <a href="../tema-03-dtp-studio-a-knizni-vazba/#tabulka-vazeb">téma 3</a> · měkké vazby: <a href="../tema-22-nahled-a-natisk/#d2">téma 22</a> · tuhé vazby: <a href="../tema-16-barvove-prostory-a-vazby/#b2">téma 16</a>.</p>
+
+  <h3 id="d3">Polotuhé vazby – co to je</h3>
+  <figure class="pic"><div data-img="polotuhe"></div></figure>
+  <ul>
+    <li><b>Polotuhá vazba</b> je <b>mezi měkkou a tuhou</b> vazbou. Je pevnější než měkká vazba a levnější než tuhá.</li>
+    <li>Má <b>desky z lehčí (tenčí) lepenky</b> s <b>papírovým potahem</b>. <b>Hřbet</b> bývá <b>přelepený plátnem</b>, které desky spojuje.</li>
+    <li>Na rozdíl od tuhé vazby nemá <b>silné desky s drážkou</b> a blok není zavěšený přes předsádky jako u V8.</li>
+    <li>Patří sem <b>V5 – polotuhá vazba</b> a <b>V6 – dětské skládanky (leporela)</b>.</li>
+  </ul>
+
+  <h3 id="d4">Vazba V5 – polotuhá vazba</h3>
+  <figure class="pic"><div data-img="v5"></div></figure>
+  <ul>
+    <li>Listy nebo složky se snesou <b>na sebe</b> a blok se buď <b>slepí</b> (jako V2), nebo <b>sešije nití</b> (jako V4).</li>
+    <li>Blok se spojí s <b>deskami z lehčí lepenky</b>. Desky jsou mírně <b>odsazené od hřbetu</b> a potažené papírem, hřbet je přelepený plátnem.</li>
+    <li>Dříve se tak vázaly levnější knihy a učebnice. <b>Dnes se vazba V5 téměř nepoužívá</b> – nahradila ji levnější lepená vazba V2, nebo odolnější tuhá vazba V8.</li>
+  </ul>
+
+  <h3 id="d5">Vazba V6 – leporelo</h3>
+  <p><b>Leporelo</b> je skládanka z <b>kartonu nebo lepenky</b>, složená <b>harmonikově (cik-cak)</b>. Listy tvoří jeden souvislý pás. Podrobně: <a href="#leporelo">Polotuhé knižní vazby – leporelo</a>.</p>
+
+  <h3 id="d6">Měkká, polotuhá a tuhá vazba – porovnání</h3>
+  <div class="tablewrap" style="--mw:620px"><table>
+    <tr><th></th><th>Měkká</th><th>Polotuhá</th><th>Tuhá</th></tr>
+    <tr><td><b>obal</b></td><td>papírová nebo kartonová obálka</td><td>desky z lehčí lepenky, karton</td><td>desky z tuhé lepenky nebo plastu</td></tr>
+    <tr><td><b>pevnost</b></td><td>nejmenší</td><td>střední</td><td>největší</td></tr>
+    <tr><td><b>cena</b></td><td>nejnižší</td><td>střední</td><td>nejvyšší</td></tr>
+    <tr><td><b>příklady</b></td><td>časopis, katalog, paperback</td><td>leporelo, dříve levné knihy</td><td>encyklopedie, kronika, dárková kniha</td></tr>
+  </table></div>
+  <h4 id="d6g">🧪 Vyzkoušej si: do které skupiny vazba patří?</h4>
+  <div class="game"><div id="skGame"></div><p class="score small" id="skScore"></p></div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Knižní vazba je postup, kterým se z listů nebo složek vytvoří knižní blok, a obal, který knihu chrání. Vazby se dělí na měkké V1 až V4, polotuhé V5 a V6, tuhé V7 až V9 a speciální, například kroužkovou, spirálovou nebo hřebenovou. Čím vyšší číslo, tím tvrdší vazba. Polotuhá vazba stojí mezi měkkou a tuhou – má desky z lehčí lepenky s papírovým potahem a hřbet bývá přelepený plátnem. Patří sem vazba V5, u které je blok slepený nebo sešitý nití a spojený s lehkými deskami. Dnes se už skoro nepoužívá. Druhou polotuhou vazbou je V6 – leporelo, harmonikově složená skládanka z kartonu.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ K: PŘÍKLADY A VÝROBA ============ -->
+<section id="vyroba">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">2 · Souhrn · větev K</span></div>
+  <h2>Polotuhé knižní vazby – příklady a výroba vazeb</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li>Každá vazba má typické výrobky: <b>V1</b> časopisy a programy, <b>V2</b> paperbacky a katalogy, <b>V4</b> kvalitní brožované knihy, <b>V5</b> dříve levnější knihy, <b>V6</b> dětská leporela, <b>V8</b> knihy na roky.</li>
+      <li>Výroba každé vazby má <b>3 kroky</b>: zpracovat <b>knižní blok</b> → připravit <b>obal</b> (obálku nebo desky) → <b>spojit a oříznout</b>.</li>
+      <li><b>V5</b>: blok se slepí nebo sešije nití, spojí se s deskami z lehčí lepenky, potáhne se a ořízne.</li>
+    </ol>
+  </div>
+
+  <h3 id="v1">Příklady vazeb</h3>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th>Vazba</th><th>Název</th><th>Příklady výrobků</th></tr>
+    <tr><td>V1</td><td>sešitová měkká vazba</td><td>časopisy, programy, brožury, sešity</td></tr>
+    <tr><td>V2</td><td>lepená měkká vazba</td><td>paperbacky, katalogy, silnější časopisy</td></tr>
+    <tr><td>V3</td><td>bloková měkká vazba</td><td>bloky, formuláře, sešity – dnes málo</td></tr>
+    <tr><td>V4</td><td>šitá měkká vazba</td><td>kvalitní brožované knihy, učebnice, velké katalogy</td></tr>
+    <tr><td><b>V5</b></td><td><b>polotuhá vazba</b></td><td><b>dříve levnější knihy a učebnice – dnes výjimečně</b></td></tr>
+    <tr><td><b>V6</b></td><td><b>leporelo</b></td><td><b>knížky pro nejmenší děti, umělecké knižní vazby</b></td></tr>
+    <tr><td>V7</td><td>poloplátěná tuhá vazba</td><td>klasické knihy, kroniky</td></tr>
+    <tr><td>V8</td><td>tuhá vazba s jednodílným potahem</td><td>romány, encyklopedie, dárkové knihy</td></tr>
+    <tr><td>V9</td><td>tuhá vazba s plastovými deskami</td><td>diáře, ceníky, menu</td></tr>
+  </table></div>
+
+  <h3 id="v2">Výroba vazby: blok – obal – spojení</h3>
+  <figure class="pic"><div data-img="triKroky"></div></figure>
+  <ul>
+    <li><b>1. Knižní blok</b> – snesení složek (do sebe nebo na sebe) a spojení: drátem, nití nebo lepidlem.</li>
+    <li><b>2. Obal</b> – rýhovaná obálka (měkké vazby), nebo desky z lepenky (polotuhé a tuhé vazby).</li>
+    <li><b>3. Spojení a ořez</b> – blok se spojí s obalem a ořízne se – obvykle ze tří stran (trojřez).</li>
+  </ul>
+  <p class="small">Snášení složek do sebe × na sebe: <a href="../tema-22-nahled-a-natisk/#z1">téma 22</a> · řezání a trojřez: <a href="../tema-02-polygraficka-montaz-a-knihy/#rezani">téma 2</a>.</p>
+
+  <h3 id="v3">Výroba vazby V5</h3>
+  <p class="small">Projdi výrobu krok za krokem.</p>
+  <div class="stepper" id="v5Box">
+    <div class="sp-top"><span id="v5No">Krok 1 / 7</span><span class="sp-g"></span></div>
+    <div class="sp-stage" id="v5Stage"></div>
+    <h4 class="sp-t" id="v5T"></h4>
+    <p class="sp-d" id="v5D"></p>
+    <div class="sp-nav"><button class="btn" id="v5Prev" type="button">← Zpět</button><div class="sp-dots" id="v5Dots"></div><button class="btn pri" id="v5Next" type="button">Další →</button></div>
+    <details class="sp-all"><summary>Zobrazit všechny kroky najednou (přehled)</summary><ol id="v5All"></ol></details>
+  </div>
+
+  <h3 id="v4">Výroba vazby V3 – bloková měkká vazba</h3>
+  <figure class="pic"><div data-img="v3"></div></figure>
+  <ul>
+    <li>Blok se <b>sešije drátěnými skobkami shora</b> – naplocho, napříč celým knižním blokem, blízko hřbetu.</li>
+    <li>Sešitý blok se <b>zavěsí do 4× rýhované obálky</b> a <b>ořízne ze tří stran</b>.</li>
+    <li>Kniha se špatně otevírá, protože skobky drží listy u hřbetu. Dnes se používá málo.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazba V3 (4 body):</b> název: <b>bloková měkká vazba (bloková brožura)</b>. Postup výroby: <b>sešití drátěnými skobkami shora</b> (napříč knižním blokem) → <b>zavěšení do 4× rýhované obálky</b> → <b>ořez ze tří stran</b>.</div>
+
+  <h3 id="v5">Výroba vazby V4 – šitá měkká vazba</h3>
+  <figure class="pic"><div data-img="v4"></div></figure>
+  <ul>
+    <li>Složky se <b>sešijí nití</b> na <b>niťovce</b> (bez gázu), nebo se jednotlivé složky sešijí ve hřbetu <b>tavnou nití</b> už při skládání.</li>
+    <li>Hřbet se <b>zaklíží</b> a <b>zalisuje</b>, blok se <b>zavěsí do 4× rýhované obálky</b> a <b>ořízne ze tří stran</b>.</li>
+    <li>Je to <b>nejpevnější měkká vazba</b> – šitý blok vydrží jako u tuhé vazby V8.</li>
+  </ul>
+  <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Vazba V4 (4 body):</b> název: <b>šitá měkká vazba (šitá brožura)</b>. Postup výroby: <b>šití knižního bloku na niťovce nití bez gázu</b> nebo šití jednotlivých složek ve hřbetu <b>tavnou nití</b> při skládání → <b>zaklížení a zalisování hřbetu</b> → <b>zavěšení do 4× rýhované obálky</b> → <b>ořez ze tří stran</b>.</div>
+  <div class="game" id="ogVGame">
+    <div class="game-h"><b>Hra: seřaď výrobu vazby V4</b><span class="small muted">Klepej na kroky v pořadí, v jakém následují.</span></div>
+    <ol class="og-done" id="ogVDone"></ol>
+    <div class="og-pool" id="ogVPool"></div>
+    <p class="small" id="ogVMsg" aria-live="polite"></p>
+    <button class="btn" id="ogVReset">Zamíchat znovu</button>
+  </div>
+
+  <h3 id="v6">Výroba vazeb V1, V2 a V8</h3>
+  <div class="tablewrap" style="--mw:600px"><table>
+    <tr><th>Vazba</th><th>Výroba v kostce</th><th>Podrobně</th></tr>
+    <tr><td>V1</td><td>složky do sebe → 1× rýhovaná obálka → drátěné skobky ve hřbetu → ořez ze tří stran</td><td><a href="../tema-22-nahled-a-natisk/#z2">téma 22</a></td></tr>
+    <tr><td>V2</td><td>složky na sebe → odfrézování hřbetu → lepidlo → 4× rýhovaná obálka → ořez ze tří stran</td><td><a href="../tema-22-nahled-a-natisk/#z4">téma 22</a></td></tr>
+    <tr><td>V8</td><td>šitý blok s předsádkami → desky s jednodílným potahem → zavěšení bloku do desek</td><td><a href="../tema-16-barvove-prostory-a-vazby/#b5">téma 16</a></td></tr>
+  </table></div>
+  <details class="qa"><summary>Může padnout: Čím se liší vazba V3 od vazby V1?</summary><div class="ans">Obě se šijí <b>drátěnými skobkami</b>. U <b>V1</b> se složky vloží <b>do sebe</b> a skobky se nastřelí <b>do hřbetu</b> (v lomu), obálka je rýhovaná <b>1×</b>. U <b>V3</b> se blok sešije skobkami <b>shora, naplocho</b> přes celý blok blízko hřbetu a pak se zavěsí do <b>4× rýhované</b> obálky. Kniha V3 se proto hůř otevírá.</div></details>
+  <details class="qa"><summary>Může padnout: Čím se liší vazba V5 od vazby V8?</summary><div class="ans">Obě mají desky z lepenky. <b>V5</b> má desky z <b>lehčí (tenčí) lepenky</b>, odsazené od hřbetu a spojené přelepeným plátnem – je to <b>polotuhá</b> vazba. <b>V8</b> má desky z <b>tuhé lepenky</b> s jednodílným potahem, drážku a blok zavěšený přes předsádky – je to <b>tuhá</b> vazba. Podrobně o V8: <a href="../tema-16-barvove-prostory-a-vazby/#b5">téma 16</a>.</div></details>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Každá vazba má typické výrobky: sešitová V1 časopisy a programy, lepená V2 paperbacky a katalogy, šitá V4 kvalitní brožované knihy, polotuhá V5 dříve levnější knihy, V6 dětská leporela a tuhá V8 knihy na roky. Výroba vazby má vždy tři kroky: zpracovat knižní blok, připravit obal a obojí spojit a oříznout. U vazby V5 se listy nebo složky snesou na sebe a blok se slepí, nebo sešije nití. Spojí se s deskami z lehčí lepenky, které jsou mírně odsazené od hřbetu. Ořízne se předek, desky se potáhnou papírem, hřbet se přelepí plátnem a nakonec se ořízne hlava a pata. Bloková vazba V3 se sešije drátěnými skobkami shora, zavěsí se do čtyřikrát rýhované obálky a ořízne ze tří stran. Šitá vazba V4 se šije nití na niťovce, hřbet se zaklíží a zalisuje, blok se zavěsí do čtyřikrát rýhované obálky a ořízne ze tří stran.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ K: LEPORELO ============ -->
+<section id="leporelo">
+  <div class="sec-head"><span class="dot k"></span><span class="kicker">2 · Souhrn · větev K</span></div>
+  <h2>Polotuhé knižní vazby – leporelo</h2>
+  <div class="top3">
+    <h4>⭐ Když si zapamatuješ jen tohle:</h4>
+    <ol>
+      <li><b>Leporelo</b> (vazba <b>V6</b>) = skládanka z <b>kartonu nebo lepenky</b>, složená <b>harmonikově (cik-cak)</b>. Listy tvoří jeden souvislý pás.</li>
+      <li>Výroba: kartonové listy se <b>potáhnou potištěným papírem</b> a spojí se pružným hřbetem – <b>pantem z plátna nebo papíru</b>. Potom se složí a oříznou.</li>
+      <li>Použití: hlavně <b>knížky pro nejmenší děti</b> – pevné listy, velké obrázky, málo textu. Dále <b>umělecké knižní vazby</b> – knihy s uměleckým záměrem.</li>
+    </ol>
+  </div>
+  <div class="mnemo">🧠 Leporelo = <span class="L">h</span>armonika: roztáhneš – je to dlouhý obraz, složíš – je to knížka.</div>
+
+  <h3 id="l1">Co je leporelo</h3>
+  <figure class="pic"><div data-img="leporelo"></div></figure>
+  <ul>
+    <li><b>Leporelo</b> je polotuhá vazba <b>V6</b>. Norma ho uvádí jako <b>dětskou skládanku</b>.</li>
+    <li>Listy z pevného <b>kartonu nebo lepenky</b> jsou spojené <b>v jeden pás</b> a složené <b>harmonikově</b> – jeden ohyb dopředu, další dozadu.</li>
+    <li>Leporelo jde <b>listovat jako knížku</b>, nebo <b>roztáhnout</b> a postavit – pak je vidět celý obraz najednou.</li>
+    <li><b>Název</b> je podle <b>Leporella</b>, sluhy z Mozartovy opery <b>Don Giovanni</b> (premiéra v Praze v roce 1787). Leporello v opeře rozloží dlouhý seznam složený jako harmonika.</li>
+  </ul>
+
+  <h3 id="l2">🧪 Slož si leporelo</h3>
+  <p class="small">Posuvníkem leporelo skládáš a rozkládáš. Zelené čáry jsou panty, které spojují listy.</p>
+  <div class="ctrl"><label for="lepRange">Rozložené ↔ složené</label><input type="range" id="lepRange" min="0" max="100" value="25"><output id="lepVal"></output></div>
+  <div class="svgfig" id="lepSvg" style="max-width:620px;margin:0 auto"></div>
+  <div class="ctrl"><label for="lepN">Počet listů</label><input type="range" id="lepN" min="3" max="8" value="6"><output id="lepNVal"></output></div>
+
+  <h3 id="l3">Z čeho je leporelo</h3>
+  <ul>
+    <li><b>Listy</b> – pevný <b>karton nebo lepenka</b>. Malé dítě je neroztrhne ani neohne.</li>
+    <li><b>Potah</b> – potištěný papír, často <b>laminovaný nebo lakovaný</b>, aby šel otřít.</li>
+    <li><b>Pant (hřbet)</b> – pruh <b>plátna nebo papíru</b>, který listy pružně spojuje.</li>
+    <li>U knížek pro malé děti se vyseknou <b>zaoblené rohy</b>, aby se dítě neporanilo.</li>
+  </ul>
+
+  <h3 id="l4">Výroba leporela</h3>
+  <figure class="pic"><div data-img="lepVyroba"></div></figure>
+  <div class="flow">
+    <div class="step c"><div class="no">1</div><div class="nm">Tisk potahu</div><div class="ds">archový ofset</div></div>
+    <div class="step m"><div class="no">2</div><div class="nm">Laminace</div><div class="ds">nebo lakování</div></div>
+    <div class="step y"><div class="no">3</div><div class="nm">Kašírování</div><div class="ds">potah na karton</div></div>
+    <div class="step k"><div class="no">4</div><div class="nm">Nařezání</div><div class="ds">jednotlivé listy</div></div>
+    <div class="step c"><div class="no">5</div><div class="nm">Spojení pantem</div><div class="ds">plátno nebo papír</div></div>
+    <div class="step m"><div class="no">6</div><div class="nm">Složení</div><div class="ds">harmonikově</div></div>
+    <div class="step y"><div class="no">7</div><div class="nm">Ořez</div><div class="ds">i zaoblené rohy</div></div>
+  </div>
+  <ul>
+    <li>Potištěný potah se <b>nakašíruje</b> (nalepí) na karton nebo lepenku. Pak se nařežou jednotlivé listy.</li>
+    <li>Listy se spojí <b>pantem</b> z plátna nebo papíru, složí se harmonikově a oříznou.</li>
+    <li>Jednodušší leporela se vyrábějí z <b>jednoho dlouhého pásu kartonu</b>, který se orýhuje (biguje) a složí.</li>
+  </ul>
+  <p class="small">Kašírování: <a href="../tema-02-polygraficka-montaz-a-knihy/#kasirovani">téma 2</a> · laminace a lakování: <a href="../tema-23-prebal-knihy/#z2">téma 23</a> · rýhování (bigování): <a href="../tema-22-nahled-a-natisk/#z5">téma 22</a>.</p>
+  <div class="game" id="ogLGame">
+    <div class="game-h"><b>Hra: seřaď výrobu leporela</b><span class="small muted">Klepej na kroky v pořadí, v jakém následují.</span></div>
+    <ol class="og-done" id="ogLDone"></ol>
+    <div class="og-pool" id="ogLPool"></div>
+    <p class="small" id="ogLMsg" aria-live="polite"></p>
+    <button class="btn" id="ogLReset">Zamíchat znovu</button>
+  </div>
+
+  <h3 id="l5">Použití leporela</h3>
+  <figure class="pic"><div data-img="lepPouziti"></div></figure>
+  <ul>
+    <li>Leporela jsou hlavně <b>knížky pro nejmenší děti</b> – zvířátka, první slova, říkanky, krátké pohádky.</li>
+    <li><b>Pevné listy z kartonu</b> vydrží žmoulání a ohýbání, laminovaný potah jde otřít.</li>
+    <li><b>Umělecké knižní vazby</b> – knihy s uměleckým záměrem (autorské a výtvarné knihy). Výtvarník využije, že leporelo jde listovat i rozložit – celé dílo pak působí jako jeden dlouhý obraz.</li>
+  </ul>
+  <details class="qa"><summary>Může padnout: Proč je leporelo polotuhá vazba?</summary><div class="ans">Listy leporela jsou z <b>kartonu nebo lepenky</b>, takže jsou pevnější než měkká papírová obálka. Nejsou to ale <b>tuhé desky</b> s knižním blokem uvnitř jako u tuhé vazby. Proto leporelo patří mezi <b>polotuhé vazby</b> – stojí mezi měkkou a tuhou.</div></details>
+  <div class="warn"><b class="t">Pozor: průvodce, mapy a panoramata nejsou leporela</b>Skládací průvodce, mapy a panoramata jsou <b>skládačky</b> – například <b>DL letáky</b>. Vytisknou se na <b>větší formát papíru</b> a složí se <b>v lomech</b> (třeba harmonikově – zig-zag lom). Jsou z <b>papíru</b>, nemají pant a <b>nejsou to knižní vazby</b>. Leporelo je z <b>kartonu nebo lepenky</b>, listy spojuje pant a patří mezi <b>polotuhé knižní vazby</b>. Letáky: <a href="../tema-21-propagacni-tiskoviny/">téma 21</a> · druhy lomů: <a href="../tema-02-polygraficka-montaz-a-knihy/#lomy">téma 2</a>.</div>
+  <div class="say"><b class="t">Řekni u zkoušky</b>„Leporelo je polotuhá vazba V6 – dětská skládanka. Je z pevného kartonu nebo lepenky a listy tvoří jeden souvislý pás složený harmonikově, cik-cak. Jde listovat jako knížka, nebo roztáhnout a postavit. Vyrábí se tak, že se potah vytiskne ofsetem, zalaminuje a nakašíruje na karton. Nařežou se listy, spojí se pantem z plátna nebo papíru, složí se a oříznou, u dětských knížek se zaoblenými rohy. Jednodušší leporela jsou z jednoho dlouhého pásu kartonu, který se orýhuje a složí. Leporela jsou hlavně knížky pro nejmenší děti, dále umělecké knižní vazby – knihy s uměleckým záměrem. Pozor – skládací průvodce a mapy nejsou leporela, ale papírové skládačky složené v lomech. Název je podle Leporella, sluhy z Mozartovy opery Don Giovanni.“</div>
+  <a class="ret" href="#mapa" data-ret>↑ zpět na myšlenkovou mapu</a>
+</section>
+
+<!-- ============ ŠVP ============ -->
+<section id="svp">
+  <div class="sec-head"><span class="dot c"></span><span class="kicker">Podle ŠVP</span></div>
+  <h2>Co musíš umět (odškrtej si)</h2>
+  <p class="muted">Technologie 1. roč. (historie – Gutenberg, vývoj tiskových technik), Všeobecná polygrafie 1. roč. (principy tisku z výšky, z plochy, z hloubky, průtisk), 2. roč. (historie jednotlivých tiskových technik) a 3. roč. (knihařská výroba – operace, knižní vazby, materiály, historie vazby).</p>
+  <ul class="check" id="svpList">
+    <li><input type="checkbox" id="s1"><label for="s1">Popíšu, <b>jak vznikaly knihy před Gutenbergem</b> (rukopisy, deskotisk, Čína).</label><a class="svp-go" href="#h1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s2"><label for="s2">Řeknu, <b>kdo, kdy a kde vynalezl knihtisk</b>.</label><a class="svp-go" href="#h2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s3"><label for="s3">Vysvětlím, <b>v čem spočíval vynález knihtisku</b> (6 věcí).</label><a class="svp-go" href="#h3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s4"><label for="s4">Popíšu <b>postup tisku v Gutenbergově dílně</b>.</label><a class="svp-go" href="#h4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s5"><label for="s5">Popíšu <b>42řádkovou bibli</b>, vysvětlím pojem <b>inkunábule</b> a znám první český tisk.</label><a class="svp-go" href="#h5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s6"><label for="s6">Vysvětlím, <b>jak knihtisk změnil svět</b>.</label><a class="svp-go" href="#h6">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s7"><label for="s7">Porovnám <b>knihtisk dříve a dnes</b>.</label><a class="svp-go" href="#h7">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s8"><label for="s8">Seřadím hlavní vynálezy na <b>časové ose</b>.</label><a class="svp-go" href="#t1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s9"><label for="s9">Popíšu <b>historii tisku z výšky</b> (dřevořez, knihtisk, stroje, flexotisk).</label><a class="svp-go" href="#t2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s10"><label for="s10">Popíšu <b>historii tisku z hloubky</b> (měďryt, Karel Klíč, tamponový tisk).</label><a class="svp-go" href="#t3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s11"><label for="s11">Popíšu <b>historii tisku z plochy</b> – litografie, světlotisk, vznik ofsetu.</label><a class="svp-go" href="#t4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s12"><label for="s12">Popíšu <b>historii průtisku</b> (šablony, sítotisk).</label><a class="svp-go" href="#t5">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s13"><label for="s13">Popíšu cestu <b>od fotografie k počítači</b> a vznik digitálního tisku.</label><a class="svp-go" href="#t6">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s14"><label for="s14">Vysvětlím, <b>co je knižní vazba</b>.</label><a class="svp-go" href="#d1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s15"><label for="s15">Rozdělím <b>knižní vazby</b> na měkké, polotuhé, tuhé a speciální.</label><a class="svp-go" href="#d2">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s16"><label for="s16">Vysvětlím, <b>co je polotuhá vazba</b>.</label><a class="svp-go" href="#d3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s17"><label for="s17">Popíšu <b>vazbu V5</b>.</label><a class="svp-go" href="#d4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s18"><label for="s18">Uvedu <b>příklady výrobků</b> pro jednotlivé vazby.</label><a class="svp-go" href="#v1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s19"><label for="s19">Popíšu <b>výrobu vazby V5</b>.</label><a class="svp-go" href="#v3">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s20"><label for="s20">Popíšu <b>výrobu vazeb V3 a V4</b>.</label><a class="svp-go" href="#v4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s21"><label for="s21">Vysvětlím, <b>co je leporelo</b> a odkud má název.</label><a class="svp-go" href="#l1">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s22"><label for="s22">Popíšu <b>materiál a výrobu leporela</b>.</label><a class="svp-go" href="#l4">→ kde to najdu</a></li>
+    <li><input type="checkbox" id="s23"><label for="s23">Uvedu, <b>k čemu se leporelo používá</b>.</label><a class="svp-go" href="#l5">→ kde to najdu</a></li>
+  </ul>
+  <p class="small muted" id="svpCount"></p>
+</section>
+
+<!-- ============ TEST PSANÍM ============ -->
+<section id="test">
+  <div class="sec-head"><span class="dot m"></span><span class="kicker">Ověř se · 1</span></div>
+  <h2>Test psaním: odpověz vlastními slovy</h2>
+  <p>Otázky odpovídají <b>písemnému testu</b> a ústní zkoušce. Napiš odpověď a klepni na <b>Vyhodnotit</b>. Uvidíš, co jsi zmínil/a ✔, co ti chybí, případné chyby a vzorovou odpověď. Body označené <span class="star">★</span> jsou nejdůležitější.</p>
+  <div class="tip"><b class="t">Jak na to</b>Piš celé věty, klidně s chybami v pravopisu. Test hledá <b>odborné pojmy a souvislosti</b>. Odpověď se průběžně ukládá v tomto prohlížeči.</div>
+  <div id="writeTest"></div>
+</section>
+
+<!-- ============ KVÍZ ============ -->
+<section id="kviz">
+  <div class="sec-head"><span class="dot y"></span><span class="kicker">Ověř se · 2</span></div>
+  <h2>Rychlý kvíz</h2>
+  <p><span id="qCount"></span> otázek. Klepni na odpověď a hned uvidíš vysvětlení.</p>
+  <div id="quiz"></div>
+  <p class="score" id="score"></p>
+  <button class="btn" id="quizReset">Zkusit znovu</button>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cmyk-bar" style="margin-bottom:14px;border-radius:3px"></div>
+    Ústní zkouška · obor Reprodukční grafik (34-53-H/01) · Téma č. 24.<br>
+    Zpracováno z podkladů vyučující k písemné a ústní zkoušce a podle ŠVP. Schémata jsou zjednodušená. Letopočty jsou zaokrouhlené tak, jak se běžně uvádějí v učebnicích.
+    <br><a class="back" href="../" style="margin-top:10px">← zpět na rozcestník</a>
+  </div>
+</footer>
+
+<button class="fab-map" id="fabMap" aria-label="Zpět na myšlenkovou mapu"><span class="ar">↑</span> Zpět na mapu</button>
+<button class="theme-toggle" id="themeBtn" aria-label="Přepnout světlý / tmavý režim">◐</button>
+
+<script>
+const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+/* ===== Obrázky pro téma 24 (podrobná lekce i výluh) ===== */
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" font-size="${o.s||9}" font-weight="${o.w||700}" fill="${o.f||'#1f2937'}" text-anchor="${o.a||'middle'}" font-family="${o.fam||'system-ui,Arial,sans-serif'}"${o.k?' class="keep"':''}${o.it?' font-style="italic"':''}${o.ls?` letter-spacing="${o.ls}"`:''}${o.r?` transform="rotate(${o.r} ${x} ${y})"`:''}>${t}</text>`;
+const SIP=(id,b)=>`<defs><marker id="${id}" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="${b}"/></marker></defs>`;
+const S=(vb,obsah)=>`<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${obsah}</svg>`;
+const SIPKA=(x1,y1,x2,y2,id,b='#334155',w=1.6)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${b}" stroke-width="${w}" fill="none" marker-end="url(#${id})"/>`;
+const PRUH=(t,y=104)=>`<rect x="14" y="${y}" width="192" height="11" rx="5.5" fill="#f1f5f9"/>`+T(110,y+8,t,{s:7.2,f:'#334155'});
+const radky=(x,y,w,n,gap,col='#94a3b8',last=0.6,h=2.2)=>{let s='';for(let i=0;i<n;i++){const ww=i===n-1?w*last:w;s+=`<rect x="${x}" y="${y+i*gap}" width="${ww}" height="${h}" rx="${h/2}" fill="${col}"/>`;}return s;};
+const KRIZ=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c62828"/><path d="M${x-r*.45} ${y-r*.45} L${x+r*.45} ${y+r*.45} M${x+r*.45} ${y-r*.45} L${x-r*.45} ${y+r*.45}" stroke="#fff" stroke-width="${r*.28}" stroke-linecap="round"/>`;
+const FAJF=(x,y,r=7)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#1f8a4c"/><path d="M${x-r*.45} ${y} L${x-r*.1} ${y+r*.4} L${x+r*.5} ${y-r*.35}" stroke="#fff" stroke-width="${r*.28}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+const CISLO=(x,y,n,f='#e6007e')=>`<circle cx="${x}" cy="${y}" r="5.4" fill="${f}"/>`+T(x,y+2.6,n,{s:7,f:'#fff',w:800,k:1});
+const L=(x,y,t,o={})=>T(x,y,t,Object.assign({s:6.6},o));
+const SUB=(x,y,t,o={})=>T(x,y,t,Object.assign({s:5.7,w:600,f:'#64748b'},o));
+const ROK=(x,y,t,b='#e6007e')=>`<rect x="${x-15}" y="${y-7}" width="30" height="10" rx="5" fill="${b}"/>`+T(x,y+0.6,t,{s:6.4,f:'#fff',w:800,k:1});
+/* zrcadlové písmeno (na literách a tiskových formách) */
+const ZRC=(x,y,ch,s=8,f='#1f2937',fam='Georgia,serif')=>`<text x="0" y="0" class="keep" transform="translate(${x} ${y}) scale(-1 1)" font-size="${s}" font-weight="800" fill="${f}" text-anchor="middle" font-family="${fam}">${ch}</text>`;
+
+/* ---------- ikony ---------- */
+const iList=(x,y,w=24,h=30,ini=true)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="#fdf6e3" stroke="#a16207" stroke-width=".8"/>`+(ini?`<rect x="${x+3}" y="${y+3}" width="6" height="6" fill="#c62828"/>`:'')+radky(x+(ini?11:3),y+4,w-(ini?14:6),2,3.2,'#78716c',1,1.2)+radky(x+3,y+11,w-6,5,3.4,'#78716c',.6,1.2);
+const iPero=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0 Q9 -13 22 -22 Q14 -8 2 1Z" fill="#f8fafc" stroke="#64748b" stroke-width=".8"/><path d="M0 0 L-3 4" stroke="#1f2937" stroke-width="1.3" stroke-linecap="round"/><path d="M3 -3 Q11 -12 19 -19" stroke="#cbd5e1" stroke-width=".6" fill="none"/></g>`;
+const iDeska=(x,y,w=30,h=34)=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="#b45309" stroke="#78350f" stroke-width=".8"/>`;
+ for(let i=1;i<5;i++)s+=`<path d="M${x+2} ${y+i*h/5} q${w/2} 2 ${w-4} 0" stroke="#92400e" stroke-width=".5" fill="none"/>`;
+ s+=`<rect x="${x+4}" y="${y+4}" width="${w-8}" height="${h*.38}" rx="1" fill="#fbbf24" stroke="#78350f" stroke-width=".5"/><path d="M${x+7} ${y+4+h*.3} L${x+12} ${y+9} L${x+17} ${y+4+h*.3}" stroke="#78350f" stroke-width=".8" fill="none"/>`+radky(x+4,y+h*.56,w-8,4,h*.1,'#fbbf24',.6,1.6);return s;};
+const iZnaky=(x,y)=>{let s='';for(let r=0;r<2;r++)for(let c=0;c<3;c++){const xx=x+c*11,yy=y+r*11;s+=`<rect x="${xx}" y="${yy}" width="10" height="10" rx="1.5" fill="#c2410c" stroke="#7c2d12" stroke-width=".6"/><path d="M${xx+2.5} ${yy+3} H${xx+7.5} M${xx+5} ${yy+3} V${yy+8} M${xx+2.5} ${yy+6} H${xx+7.5}" stroke="#fed7aa" stroke-width="1" ${c%2?'transform="rotate(90 '+(xx+5)+' '+(yy+5)+')"':''}/>`;}return s;};
+/* litera (kovový sloupek) ze tří čtvrtin */
+const litera=(x,y,w,h,ch,o={})=>{const fh=w*.85;return `<rect x="${x}" y="${y-fh}" width="${w}" height="${fh}" rx="${w*.08}" fill="${o.top||'#e5e7eb'}" stroke="#4b5563" stroke-width=".6"/>`+(ch?ZRC(x+w/2,y-fh*.2,ch,fh*.8,'#111827'):'')+`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${o.f||'#9ca3af'}" stroke="#4b5563" stroke-width=".6"/><rect x="${x+w*.72}" y="${y}" width="${w*.28}" height="${h}" fill="#6b7280"/>`+(o.zarez?`<rect x="${x}" y="${y+h*.72}" width="${w}" height="${h*.06}" fill="#4b5563"/>`:'');};
+const iLis=(x,y,s=1,o={})=>`<g transform="translate(${x} ${y}) scale(${s})">
+ <rect x="4" y="2" width="5" height="52" fill="#92400e"/><rect x="39" y="2" width="5" height="52" fill="#92400e"/>
+ <rect x="0" y="0" width="48" height="7" rx="1" fill="#78350f"/><rect x="0" y="16" width="48" height="5" fill="#78350f"/>
+ <rect x="21.5" y="7" width="5" height="16" fill="#6b7280"/><path d="M22 10 l4 2 M22 14 l4 2 M22 18 l4 2" stroke="#d1d5db" stroke-width=".7"/>
+ <path d="M24 12 L46 7" stroke="#57534e" stroke-width="2.2" stroke-linecap="round"/><circle cx="46" cy="7" r="2" fill="#57534e"/>
+ <rect x="13" y="23" width="22" height="5" fill="#57534e" stroke="${o.hl===1?'#f59e0b':'none'}" stroke-width="2"/>
+ <rect x="-8" y="36" width="64" height="5" fill="#a16207" stroke="${o.hl===3?'#f59e0b':'none'}" stroke-width="2"/>
+ <rect x="14" y="31" width="20" height="5" fill="#475569" stroke="${o.hl===2?'#f59e0b':'none'}" stroke-width="2"/><rect x="15" y="29.5" width="18" height="1.6" fill="#fff"/>
+ <rect x="0" y="50" width="48" height="5" rx="1" fill="#78350f"/></g>`;
+const iValce=(x,y,r=8,o={})=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#cbd5e1" stroke="#334155"/><circle cx="${x+r*1.55}" cy="${y+r*1.55}" r="${r}" fill="#334155" stroke="#111827"/><circle cx="${x+r*3.1}" cy="${y+r*1.0}" r="${r}" fill="#e2e8f0" stroke="#334155"/>`+(o.papir!==false?`<path d="M${x+r*0.6} ${y+r*2.9} L${x+r*4.4} ${y+r*1.9}" stroke="#e6007e" stroke-width="1.4"/>`:'');
+const iTiskarna=(x,y,w=34,h=20)=>`<rect x="${x+5}" y="${y-8}" width="${w-10}" height="12" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`+radky(x+8,y-6,w-16,3,2.6,'#e6007e',.6,1)+`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width=".8"/><rect x="${x+4}" y="${y+4}" width="10" height="6" rx="1" fill="#0ea5e9"/>`+['#00a3e0','#e6007e','#f2c500','#1b1c1f'].map((c,i)=>`<circle cx="${x+w-16+i*4}" cy="${y+7}" r="1.5" fill="${c}"/>`).join('')+`<rect x="${x+4}" y="${y+h-6}" width="${w-8}" height="3" rx="1" fill="#94a3b8"/>`;
+const iKnihy=(x,y)=>`<rect x="${x}" y="${y+14}" width="30" height="7" rx="1" fill="#0f766e"/><rect x="${x+3}" y="${y+7}" width="27" height="7" rx="1" fill="#e6007e"/><rect x="${x+1}" y="${y}" width="28" height="7" rx="1" fill="#00a3e0"/>`+radky(x+3,y+2.5,20,1,0,'#fff',1,1.2)+radky(x+6,y+9.5,18,1,0,'#fff',1,1.2)+radky(x+3,y+16.5,22,1,0,'#fff',1,1.2);
+const iSkola=(x,y)=>`<path d="M${x} ${y+6} L${x+16} ${y} L${x+32} ${y+6} L${x+16} ${y+12}Z" fill="#1f2937"/><path d="M${x+7} ${y+9} V${y+16} Q${x+16} ${y+21} ${x+25} ${y+16} V${y+9}" fill="#334155"/><path d="M${x+28} ${y+7} V${y+17}" stroke="#f2c500" stroke-width="1.4"/><circle cx="${x+28}" cy="${y+18}" r="1.6" fill="#f2c500"/>`;
+const iNoviny=(x,y,w=30,h=24)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1" fill="#fff" stroke="#64748b" stroke-width=".7"/><rect x="${x+3}" y="${y+3}" width="${w-6}" height="4" fill="#1f2937"/>`+radky(x+3,y+10,(w-9)/2,4,3.2,'#94a3b8',1,1.2)+`<rect x="${x+w/2+1.5}" y="${y+10}" width="${(w-9)/2}" height="10" fill="#cbd5e1"/>`;
+const iLupa=(x,y)=>`<circle cx="${x+10}" cy="${y+10}" r="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><path d="M${x+16} ${y+16} L${x+24} ${y+24}" stroke="#0369a1" stroke-width="3" stroke-linecap="round"/><path d="M${x+6} ${y+8} q3 -4 7 -2" stroke="#fff" stroke-width="1.4" fill="none"/>`;
+const iKamen=(x,y,w=34,h=24)=>`<path d="M${x+2} ${y+3} L${x+w-3} ${y} L${x+w} ${y+h-3} L${x+3} ${y+h}Z" fill="#d6d3d1" stroke="#78716c" stroke-width=".8"/><path d="M${x+9} ${y+15} q5 -9 10 0 t9 -2" stroke="#1f2937" stroke-width="2" fill="none" stroke-linecap="round"/>`+[[6,6],[26,5],[30,16],[8,19]].map(([a,b])=>`<path d="M${x+a} ${y+b} q1.6 2.6 0 3.6 q-1.6 -1 0 -3.6z" fill="#38bdf8"/>`).join('');
+const iMed=(x,y,w=32,h=22)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="#ea580c" stroke="#9a3412" stroke-width=".8"/>`+[0,1,2,3].map(i=>`<path d="M${x+5} ${y+5+i*4} q${w/2-4} ${i%2?2:-2} ${w-10} 0" stroke="#7c2d12" stroke-width="1" fill="none"/>`).join('')+`<path d="M${x+w-6} ${y-6} L${x+w-14} ${y+8}" stroke="#57534e" stroke-width="2.4" stroke-linecap="round"/><path d="M${x+w-6} ${y-6} l3 -4" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>`;
+const iSablona=(x,y,w=32,h=24)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" fill="#fde68a" stroke="#a16207" stroke-width=".8"/><path d="M${x+8} ${y+18} L${x+16} ${y+5} L${x+24} ${y+18}Z" fill="#fff" stroke="#a16207" stroke-width=".6"/><circle cx="${x+16}" cy="${y+14}" r="2.4" fill="#fde68a"/>`;
+const iSito=(x,y,w=34,h=24)=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="2.2"/>`;for(let i=x+3;i<x+w;i+=3)s+=`<path d="M${i} ${y+1} V${y+h-1}" stroke="#cbd5e1" stroke-width=".4"/>`;for(let j=y+3;j<y+h;j+=3)s+=`<path d="M${x+1} ${j} H${x+w-1}" stroke="#cbd5e1" stroke-width=".4"/>`;s+=`<rect x="${x+9}" y="${y+7}" width="${w-18}" height="${h-14}" fill="#e6007e" fill-opacity=".75"/><rect x="${x+2}" y="${y-5}" width="${w-4}" height="4" rx="1" fill="#1f2937"/>`;return s;};
+const iFoto=(x,y)=>`<rect x="${x}" y="${y+4}" width="28" height="18" rx="2" fill="#57534e"/><rect x="${x+4}" y="${y}" width="9" height="5" rx="1" fill="#57534e"/><circle cx="${x+15}" cy="${y+13}" r="6" fill="#d6d3d1" stroke="#292524"/><circle cx="${x+15}" cy="${y+13}" r="3" fill="#1c1917"/>`;
+const iRastr=(x,y,w=26)=>{let s=`<rect x="${x}" y="${y}" width="${w}" height="${w*.8}" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`;for(let r=0;r<5;r++)for(let c=0;c<6;c++){const rr=0.5+c*0.32;s+=`<circle cx="${x+3+c*4}" cy="${y+3+r*4}" r="${rr}" fill="#1f2937"/>`;}return s;};
+const iPC=(x,y)=>`<rect x="${x}" y="${y}" width="30" height="20" rx="2" fill="#1f2937"/><rect x="${x+2}" y="${y+2}" width="26" height="15" fill="#e0f2fe"/>`+radky(x+5,y+5,12,3,3,'#0369a1',.7,1.3)+`<rect x="${x+19}" y="${y+5}" width="7" height="8" fill="#e6007e" fill-opacity=".6"/><rect x="${x+12}" y="${y+20}" width="6" height="4" fill="#475569"/><rect x="${x+7}" y="${y+24}" width="16" height="2.5" rx="1" fill="#475569"/>`;
+
+/* ---------- knihy a vazby ---------- */
+/* rozložená obálka měkké vazby: zadní strana | hřbet | přední strana, 4 rýhy */
+const obalkaRoz=(x,y,W,H)=>{const hb=W*.13,sw=(W-hb)/2,x1=x+sw,x2=x1+hb,d=W*.06;
+ let s=`<rect x="${x}" y="${y}" width="${W}" height="${H}" fill="#e0f2fe" stroke="#00a3e0" stroke-width="1.2"/><rect x="${x1}" y="${y}" width="${hb}" height="${H}" fill="#fde68a"/>`;
+ [[x1-d,'#e6007e'],[x1,'#e6007e'],[x2,'#e6007e'],[x2+d,'#e6007e']].forEach(([xx,c],k)=>{s+=`<path d="M${xx} ${y-3} V${y+H+3}" stroke="${c}" stroke-width="1.1" stroke-dasharray="2.2 1.6"/>`+T(xx,y-5,String(k+1),{s:5.4,f:'#a8005c',w:800,k:1});});
+ s+=T(x+sw/2,y+H/2+2,'zadní',{s:5.6,f:'#0369a1',w:600})+`<path d="M${x1} ${y+H+4} v3 H${x2} v-3" stroke="#a16207" stroke-width="1" fill="none"/>`+T(x1+hb/2,y+H+13,'knižní hřbet',{s:5.6,f:'#a16207',w:800})+T(x2+sw/2,y+H/2+2,'přední',{s:5.6,f:'#0369a1',w:600});
+ return s;};
+
+/* kniha zepředu šikmo: desky, hřbet, ořízka */
+const kniha=(x,y,w,h,t,o={})=>{let s=`<path d="M${x} ${y} L${x+t*.7} ${y-t*.5} L${x+w+t*.7} ${y-t*.5} L${x+w} ${y}Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width=".5"/>`+
+ `<path d="M${x+w} ${y} L${x+w+t*.7} ${y-t*.5} V${y+h-t*.5} L${x+w} ${y+h}Z" fill="#f1f5f9" stroke="#cbd5e1" stroke-width=".5"/>`;
+ for(let i=1;i<4;i++)s+=`<path d="M${x+w+t*.7*i/4} ${y-t*.5*i/4} V${y+h-t*.5*i/4}" stroke="#e2e8f0" stroke-width=".4"/>`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${o.f||'#0f766e'}" stroke="${o.st||'#134e4a'}" stroke-width="${o.sw||.8}"/>`;
+ if(o.hrbet)s+=`<rect x="${x}" y="${y}" width="${w*.18}" height="${h}" fill="${o.hrbet}"/>`;
+ if(o.titul!==false)s+=`<rect x="${x+w*.22}" y="${y+h*.16}" width="${w*.6}" height="${h*.12}" rx="1" fill="${o.titul||'#fde68a'}"/>`+radky(x+w*.28,y+h*.36,w*.48,2,h*.08,'#ffffff99',.7,Math.max(.8,h*.025));
+ return s;};
+/* řez hřbetem: blok (listy) + obal; typ = 'mekka' | 'polo' | 'tuha' */
+const rez=(x,y,typ)=>{let s='';const n=7,gap=3.2,bw=46;
+ const deskT=typ==='mekka'?1:typ==='polo'?2.4:4.2, deskC=typ==='mekka'?'#38bdf8':typ==='polo'?'#e6007e':'#b45309';
+ /* blok */
+ for(let i=0;i<n;i++)s+=`<path d="M${x+6} ${y+6+i*gap} H${x+6+bw}" stroke="#94a3b8" stroke-width="1.2"/>`;
+ s+=`<path d="M${x+6} ${y+5} V${y+7+(n-1)*gap}" stroke="#64748b" stroke-width="1.4"/>`;
+ /* obal */
+ const top=y+5-deskT/2-1.2, bot=y+7+(n-1)*gap+deskT/2+1.2;
+ if(typ==='mekka'){s+=`<path d="M${x+6+bw+2} ${top} H${x+4} Q${x} ${top} ${x} ${top+4} V${bot-4} Q${x} ${bot} ${x+4} ${bot} H${x+6+bw+2}" stroke="${deskC}" stroke-width="${deskT+.6}" fill="none"/>`;}
+ else{const off=typ==='polo'?4.5:6;
+  s+=`<rect x="${x+off}" y="${top-deskT/2}" width="${bw+3}" height="${deskT}" fill="${deskC}"/><rect x="${x+off}" y="${bot-deskT/2}" width="${bw+3}" height="${deskT}" fill="${deskC}"/>`;
+  s+=`<path d="M${x+off+3} ${top-deskT/2-.4} H${x+3} Q${x-1} ${top} ${x-1} ${top+4} V${bot-4} Q${x-1} ${bot} ${x+3} ${bot+deskT/2+.4} H${x+off+3}" stroke="${typ==='polo'?'#0f766e':'#7c2d12'}" stroke-width="${typ==='polo'?1.6:1.8}" fill="none"/>`;
+  if(typ==='tuha')s+=`<path d="M${x+off+4} ${top-deskT/2} v-1.2 M${x+off+4} ${bot+deskT/2} v1.2" stroke="#1f2937" stroke-width="1.2"/>`;}
+ return s;};
+/* leporelo cik-cak, t = 0 (rozložené) … 1 (složené) */
+const lepPanely=(x0,y0,n,pw,ph,t,o={})=>{let s='';const ang=(1-t)*Math.PI/2*.92+0.08*(1-t);const dx=pw*Math.sin(Math.max(.05,ang)), dy=pw*Math.cos(Math.max(.05,ang))*.5;
+ const motivy=['slunce','strom','dum','kocka','auto','kvet'];
+ for(let i=0;i<n;i++){const xa=x0+i*dx, xb=xa+dx, up=i%2===0;const ya=y0+(up?0:dy), yb=y0+(up?dy:0);
+  const fill=up?'#ffffff':'#f1f5f9';
+  s+=`<path d="M${xa} ${ya} L${xb} ${yb} L${xb} ${yb+ph} L${xa} ${ya+ph}Z" fill="${fill}" stroke="#334155" stroke-width=".8"/>`;
+  /* jednoduchý motiv uprostřed panelu */
+  const cx=(xa+xb)/2, cy=(ya+yb)/2+ph*.45, k=Math.max(.15,dx/pw);
+  const m=motivy[i%motivy.length];
+  if(o.motiv!==false){
+   if(m==='slunce')s+=`<circle cx="${cx}" cy="${cy}" r="${5*k+1}" fill="#f2c500"/>`;
+   if(m==='strom')s+=`<rect x="${cx-1}" y="${cy}" width="2" height="7" fill="#92400e"/><circle cx="${cx}" cy="${cy-2}" r="${5*k+1}" fill="#16a34a"/>`;
+   if(m==='dum')s+=`<rect x="${cx-5*k}" y="${cy-2}" width="${10*k}" height="8" fill="#00a3e0"/><path d="M${cx-6*k} ${cy-2} L${cx} ${cy-8} L${cx+6*k} ${cy-2}Z" fill="#e6007e"/>`;
+   if(m==='kocka')s+=`<ellipse cx="${cx}" cy="${cy+2}" rx="${5*k+1}" ry="4" fill="#f97316"/><circle cx="${cx+3*k}" cy="${cy-3}" r="${3*k+.6}" fill="#f97316"/>`;
+   if(m==='auto')s+=`<rect x="${cx-6*k}" y="${cy-2}" width="${12*k}" height="5" rx="1.5" fill="#c62828"/><circle cx="${cx-3*k}" cy="${cy+4}" r="1.6" fill="#1f2937"/><circle cx="${cx+3*k}" cy="${cy+4}" r="1.6" fill="#1f2937"/>`;
+   if(m==='kvet')s+=`<path d="M${cx} ${cy+7} V${cy}" stroke="#16a34a" stroke-width="1.2"/><circle cx="${cx}" cy="${cy-1}" r="${3.5*k+1}" fill="#e6007e"/><circle cx="${cx}" cy="${cy-1}" r="1.3" fill="#f2c500"/>`;
+  }
+  if(i>0)s+=`<path d="M${xa} ${ya-1} V${ya+ph+1}" stroke="${o.pant||'#0f766e'}" stroke-width="${o.pw||2.4}"/>`;
+ }
+ return {svg:s,w:n*dx};};
+
+const IMG={
+/* ===== červená nit ===== */
+cesta:()=>S('0 0 220 118',SIP('aC','#334155')+
+ iList(8,26,22,28)+iPero(26,50,.7)+SIPKA(36,40,44,40,'aC')+
+ iLis(50,22,.6)+SIPKA(84,40,92,40,'aC')+
+ iValce(102,32,6)+SIPKA(132,40,140,40,'aC')+
+ iTiskarna(146,36,30,18)+SIPKA(180,40,188,40,'aC')+
+ (()=>{const p=lepPanely(190,26,3,9,22,.35,{motiv:false,pw:1.6});return p.svg;})()+
+ L(20,68,'rukopis')+L(65,68,'knihtisk')+L(118,68,'ofset')+L(161,68,'digitál')+L(203,68,'kniha')+
+ SUB(20,77,'opis trvá roky')+ROK(65,80,'1450')+ROK(118,80,'1904')+ROK(161,80,'1993')+SUB(203,77,'vazba')+
+ PRUH('od ručního opisování k dnešní knize')),
+
+/* ===== C – vynález knihtisku ===== */
+predGut:()=>S('0 0 220 118',
+ `<rect x="6" y="10" width="66" height="70" rx="6" fill="#fff7ed"/>`+iList(18,22,26,34)+iPero(42,52,.8)+L(39,68,'rukopis')+SUB(39,76,'mnich opisuje roky')+
+ `<rect x="77" y="10" width="66" height="70" rx="6" fill="#fef3c7"/>`+iDeska(95,20,30,36)+L(110,68,'deskotisk')+SUB(110,76,'stránka = 1 deska')+
+ `<rect x="148" y="10" width="66" height="70" rx="6" fill="#ffedd5"/>`+iZnaky(165,26)+L(181,68,'Čína ~1040')+SUB(181,76,'znaky z pálené hlíny')+
+ PRUH('jak vznikaly knihy před Gutenbergem')),
+gutenberg:()=>S('0 0 220 118',
+ `<path d="M18 46 H204" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><path d="M18 46 H170" stroke="#e6007e" stroke-width="4" stroke-linecap="round"/>`+
+ [[24,'1439','pokusy','Štrasburk'],[78,'~1450','tiskárna','Mohuč'],[132,'1455','42řádková','bible'],[192,'1468','zemřel','v Mohuči']].map(([x,r,a,b],i)=>`<circle cx="${x}" cy="46" r="5" fill="${i===3?'#64748b':'#e6007e'}" stroke="#fff" stroke-width="1.5"/>`+ROK(x,33,r,i===3?'#64748b':'#e6007e')+L(x,62,a)+SUB(x,70,b)).join('')+
+ `<rect x="64" y="78" width="92" height="14" rx="7" fill="#fde68a"/>`+T(110,87.5,'1455 − 1439 = 16 let práce',{s:6.6,f:'#713f12'})+
+ PRUH('Johannes Gutenberg – zlatník z Mohuče')),
+vynalez:()=>{const c=[[40,8,'litery'],[110,8,'liteřina'],[180,8,'licí nástroj'],[40,54,'mastná barva'],[110,54,'tamponky'],[180,54,'lis']];
+ let s=c.map(([x,y,t])=>`<rect x="${x-32}" y="${y}" width="64" height="42" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>`+L(x,y+37,t,{s:6.2})).join('');
+ s+=litera(26,20,8,8,'A')+litera(36,20,8,8,'B')+litera(46,20,8,8,'C');
+ s+=`<rect x="94" y="14" width="32" height="14" rx="2" fill="#9ca3af" stroke="#4b5563" stroke-width=".6"/>`+T(102,24,'Pb',{s:6,f:'#fff',k:1})+T(110,24,'Sn',{s:6,f:'#fff',k:1})+T(119,24,'Sb',{s:6,f:'#fff',k:1});
+ s+=`<path d="M168 16 h24 v14 h-8 v-6 h-8 v6 h-8z" fill="#78716c" stroke="#44403c" stroke-width=".6"/><path d="M180 9 v7" stroke="#f97316" stroke-width="2"/>`;
+ s+=`<path d="M28 76 q12 -12 24 0 v6 h-24z" fill="#1f2937"/><rect x="32" y="62" width="16" height="5" rx="2" fill="#78716c"/>`;
+ s+=`<ellipse cx="102" cy="76" rx="7" ry="5" fill="#92400e"/><rect x="100" y="62" width="4" height="10" fill="#a16207"/><ellipse cx="119" cy="76" rx="7" ry="5" fill="#92400e"/><rect x="117" y="62" width="4" height="10" fill="#a16207"/>`;
+ s+=iLis(170,57,.42);
+ return S('0 0 220 118',s+PRUH('6 věcí Gutenbergova vynálezu'));},
+sazba:()=>{let s=`<rect x="6" y="14" width="56" height="44" rx="2" fill="#d97706" stroke="#78350f" stroke-width=".8"/>`;
+ for(let r=0;r<4;r++)for(let c=0;c<5;c++)s+=`<rect x="${9+c*10.6}" y="${17+r*10}" width="9" height="8" fill="#92400e"/>`;
+ s+=`<rect x="74" y="34" width="66" height="12" rx="1" fill="#64748b"/><rect x="74" y="26" width="3" height="20" fill="#475569"/>`;
+ 'KNIHA'.split('').reverse().forEach((ch,i)=>{s+=litera(80+i*11,24,9,10,ch);});
+ s+=SIP('aS','#334155')+SIPKA(146,36,160,36,'aS');
+ s+=`<rect x="164" y="18" width="48" height="36" fill="#fff" stroke="#cbd5e1"/>`+T(188,41,'KNIHA',{s:11,w:800,fam:'Georgia,serif',k:1});
+ s+=L(34,68,'kasa')+SUB(34,76,'přihrádky s literami')+L(107,68,'sázítko')+SUB(107,76,'litery zrcadlově')+L(188,68,'otisk')+SUB(188,76,'čitelně');
+ return S('0 0 220 118',s+PRUH('pohyblivé litery: složit – vytisknout – rozebrat'));},
+literina:()=>S('0 0 220 118',litera(30,30,30,52,'R',{zarez:1})+
+ [[120,'Pb','olovo','#64748b'],[160,'Sn','cín','#94a3b8'],[200,'Sb','antimon','#475569']].map(([x,z,n,b])=>`<circle cx="${x}" cy="44" r="14" fill="${b}"/>`+T(x,48,z,{s:11,f:'#fff',k:1})+L(x,70,n)).join('')+
+ T(96,48,'=',{s:14,f:'#64748b'})+SUB(160,82,'nízký bod tání · rychle tuhne · tvrdá')+
+ PRUH('liteřina – slitina na litery')),
+lis:()=>S('0 0 220 118',iLis(70,22,1.3)+
+ L(160,28,'vřeteno a páka',{a:'start',s:6.4})+`<path d="M158 26 L106 30" stroke="#94a3b8" stroke-width=".6"/>`+
+ L(160,54,'tlačná deska',{a:'start',s:6.4})+`<path d="M158 52 L117 55" stroke="#94a3b8" stroke-width=".6"/>`+
+ L(160,66,'forma + papír',{a:'start',s:6.4})+`<path d="M158 64 L114 64" stroke="#94a3b8" stroke-width=".6"/>`+
+ L(160,78,'pojízdný stůl',{a:'start',s:6.4})+`<path d="M158 76 L140 72" stroke="#94a3b8" stroke-width=".6"/>`+
+ L(32,40,'dřevěný rám',{s:6.4})+`<path d="M44 42 L76 46" stroke="#94a3b8" stroke-width=".6"/>`+
+ PRUH('tiskařský lis – upravený lis na víno')),
+bible:()=>{let s=`<path d="M110 16 Q80 10 30 14 V90 Q80 86 110 92 Q140 86 190 90 V14 Q140 10 110 16Z" fill="#fdf6e3" stroke="#a16207" stroke-width=".8"/><path d="M110 16 V92" stroke="#d6c7a1" stroke-width="1"/>`;
+ [[38],[118]].forEach(([x])=>{s+=`<rect x="${x}" y="22" width="9" height="9" fill="#c62828"/>`+radky(x+11,23,20,2,3.4,'#57534e',1,1.3)+radky(x,34,31,14,3.6,'#57534e',.8,1.1)+radky(x+34,22,30,18,3.6,'#57534e',.5,1.1);});
+ s+=`<path d="M28 16 q-4 30 0 72" stroke="#16a34a" stroke-width="1.5" fill="none" stroke-dasharray="2 2"/>`;
+ s+=L(66,100.5,'2 sloupce',{s:6})+L(158,100.5,'42 řádků',{s:6});
+ return S('0 0 220 118',s+PRUH('42řádková bible (1452–1455)',106));},
+vliv:()=>S('0 0 220 118',
+ [[33,'levnější knihy',iKnihy(18,24)],[84,'vzdělání',iSkola(68,26)],[136,'šíření myšlenek',iNoviny(121,22)],[187,'rozvoj vědy',iLupa(175,22)]].map(([x,t,ic])=>`<rect x="${x-24}" y="14" width="48" height="58" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>`+ic+L(x,64,t,{s:6})).join('')+
+ SUB(110,86,'do roku 1500 tiskárny ve více než 200 městech Evropy')+
+ PRUH('jak knihtisk změnil svět')),
+drivDnes:()=>S('0 0 220 118',SIP('aD','#334155')+
+ `<rect x="6" y="10" width="92" height="74" rx="8" fill="#f1f5f9"/>`+litera(18,30,10,20,'T')+litera(32,30,10,20,'I')+litera(46,30,10,20,'S')+litera(60,30,10,20,'K')+
+ L(52,66,'dříve')+SUB(52,74,'kovové litery – knihy')+
+ SIPKA(102,46,116,46,'aD')+
+ `<rect x="122" y="10" width="92" height="74" rx="8" fill="#ecfdf5"/><rect x="132" y="24" width="34" height="26" rx="2" fill="#fbbf24" stroke="#b45309" stroke-width=".6"/>`+ZRC(149,42,'AB',12,'#92400e')+
+ `<rect x="172" y="26" width="34" height="22" fill="#fff" stroke="#cbd5e1"/>`+T(189,41,'AB',{s:12,w:800,fam:'Georgia,serif',f:'#1f2937',k:1})+`<path d="M175 44 h28" stroke="#e2e8f0" stroke-width=".6"/>`+
+ L(168,66,'dnes')+SUB(168,74,'fotopolymerní deska – vizitky')+
+ PRUH('knihtisk dříve a dnes')),
+
+/* ===== M – historie technik ===== */
+skupiny:()=>S('0 0 220 118',
+ [[33,'z výšky','dřevo','#b45309'],[84,'z hloubky','měď','#ea580c'],[136,'z plochy','kámen','#78716c'],[187,'průtisk','šablona','#a16207']].map(([x,a,b,c],i)=>{let ic='';
+  if(i===0)ic=`<rect x="${x-18}" y="36" width="36" height="10" fill="${c}"/><rect x="${x-14}" y="28" width="7" height="8" fill="${c}"/><rect x="${x-3}" y="28" width="7" height="8" fill="${c}"/><rect x="${x+8}" y="28" width="6" height="8" fill="${c}"/><rect x="${x-14}" y="26" width="7" height="2" fill="#1f2937"/><rect x="${x-3}" y="26" width="7" height="2" fill="#1f2937"/><rect x="${x+8}" y="26" width="6" height="2" fill="#1f2937"/>`;
+  if(i===1)ic=`<path d="M${x-18} 28 H${x-12} V34 H${x-6} V28 H${x+2} V34 H${x+8} V28 H${x+18} V46 H${x-18}Z" fill="${c}"/><rect x="${x-12}" y="30" width="6" height="4" fill="#1f2937"/><rect x="${x+2}" y="30" width="6" height="4" fill="#1f2937"/>`;
+  if(i===2)ic=`<rect x="${x-18}" y="30" width="36" height="16" fill="#d6d3d1" stroke="${c}"/><rect x="${x-12}" y="28.6" width="10" height="1.6" fill="#1f2937"/><rect x="${x+3}" y="28.6" width="9" height="1.6" fill="#1f2937"/><path d="M${x-1} 28.4 h3" stroke="#38bdf8" stroke-width="1.6"/><path d="M${x+13} 28.4 h4" stroke="#38bdf8" stroke-width="1.6"/><path d="M${x-17} 28.4 h4" stroke="#38bdf8" stroke-width="1.6"/>`;
+  if(i===3)ic=`<rect x="${x-18}" y="26" width="36" height="5" fill="${c}"/><rect x="${x-6}" y="26" width="12" height="5" fill="#fff" stroke="${c}" stroke-width=".5"/><path d="M${x-6} 33 V44 M${x+6} 33 V44" stroke="#e6007e" stroke-width="1" stroke-dasharray="1.5 1.5"/><rect x="${x-18}" y="44" width="36" height="3" fill="#cbd5e1"/><rect x="${x-6}" y="42.6" width="12" height="1.6" fill="#e6007e"/>`;
+  return `<rect x="${x-24}" y="12" width="48" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>`+ic+L(x,60,a)+SUB(x,69,b);}).join('')+
+ PRUH('4 skupiny tisku podle tiskové formy')),
+vyska:()=>S('0 0 220 118',SIP('aV','#334155')+
+ iDeska(8,24,30,34)+SIPKA(42,40,50,40,'aV')+
+ litera(56,30,9,18,'A')+litera(67,30,9,18,'B')+SIPKA(84,40,92,40,'aV')+
+ `<circle cx="112" cy="38" r="13" fill="#cbd5e1" stroke="#334155"/><circle cx="112" cy="38" r="3" fill="#334155"/><path d="M96 54 H128" stroke="#e6007e" stroke-width="1.5"/>`+SIPKA(132,40,140,40,'aV')+
+ `<rect x="146" y="28" width="64" height="10" rx="5" fill="#94a3b8"/><path d="M152 38 h8 v-3 h6 v3 h10 v-3 h6 v3 h10 v-3 h6 v3" stroke="#15803d" stroke-width="2.4" fill="none"/><circle cx="178" cy="52" r="8" fill="#e2e8f0" stroke="#334155"/>`+
+ L(23,70,'dřevořez')+L(70,70,'knihtisk')+L(112,70,'rychlolis')+L(178,70,'flexotisk')+
+ SUB(23,79,'Čína, Evropa')+ROK(70,81,'1450')+ROK(112,81,'1814')+ROK(178,81,'1890')+
+ PRUH('tisk z výšky: od dřeva k pružné formě')),
+hloubka:()=>S('0 0 220 118',SIP('aH','#334155')+
+ iMed(8,26,34,24)+SIPKA(46,40,54,40,'aH')+
+ iFoto(60,24)+`<rect x="62" y="48" width="24" height="6" rx="1" fill="#ea580c"/>`+SIPKA(94,40,102,40,'aH')+
+ `<circle cx="126" cy="38" r="15" fill="#f59e0b" stroke="#9a3412"/>`+[0,1,2,3,4,5,6,7].map(i=>{const a=i*Math.PI/4;return `<circle cx="${126+11*Math.cos(a)}" cy="${38+11*Math.sin(a)}" r="1.3" fill="#7c2d12"/>`;}).join('')+`<path d="M138 24 L150 16" stroke="#475569" stroke-width="2.6" stroke-linecap="round"/>`+SIPKA(152,40,160,40,'aH')+
+ `<path d="M170 22 q14 -10 28 0 v10 h-28z" fill="#ef4444"/><rect x="180" y="12" width="8" height="10" fill="#64748b"/><path d="M168 54 h34" stroke="#94a3b8" stroke-width="3"/><circle cx="184" cy="48" r="5" fill="#00a3e0"/>`+
+ L(25,70,'mědiryt')+L(78,70,'heliogravura')+L(126,70,'hlubotisk')+L(185,70,'tampon')+
+ ROK(25,81,'~1420')+ROK(78,81,'1878')+ROK(126,81,'~1890')+SUB(185,79,'hodináři')+
+ PRUH('tisk z hloubky: od mědi k válci')),
+plocha:()=>S('0 0 220 118',SIP('aP','#334155')+
+ iKamen(10,24,40,28)+SIPKA(56,40,64,40,'aP')+
+ `<circle cx="92" cy="38" r="14" fill="#cbd5e1" stroke="#334155"/><path d="M80 31 a14 14 0 0 1 24 0" stroke="#94a3b8" stroke-width="3" fill="none"/>`+SIPKA(112,40,120,40,'aP')+
+ iValce(136,26,8)+
+ L(30,70,'litografie')+L(92,70,'deska na válci')+L(160,70,'ofset')+
+ ROK(30,81,'1796')+SUB(92,79,'místo kamene plech')+ROK(160,81,'1904')+
+ PRUH('tisk z plochy: od kamene k ofsetu')),
+prutisk:()=>S('0 0 220 118',SIP('aR','#334155')+
+ iSablona(12,24,36,28)+SIPKA(54,40,62,40,'aR')+
+ iSito(70,26,40,28)+SIPKA(116,40,124,40,'aR')+
+ `<path d="M140 22 l10 -6 h20 l10 6 l8 10 l-8 5 v26 h-40 v-26 l-8 -5z" fill="#e0f2fe" stroke="#0369a1" stroke-width=".8"/><rect x="152" y="32" width="16" height="14" fill="#e6007e" fill-opacity=".75"/>`+
+ L(30,70,'šablona')+L(90,70,'síto')+L(160,70,'sítotisk')+
+ SUB(30,79,'Čína, Japonsko')+SUB(90,79,'vlasy, hedvábí')+ROK(160,81,'1907')+
+ PRUH('průtisk: od šablony k sítotisku')),
+pocitac:()=>S('0 0 220 118',SIP('aQ','#334155')+
+ `<g transform="translate(6 28) scale(.8)">`+iFoto(0,0)+`</g>`+SIPKA(31,40,36,40,'aQ')+
+ `<g transform="translate(38 28) scale(.85)">`+iRastr(0,0)+`</g>`+SIPKA(62,40,67,40,'aQ')+
+ `<g transform="translate(69 26) scale(.85)">`+iPC(0,0)+`</g>`+SIPKA(97,40,102,40,'aQ')+
+ `<rect x="104" y="30" width="28" height="18" fill="#1f2937"/>`+[0,1,2,3,4].map(k=>`<rect x="${106+k*5.4}" y="32" width="3" height="2.4" fill="#f8fafc"/><rect x="${106+k*5.4}" y="43.6" width="3" height="2.4" fill="#f8fafc"/>`).join('')+`<rect x="108" y="35.5" width="20" height="7" fill="#fde68a" fill-opacity=".85"/>`+SIPKA(134,40,139,40,'aQ')+
+ `<rect x="141" y="30" width="26" height="20" rx="2" fill="#475569"/><circle cx="154" cy="40" r="6.5" fill="#94a3b8"/><path d="M147.5 40 h13" stroke="#ef4444" stroke-width="1.4"/>`+SIPKA(169,40,174,40,'aQ')+
+ iTiskarna(177,36,32,17)+
+ L(18,68,'fotografie',{s:5.8})+L(50,68,'autotypie',{s:5.8})+L(83,68,'DTP',{s:5.8})+L(118,68,'CtF',{s:5.8})+L(154,68,'CtP',{s:5.8})+L(193,68,'digitál',{s:5.8})+
+ ROK(18,79,'1839')+ROK(50,79,'1882')+ROK(83,79,'1985')+SUB(118,77,'80. léta',{s:5.4})+SUB(118,85,'z dat na film',{s:5})+SUB(154,77,'90. léta',{s:5.4})+SUB(154,85,'z dat na desku',{s:5})+ROK(193,79,'1993')+
+ PRUH('od fotografie k počítači')),
+ofset1904:()=>S('0 0 220 118',SIP('aO','#334155')+iKamen(14,28,40,28)+SIPKA(60,42,76,42,'aO')+iValce(96,26,10)+
+ L(34,70,'litografie')+L(130,74,'deska → guma → papír')+ROK(34,81,'1796')+ROK(130,86,'1904')+
+ PRUH('z litografie vznikl ofset')),
+klic:()=>S('0 0 220 118',`<circle cx="80" cy="46" r="26" fill="#f59e0b" stroke="#9a3412" stroke-width="1.2"/>`+[...Array(12)].map((_,i)=>{const a=i*Math.PI/6;return `<circle cx="${80+19*Math.cos(a)}" cy="${46+19*Math.sin(a)}" r="2" fill="#7c2d12"/>`;}).join('')+`<circle cx="80" cy="46" r="5" fill="#9a3412"/>`+
+ `<path d="M104 30 L140 14" stroke="#475569" stroke-width="3.2" stroke-linecap="round"/>`+L(162,18,'rakle',{s:6.6})+
+ `<path d="M52 82 Q80 92 108 82" stroke="#1f2937" stroke-width="1.4" fill="none"/>`+L(80,96,'měděný válec s jamkami',{s:6.2})+
+ ROK(172,52,'1878')+SUB(172,64,'heliogravura')+ROK(172,76,'~1890')+SUB(172,88,'rotační hlubotisk')+
+ PRUH('Karel Klíč – rodák z Hostinného')),
+
+/* ===== Y – dělení vazeb ===== */
+vazba:()=>S('0 0 220 118',
+ (()=>{let s='';for(let i=0;i<6;i++)s+=`<rect x="${16+i*1.2}" y="${26+i*5}" width="40" height="5" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`;return s;})()+
+ T(76,56,'+',{s:18,f:'#64748b'})+
+ `<path d="M92 30 h30 v44 h-30 M92 30 q-8 22 0 44" fill="#fde6f2" stroke="#e6007e" stroke-width="1.6"/>`+
+ T(142,56,'=',{s:18,f:'#64748b'})+kniha(158,30,36,46,8,{f:'#e6007e',st:'#a8005c'})+
+ L(38,88,'knižní blok')+L(106,88,'obal')+L(180,88,'kniha')+
+ PRUH('vazba = blok + obal, který ho chrání')),
+deleni:()=>{let s=`<rect x="70" y="6" width="80" height="16" rx="8" fill="#1b1c1f"/>`+T(110,17,'knižní vazby',{s:8,f:'#fff'});
+ const v=[[30,'měkké','V1–V4','#00a3e0'],[85,'polotuhé','V5–V6','#e6007e'],[140,'tuhé','V7–V9','#b45309'],[195,'speciální','kroužky','#64748b']];
+ v.forEach(([x,n,c,b],i)=>{s+=`<path d="M110 22 V30 H${x} V38" fill="none" stroke="#94a3b8" stroke-width="1.2"/><rect x="${x-25}" y="38" width="50" height="14" rx="7" fill="${b}"/>`+T(x,48,n,{s:7,f:'#fff'})+L(x,92,c,{s:7});
+  if(i===0)s+=`<path d="M${x-12} 60 h24 v22 h-24z M${x-12} 60 q-3 11 0 22" fill="#e0f2fe" stroke="${b}" stroke-width="1.2"/>`;
+  if(i===1)s+=`<rect x="${x-12}" y="60" width="24" height="22" fill="#fde6f2" stroke="${b}" stroke-width="2.2"/><rect x="${x-14}" y="60" width="5" height="22" fill="#0f766e"/>`;
+  if(i===2)s+=`<rect x="${x-13}" y="59" width="26" height="24" rx="1" fill="#fef3c7" stroke="${b}" stroke-width="3.4"/>`;
+  if(i===3)s+=`<rect x="${x-10}" y="60" width="22" height="22" fill="#f1f5f9" stroke="${b}"/>`+[0,1,2,3,4].map(k=>`<ellipse cx="${x-10}" cy="${63+k*4.2}" rx="3" ry="1.6" fill="none" stroke="#334155" stroke-width="1"/>`).join('');});
+ return S('0 0 220 118',s+PRUH('čím vyšší číslo, tím tvrdší vazba'));},
+polotuhe:()=>S('0 0 220 118',
+ rez(14,24,'mekka')+rez(84,24,'polo')+rez(154,24,'tuha')+
+ L(40,68,'měkká')+SUB(40,77,'kartonová obálka')+
+ L(110,68,'polotuhá',{f:'#a8005c'})+SUB(110,77,'lehčí lepenka + plátno')+
+ L(180,68,'tuhá')+SUB(180,77,'tuhá lepenka, drážka')+
+ PRUH('řez hřbetem: měkká – polotuhá – tuhá')),
+v5:()=>S('0 0 220 118',kniha(70,24,52,66,10,{f:'#fbcfe8',st:'#e6007e',hrbet:'#0f766e',titul:'#e6007e'})+
+ `<path d="M80 24 V90" stroke="#be185d" stroke-width=".7" stroke-dasharray="2 1.5"/>`+
+ L(30,34,'plátno',{s:6.4})+`<path d="M40 36 L72 44" stroke="#94a3b8" stroke-width=".6"/>`+SUB(30,42,'přes hřbet')+
+ L(176,34,'lehčí lepenka',{s:6.4})+`<path d="M160 36 L120 46" stroke="#94a3b8" stroke-width=".6"/>`+SUB(176,42,'+ papírový potah')+
+ L(176,72,'blok lepený',{s:6.4})+SUB(176,80,'nebo šitý nití')+`<path d="M160 72 L130 70" stroke="#94a3b8" stroke-width=".6"/>`+
+ L(30,74,'desky',{s:6.4})+SUB(30,82,'odsazené od hřbetu')+`<path d="M42 74 L80 66" stroke="#94a3b8" stroke-width=".6"/>`+
+ PRUH('vazba V5 – polotuhá vazba')),
+
+/* ===== K – výroba vazeb, leporelo ===== */
+triKroky:()=>S('0 0 220 118',SIP('aK','#334155')+
+ (()=>{let s='';for(let i=0;i<5;i++)s+=`<rect x="${16+i}" y="${28+i*5}" width="36" height="5" fill="#fff" stroke="#94a3b8" stroke-width=".6"/>`;return s;})()+SIPKA(60,42,72,42,'aK')+
+ `<path d="M80 28 h34 v30 h-34 M80 28 q-6 15 0 30" fill="#e0f2fe" stroke="#00a3e0" stroke-width="1.4"/>`+SIPKA(122,42,134,42,'aK')+
+ kniha(144,30,30,34,7,{f:'#00a3e0',st:'#006e98'})+`<path d="M186 26 l10 10 m0 -10 l-10 10" stroke="#c62828" stroke-width="1.4"/><circle cx="186" cy="26" r="2.6" fill="none" stroke="#c62828"/><circle cx="186" cy="36" r="2.6" fill="none" stroke="#c62828"/>`+
+ CISLO(36,78,'1')+CISLO(97,78,'2')+CISLO(166,78,'3')+
+ L(36,92,'knižní blok')+L(97,92,'obal')+L(166,92,'spojení a ořez')+
+ PRUH('výroba každé vazby: blok – obal – spojení')),
+v3:()=>{let s='';for(let i=0;i<6;i++)s+=`<path d="M16 ${30+i*4} H68" stroke="#94a3b8" stroke-width="1.4"/>`;
+ s+=`<path d="M20 26 V54" stroke="#475569" stroke-width="1.6"/><path d="M17 26 h6 M17 54 h6" stroke="#475569" stroke-width="1.6"/>`;
+ s+=`<rect x="84" y="26" width="30" height="50" fill="#fff" stroke="#94a3b8"/>`+[34,48,62].map(y=>`<path d="M88 ${y} V${y+7}" stroke="#475569" stroke-width="2"/>`).join('')+radky(94,32,16,8,5,'#cbd5e1',.6,1.3);
+ s+=obalkaRoz(124,20,90,44);
+ s+=L(42,70,'řez: skobka shora',{s:6})+SUB(42,78,'naplocho přes celý blok',{s:5.2})+L(99,90,'blok shora',{s:5.8})+L(169,90,'obálka rozložená',{s:5.8})+SUB(169,98,'rýhy 2 a 3 = lomy hřbetu, 1 a 4 vedle',{s:4.8});
+ return S('0 0 220 118',s+PRUH('vazba V3 – bloková měkká vazba',104));},
+v4:()=>{let s='';for(let k=0;k<4;k++){const y=26+k*12;s+=`<path d="M70 ${y} H30 Q24 ${y+4.5} 30 ${y+9} H70" fill="none" stroke="#94a3b8" stroke-width="1.4"/><path d="M30 ${y} Q24 ${y+4.5} 30 ${y+9}" fill="none" stroke="#c62828" stroke-width="1.6" stroke-dasharray="2 1.8"/>`;}
+ s+=`<path d="M22 26 V73" stroke="#c62828" stroke-width="1" stroke-dasharray="1.5 2"/>`;
+ s+=`<path d="M84 26 h30 v50 h-30z" fill="#fff" stroke="#94a3b8"/><rect x="84" y="26" width="5" height="50" fill="#fde68a"/>`+[32,44,56,68].map(y=>`<path d="M84 ${y} h5" stroke="#c62828" stroke-width="1.6" stroke-dasharray="1.6 1.2"/>`).join('')+radky(93,32,17,8,5,'#cbd5e1',.6,1.3);
+ s+=obalkaRoz(124,20,90,44);
+ s+=L(46,86,'složky šité nití',{s:6})+L(99,90,'zaklížený hřbet',{s:5.6})+L(169,90,'obálka rozložená',{s:5.8})+SUB(169,98,'rýhy 2 a 3 = lomy hřbetu, 1 a 4 vedle',{s:4.8});
+ return S('0 0 220 118',s+PRUH('vazba V4 – šitá měkká vazba',104));},
+leporelo:()=>{const p=lepPanely(40,20,6,24,54,.32);return S('0 0 220 118',p.svg+
+ SUB(186,20,'pant z plátna',{s:5.6})+`<path d="M184 23 L170 32" stroke="#94a3b8" stroke-width=".6"/>`+
+ SUB(28,92,'listy z kartonu',{s:5.6})+
+ PRUH('leporelo – skládanka složená cik-cak'));},
+lepVyroba:()=>S('0 0 220 118',SIP('aL','#334155')+
+ `<rect x="8" y="26" width="38" height="26" fill="#fff" stroke="#94a3b8"/>`+[0,1,2].map(i=>`<rect x="${11+i*12}" y="30" width="9" height="18" fill="${['#f2c500','#16a34a','#00a3e0'][i]}" fill-opacity=".7"/>`).join('')+SIPKA(50,40,58,40,'aL')+
+ `<rect x="62" y="30" width="34" height="20" fill="#d6b88f" stroke="#92400e"/><rect x="62" y="27" width="34" height="4" fill="#fff" stroke="#94a3b8" stroke-width=".5"/>`+SIPKA(100,40,108,40,'aL')+
+ `<rect x="112" y="28" width="18" height="24" fill="#fff" stroke="#334155"/><rect x="134" y="28" width="18" height="24" fill="#fff" stroke="#334155"/><rect x="129" y="27" width="6" height="26" fill="#0f766e"/>`+SIPKA(156,40,164,40,'aL')+
+ lepPanely(168,24,4,10,30,.55,{motiv:false,pw:1.8}).svg+
+ L(27,66,'tisk potahu',{s:6})+L(79,66,'kašírování',{s:6})+L(132,66,'pant',{s:6})+L(190,66,'složit',{s:6})+
+ SUB(27,75,'ofset, laminace')+SUB(79,75,'na karton')+SUB(132,75,'plátno, papír')+SUB(190,75,'a oříznout')+
+ PRUH('výroba leporela')),
+lepPouziti:()=>S('0 0 220 118',
+ `<rect x="6" y="12" width="64" height="66" rx="8" fill="#fff7ed"/>`+lepPanely(14,22,3,15,36,.3).svg+L(38,70,'knížka pro děti',{s:6})+FAJF(62,18,5)+
+ `<rect x="78" y="12" width="64" height="66" rx="8" fill="#f0fdf4"/>`+lepPanely(85,20,3,17,34,.05,{motiv:false,pant:'#1f2937',pw:1.4}).svg+`<path d="M89 44 q6 -16 14 -6 t12 -4" stroke="#e6007e" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="124" cy="32" r="5" fill="#f2c500" fill-opacity=".85"/><path d="M112 50 l14 -4 l4 6z" fill="#00a3e0" fill-opacity=".8"/><path d="M90 50 h10" stroke="#1f2937" stroke-width="1.4"/>`+L(110,64,'umělecká knižní vazba',{s:5.2})+SUB(110,72,'s uměleckým záměrem',{s:5})+FAJF(134,18,5)+
+ `<rect x="150" y="12" width="64" height="66" rx="8" fill="#fef2f2"/><path d="M160 24 l12 -4 l12 4 l12 -4 v34 l-12 4 l-12 -4 l-12 4z" fill="#fff" stroke="#94a3b8" stroke-width=".8"/><path d="M172 20 v34 M184 24 v34" stroke="#94a3b8" stroke-width=".6" stroke-dasharray="2 1.5"/><path d="M164 44 q8 -10 16 -4 t12 -8" stroke="#c62828" stroke-width="1" fill="none" stroke-dasharray="2 1.5"/>`+KRIZ(206,18,5)+L(182,66,'skládačka (leták)',{s:5.6})+SUB(182,74,'není leporelo',{s:5.4,f:'#c62828'})+
+ PRUH('leporelo: knížky pro děti a umělecké knižní vazby'))
+};
+
+/* ---------- krokovač: Gutenbergova dílna ---------- */
+const DILNA=[
+ ['Odlití liter','Písmolijec nalije roztavenou liteřinu do ručního licího nástroje s matricí. Za chvíli ztuhne a vznikne litera. Odlije tisíce stejných písmen.'],
+ ['Sazba z kasy','Sazeč bere litery z přihrádek kasy a skládá je do sázítka – zrcadlově a odzadu, aby byl otisk čitelný.'],
+ ['Tisková forma','Řádky se sestaví do stránky a stránky se sevřou v rámu. To je tisková forma. Všechny litery musí mít stejnou výšku.'],
+ ['Nanesení barvy','Tiskař „naťuká“ tamponky (koženými míčky) mastnou barvu ze sazí a lněného oleje na celou formu.'],
+ ['Papír a lis','Na formu se položí navlhčený papír, stůl se zasune pod lis a tiskař zatáhne za páku. Tlačná deska přitlačí papír na litery.'],
+ ['Sušení a rozebrání','Potištěné archy se pověsí a usuší. Po vytištění všech archů se sazba rozebere a litery se vrátí do kasy – použijí se znovu.']
+];
+function dilnaKrok(i){
+ let s=SIP('aG','#334155');
+ if(i===0){s+=`<path d="M40 40 h40 v20 h-14 v-10 h-12 v10 h-14z" fill="#78716c" stroke="#44403c"/><path d="M60 14 q-6 10 0 18" stroke="#f97316" stroke-width="3" fill="none"/><path d="M48 12 h24 l-4 8 h-16z" fill="#57534e"/>`+SIPKA(96,50,120,50,'aG')+litera(136,36,16,30,'A')+litera(160,36,16,30,'B');}
+ if(i===1){s+=`<rect x="14" y="20" width="70" height="56" rx="2" fill="#d97706" stroke="#78350f"/>`;for(let r=0;r<4;r++)for(let c=0;c<5;c++)s+=`<rect x="${18+c*13.2}" y="${24+r*13}" width="11" height="10" fill="#92400e"/>`;
+  s+=SIPKA(92,50,108,50,'aG')+`<rect x="114" y="54" width="92" height="14" rx="1" fill="#64748b"/><rect x="114" y="42" width="4" height="26" fill="#475569"/>`;'TISK'.split('').reverse().forEach((ch,k)=>{s+=litera(124+k*18,40,15,14,ch);});}
+ if(i===2){s+=`<rect x="56" y="18" width="108" height="72" rx="2" fill="#57534e"/><rect x="62" y="24" width="96" height="60" fill="#9ca3af"/>`;for(let r=0;r<8;r++)s+=`<rect x="68" y="${29+r*6.6}" width="${r===7?50:84}" height="4" fill="#4b5563"/>`;s+=`<rect x="68" y="29" width="12" height="11" fill="#374151"/>`;}
+ if(i===3){s+=`<rect x="40" y="58" width="140" height="22" fill="#9ca3af" stroke="#4b5563"/>`;for(let r=0;r<3;r++)s+=`<rect x="46" y="${62+r*6}" width="128" height="3.4" fill="#111827"/>`;
+  s+=`<ellipse cx="90" cy="48" rx="16" ry="11" fill="#92400e"/><rect x="86" y="18" width="8" height="22" fill="#a16207"/><ellipse cx="132" cy="48" rx="16" ry="11" fill="#92400e"/><rect x="128" y="18" width="8" height="22" fill="#a16207"/>`;}
+ if(i===4){s+=iLis(80,10,1.25,{hl:1});}
+ if(i===5){s+=`<path d="M10 22 H210" stroke="#78716c" stroke-width="1.4"/>`+[0,1,2,3].map(k=>`<path d="M${30+k*48} 22 v2" stroke="#78716c"/><rect x="${16+k*48}" y="24" width="30" height="40" fill="#fdf6e3" stroke="#a16207" stroke-width=".6"/>`+radky(20+k*48,30,22,7,4,'#57534e',.6,1.1)).join('')+
+  `<path d="M150 78 q20 -10 40 0" stroke="#334155" stroke-width="1.2" fill="none" marker-end="url(#aG)"/>`+litera(60,76,9,12,'A')+litera(72,76,9,12,'B')+litera(84,76,9,12,'C');}
+ return S('0 0 220 100',s);
+}
+/* ---------- krokovač: výroba V5 ---------- */
+const V5K=[
+ ['Snesení bloku','Listy nebo složky se snesou na sebe (jako u lepené vazby V2).'],
+ ['Spojení bloku','Hřbet bloku se slepí lepidlem (jako V2), nebo se složky sešijí nití (jako V4).'],
+ ['Desky z lehčí lepenky','Nařežou se dvě desky z lehčí (tenčí) lepenky. Nejsou tak silné a tuhé jako desky vazby V8.'],
+ ['Spojení s deskami','Blok se připevní k deskám. Desky jsou mírně odsazené od hřbetu, aby se kniha dala otevřít.'],
+ ['Ořez předku','Kniha se ořízne na předku (na straně, kde se otevírá).'],
+ ['Potah a plátno','Desky se potáhnou papírem a hřbet se přelepí plátnem, které desky spojuje.'],
+ ['Ořez hlavy a paty','Nakonec se kniha ořízne nahoře (hlava) a dole (pata). Vazba V5 je hotová.']
+];
+function v5Krok(i){
+ let s='';const blok=(x,y,sesit)=>{let r='';for(let k=0;k<7;k++)r+=`<rect x="${x}" y="${y+k*6}" width="70" height="6" fill="#fff" stroke="#94a3b8" stroke-width=".7"/>`;if(sesit===1)r+=`<rect x="${x-3}" y="${y}" width="4" height="42" fill="#fde68a"/>`;if(sesit===2)r+=`<rect x="${x-3}" y="${y}" width="4" height="42" fill="#fde68a"/>`+[0,1,2,3,4,5,6].map(k=>`<path d="M${x-3} ${y+3+k*6} h4" stroke="#c62828" stroke-width="1.2"/>`).join('');return r;};
+ if(i===0)s+=blok(75,24,0)+`<path d="M60 20 v50" stroke="#94a3b8" stroke-dasharray="2 2"/>`;
+ if(i===1)s+=blok(40,24,1)+T(80,82,'lepidlo',{s:7,f:'#a16207'})+blok(120,24,2)+T(160,82,'nit',{s:7,f:'#c62828'});
+ if(i===2)s+=`<rect x="40" y="30" width="60" height="44" fill="#d6b88f" stroke="#92400e"/><rect x="120" y="30" width="60" height="44" fill="#d6b88f" stroke="#92400e"/>`+T(110,90,'lehčí lepenka',{s:7,f:'#92400e'});
+ if(i>=3){const pot=i>=5,bw=i>=5?62:68,bf=pot?'#fbcfe8':'#d6b88f',bs=pot?'#e6007e':'#92400e';
+  s+=`<rect x="80" y="20" width="${bw}" height="6" fill="${bf}" stroke="${bs}"/>`+blok(72,28,1)+`<rect x="80" y="72" width="${bw}" height="6" fill="${bf}" stroke="${bs}"/>`;
+  if(pot)s+=`<path d="M92 19 H70 Q62 20 62 27 V71 Q62 78 70 79 H92" stroke="#0f766e" stroke-width="3" fill="none"/>`;
+  if(i===3)s+=`<path d="M72 17 h8 M72 81 h8" stroke="#e6007e" stroke-width="1.4"/><path d="M72 15 v4 M80 15 v4 M72 79 v4 M80 79 v4" stroke="#e6007e" stroke-width=".8"/>`+T(110,94,'desky odsazené od hřbetu',{s:7,f:'#a8005c'});
+  if(i===4)s+=`<path d="M142 12 V88" stroke="#c62828" stroke-width="1.4" stroke-dasharray="3 2"/>`+T(166,52,'✂',{s:12,f:'#c62828',k:1});
+  if(i===5)s+=T(110,94,'papírový potah + plátno na hřbetu',{s:7,f:'#0f766e'});
+  if(i===6)s+=`<path d="M48 14 H176 M48 86 H176" stroke="#c62828" stroke-width="1.4" stroke-dasharray="3 2"/>`+T(186,52,'✂',{s:12,f:'#c62828',k:1});}
+ return S('0 0 220 100',s);
+}
+
+/* ---------- MYŠLENKOVÁ MAPA ---------- */
+const MAP=[
+{k:"c",side:"left",n:"C",t:"Vynález knihtisku",link:"#knihtisk",items:[
+ ["Před Gutenbergem","Rukopisy (mniši, pergamen) a deskotisk – celá stránka vyřezaná do dřeva. Čína: hliněné znaky Pi Šenga (~1040)."],
+ ["Gutenberg","Zlatník Johannes Gutenberg, Mohuč, kolem roku 1450. Na vynálezu pracoval asi 16 let (1439–1455)."],
+ ["Vynález – 6 věcí","Pohyblivé kovové litery, liteřina (olovo, cín, antimon), licí nástroj, mastná barva, tamponky, lis z lisu na víno."],
+ ["Postup tisku","Odlít litery → sazba z kasy → forma → barva tamponkami → papír a lis → sušení, litery znovu do kasy."],
+ ["42řádková bible","1452–1455, 2 sloupce po 42 řádcích, asi 180 výtisků. Inkunábule = tisk do roku 1500. Česky: Kronika trojánská."],
+ ["Význam knihtisku","Levnější knihy, vzdělání, šíření myšlenek, věda, sjednocení jazyka, nová řemesla – začátek polygrafie."],
+ ["Dříve a dnes","Dříve knihy z kovových liter, dnes umělecký tisk (vizitky) z fotopolymerních desek. Nejstarší technika tisku z výšky."]]},
+{k:"m",side:"left",n:"M",t:"Historie tiskových technik",link:"#techniky",items:[
+ ["Časová osa","Deskotisk → měďryt (~1420) → knihtisk (~1450) → litografie (1796) → ofset (1904) → sítotisk (1907) → digitál (1993)."],
+ ["Tisk z výšky","Dřevořez → knihtisk → parní rychlolis, rotačka, linotyp → flexotisk (gumotisk, 1890; název 1952)."],
+ ["Tisk z hloubky","Měďryt (~1420, Dürer) → lept → heliogravura a rotační hlubotisk (Karel Klíč, 1878 a ~1890) → tamponový tisk."],
+ ["Tisk z plochy","Litografie – Senefelder 1796, kámen, přímý tisk. Světlotisk. Ofset 1904 (Rubel, Hermann) – přidal gumový válec."],
+ ["Průtisk","Šablony v Číně a Japonsku → síto z vlasů a hedvábí → sítotisk (patent 1907), u nás Baťa."],
+ ["Fotografie a počítač","Fotografie 1839, autotypie 1882, fotosazba, DTP 1985, CtF (z dat na film) → CtP (z dat na desku), digitální tisk bez formy (1993)."]]},
+{k:"y",side:"right",n:"Y",t:"Dělení knižních vazeb",link:"#deleni",items:[
+ ["Knižní vazba","Postup: z listů a složek vznikne knižní blok. Obal: knihu chrání a zdobí."],
+ ["Dělení vazeb","Měkké V1–V4, polotuhé V5–V6, tuhé V7–V9, speciální (kroužková, spirálová, hřebenová). Šité × lepené."],
+ ["Polotuhé vazby","Mezi měkkou a tuhou: desky z lehčí lepenky, papírový potah, hřbet přelepený plátnem."],
+ ["Vazba V5","Blok lepený nebo šitý nití, desky z lehčí lepenky odsazené od hřbetu. Dnes se téměř nepoužívá."],
+ ["Vazba V6","Leporelo – harmonikově složená skládanka z kartonu nebo lepenky."],
+ ["Porovnání","Obálka × lehčí lepenka × tuhé desky. S tvrdostí roste pevnost i cena."]]},
+{k:"k",side:"right",n:"K",t:"Příklady, výroba, leporelo",link:"#vyroba",items:[
+ ["Příklady vazeb","V1 časopis, V2 paperback, V4 učebnice, V5 dříve levné knihy, V6 leporelo, V8 kniha na roky."],
+ ["Tři kroky výroby","Knižní blok → obal (obálka nebo desky) → spojení a ořez."],
+ ["Výroba V5","Blok slepit nebo sešít nití → spojit s deskami z lehčí lepenky → ořez předku → potah a plátno → ořez hlavy a paty."],
+ ["V3 a V4","V3: drátěné skobky shora, 4× rýhovaná obálka, ořez. V4: šití nití, zaklížení, 4× rýhovaná obálka, ořez."],
+ ["Leporelo","V6: karton složený harmonikově (cik-cak), listy tvoří jeden pás. Podle Leporella z opery Don Giovanni."],
+ ["Výroba leporela","Tisk potahu → laminace → kašírování na karton → nařezat listy → spojit pantem → složit → ořez."],
+ ["Použití leporela","Hlavně knížky pro nejmenší děti, dále umělecké knižní vazby. Průvodce a mapy nejsou leporela – jsou to papírové skládačky (letáky)."]]}
+];
+const MM_CENTER='<div class="n">Otázka č. 24</div><div class="t">Od Gutenberga ke knižní vazbě</div><div class="s">C → M → Y → K<br>mluv v pořadí barev</div>';
+const MM_T={"c":["@#h1","@#h2","@#h3","@#h4","@#h5","@#h6","@#h7"],"m":["@#t1","@#t2","@#t3","@#t4","@#t5","@#t6"],"y":["@#d1","@#d2","@#d3","@#d4","@#d5","@#d6"],"k":["@#v1","@#v2","@#v3","@#v4","@#l1","@#l4","@#l5"]};
+
+/* ---------- KVÍZ ---------- */
+const QUIZ=[
+["Kdo vynalezl knihtisk?", ["Alois Senefelder", "Friedrich Koenig", "Ottmar Mergenthaler", "Johannes Gutenberg"], 3, "Knihtisk vynalezl Johannes Gutenberg v Mohuči kolem roku 1450."],
+["Ve kterém městě měl Gutenberg tiskárnu?", ["v Mnichově", "v Norimberku", "v Mohuči", "v Plzni"], 2, "Gutenberg byl zlatník z Mohuče (Německo)."],
+["Kdy přibližně vznikl knihtisk?", ["kolem roku 1450", "kolem roku 1040", "kolem roku 1796", "kolem roku 1904"], 0, "Kolem roku 1450. Rok 1040 je Čína, 1796 litografie, 1904 ofset."],
+["V čem spočíval Gutenbergův vynález?", ["vynalezl šroubový tiskařský lis", "tisk z pohyblivých kovových liter", "vynalezl výrobu papíru z lněných hadrů", "vynalezl tisk z vyřezaných dřevěných desek"], 1, "Lis i deskotisk už existovaly. Vynálezem byla soustava pro tisk z pohyblivých kovových liter."],
+["Z čeho je liteřina?", ["z olova, cínu a antimonu", "z mědi, zinku a cínu", "ze železa, uhlíku a chromu", "z hliníku, hořčíku a olova"], 0, "Liteřina je slitina olova, cínu a antimonu."],
+["Z čeho Gutenberg upravil tiskařský lis?", ["z kovářského lisu", "z lisu na víno", "z lisu na papír", "z lisu na sýr"], 1, "Upravil šroubový lis na víno – přidal pojízdný stůl a rám s papírem."],
+["Jakou barvu potřeboval Gutenberg na kovové litery?", ["mastnou olejovou barvu", "řídkou vodovou barvu", "vápennou barvu s mlékem", "inkoust z duběnek"], 0, "Vodová barva na kovu nedržela, proto mastná barva ze sazí a lněného oleje."],
+["Čím se nanášela barva na formu?", ["gumovým válečkem", "štětcem z vlasů", "stříkací pistolí", "tamponky z kůže"], 3, "Tiskař barvu „naťukal“ tamponky – koženými míčky."],
+["Jaký je obraz na tiskové formě knihtisku?", ["čitelný", "rozmazaný", "zrcadlový", "negativní"], 2, "Forma je zrcadlová, otisk na papíře čitelný."],
+["Co je deskotisk?", ["tisk ze stránky vyřezané do dřeva", "tisk z pohyblivých kovových liter", "tisk z kreslby na vápencovém kameni", "tisk přes síto napnuté v rámu"], 0, "Celá stránka se zrcadlově vyřezala do dřevěné desky."],
+["Kdo sestavil v Číně pohyblivé znaky z pálené hlíny?", ["Johannes Fust", "Kaspar Hermann", "Ira Rubel", "Pi Šeng"], 3, "Pi Šeng kolem roku 1040."],
+["Kolik řádků má sloupec Gutenbergovy bible?", ["42", "36", "48", "24"], 0, "42řádková bible – 2 sloupce po 42 řádcích."],
+["Co je inkunábule?", ["ručně psaná kniha z kláštera", "kniha vázaná v tuhých deskách", "první tištěné noviny v Evropě", "kniha vytištěná do roku 1500"], 3, "Prvotisk = kniha od vynálezu knihtisku do konce roku 1500."],
+["Jak se jmenuje první česká tištěná kniha?", ["Bible kralická", "Kronika trojánská", "Pražská bible", "Kutnohorská bible"], 1, "Kronika trojánská – Plzeň, kolem roku 1470 (tradičně 1468)."],
+["Které písmo použil Gutenberg v bibli?", ["groteskové písmo", "psací písmo", "antikvu", "lomené písmo"], 3, "Lomené písmo – kniha měla vypadat jako drahý rukopis."],
+["Ke které skupině tisku patří knihtisk?", ["tisk z výšky", "tisk z hloubky", "tisk z plochy", "průtisk"], 0, "Knihtisk je nejstarší technika tisku z výšky."],
+["Čím byly nahrazeny kovové formy v knihtisku?", ["dřevěnými", "litografickými", "fotopolymerními", "měděnými a zinkovými"], 2, "Dnes se tiskne z fotopolymerních desek, bez olova a leptání kyselinami."],
+["Co se dnes tiskne knihtiskem?", ["noviny ve velkých nákladech", "vizitky a svatební oznámení", "obaly z plastových fólií", "časopisy na natíraném papíru"], 1, "Umělecký knihtisk (letterpress) – vizitky, oznámení, přání."],
+["Která technika je nejstarší tisk z hloubky?", ["flexotisk", "ofset", "sítotisk", "měďryt"], 3, "Měďryt vznikl kolem roku 1420 v Německu."],
+["Kdo vynalezl litografii?", ["Johannes Gutenberg", "Karel Klíč", "Alois Senefelder", "Friedrich Koenig"], 2, "Alois Senefelder v Mnichově v letech 1796–1798."],
+["Co bylo tiskovou formou litografie?", ["vápencový kámen", "měděná destička", "dřevěná deska", "hedvábné síto"], 0, "Litografie = kamenotisk."],
+["Jaký tisk je litografie?", ["nepřímý tisk z plochy", "přímý tisk z plochy", "tisk z hloubky", "průtisk"], 1, "Přímý tisk – obraz na kameni je proto zrcadlový."],
+["Co přidal ofset oproti litografii?", ["dřevěnou formu", "hedvábné síto", "ocelové rydlo", "gumový válec"], 3, "Gumový (přenosový) válec – vznikl nepřímý tisk."],
+["Kdy vznikl ofset?", ["1904", "1796", "1878", "1450"], 0, "V roce 1904 (Ira W. Rubel, Kaspar Hermann)."],
+["Co vynalezl Karel Klíč?", ["litografii a světlotisk", "linotyp a sazecí stroj", "heliogravuru a hlubotisk", "fotosazbu a stolní sazbu DTP"], 2, "Heliogravura (1878) a rotační hlubotisk s raklí (~1890)."],
+["Odkud pocházel Karel Klíč?", ["z Mnichova", "z Kynšperku nad Ohří", "z Mohuče", "z Hostinného"], 3, "Rodák z Hostinného – Královéhradecký kraj."],
+["Z čeho se vyvinul flexotisk?", ["ze sítotisku", "z knihtisku", "z litografie", "z hlubotisku"], 1, "Flexotisk vznikl z knihtisku, dříve se mu říkalo gumotisk."],
+["Kde se nejdřív používaly šablony pro průtisk?", ["v Německu a Anglii", "v USA a Kanadě", "ve Francii a Itálii", "v Číně a Japonsku"], 3, "Šablony v Číně, v Japonsku na síti z vlasů a hedvábí."],
+["Která česká firma rozvíjela sítotisk pro reklamu?", ["Škoda", "Baťa", "Tatra", "Petrof"], 1, "Baťa v letech 1938–1940."],
+["Co umožnila autotypie (1882)?", ["tisk bez tiskové formy", "sazbu na počítači", "tisk fotografií rastrem", "tisk z vápencového kamene"], 2, "Fotografie se rozloží na rastrové body."],
+["Co je DTP?", ["sazba na počítači", "ruční sazba z kasy", "druh tiskové barvy", "typ tiskového stroje"], 0, "Desktop publishing – sazba na stolním počítači, od roku 1985."],
+["Čím se liší digitální tisk od ostatních technik?", ["tiskne jen černobíle", "tiskne jen z kamenné desky", "potřebuje vždy gumový válec", "tiskne bez tiskové formy"], 3, "Digitální tisk tiskne přímo z dat."],
+["Co je knižní vazba?", ["jen obálka nebo desky hotové knihy", "spojení listů do bloku a obal", "jen ořez knihy ze tří stran", "druh papíru pro výrobu knižních bloků"], 1, "Postup, kterým vznikne knižní blok, a obal, který ho chrání."],
+["Které vazby jsou polotuhé?", ["V1–V4", "V7–V9", "V3 a V4", "V5 a V6"], 3, "Polotuhé jsou V5 a V6."],
+["Které vazby jsou tuhé?", ["V7–V9", "V1–V4", "V5–V6", "V2 a V3"], 0, "Tuhé V7, V8, V9."],
+["Jaké desky má polotuhá vazba?", ["z tuhé lepenky", "z tvrdého plastu", "ze dřeva a kůže", "z lehčí lepenky"], 3, "Desky z lehčí (tenčí) lepenky s papírovým potahem."],
+["Jak se spojuje blok vazby V5?", ["jen drátěnými skobkami do hřbetu", "slepí se, nebo sešije nití", "kovovými kroužky ve vyděrovaných otvorech", "plastovou spirálou"], 1, "Lepený jako V2, nebo šitý nití jako V4."],
+["Používá se dnes vazba V5 často?", ["ano, je to nejčastější vazba", "ano, u všech časopisů", "ne, téměř se nepoužívá", "ano, u všech novin"], 2, "Dnes se téměř nepoužívá – nahradily ji V2 a V8."],
+["Jak se jmenuje vazba V3?", ["bloková měkká vazba", "šitá měkká vazba", "sešitová měkká vazba", "lepená měkká vazba"], 0, "V3 = bloková měkká vazba (bloková brožura)."],
+["Jak se šije vazba V3?", ["nití na niťovce", "spirálou z drátu", "do hřbetu v lomu", "skobkami shora"], 3, "Drátěné skobky shora, naplocho přes celý blok."],
+["Jak se jmenuje vazba V4?", ["bloková měkká vazba", "sešitová měkká vazba", "šitá měkká vazba", "polotuhá vazba"], 2, "V4 = šitá měkká vazba (šitá brožura)."],
+["Kolikrát je rýhovaná obálka u V3 a V4?", ["1×", "4×", "2×", "vůbec"], 1, "Čtyřikrát rýhovaná obálka – u V1 jen 1×."],
+["Na čem se šije blok vazby V4?", ["na drátošičce", "na řezačce", "na bigovačce", "na niťovce"], 3, "Na niťovce nití bez gázu, nebo tavnou nití při skládání."],
+["Co je leporelo?", ["skládanka z kartonu cik-cak", "tuhá kniha s plastovými deskami", "brožura sešitá drátem do hřbetu", "sešit s kovovými kroužky"], 0, "Leporelo = polotuhá vazba V6."],
+["Která vazba je leporelo?", ["V3", "V6", "V5", "V9"], 1, "Leporelo je vazba V6."],
+["Čím se spojují listy leporela?", ["drátěnými skobkami do hřbetu", "kovovými kroužky v otvorech", "pantem z plátna či papíru", "plastovou spirálou"], 2, "Pružný pant z plátna nebo papíru."],
+["Podle koho se leporelo jmenuje?", ["podle italského města", "podle sluhy z opery", "podle vynálezce", "podle dětské hry"], 1, "Leporello, sluha z Mozartovy opery Don Giovanni."],
+["Co je kašírování u výroby leporela?", ["skládání listů cik-cak", "vyseknutí zaoblených rohů", "tisk potahu ofsetem", "nalepení potahu na karton"], 3, "Potištěný potah se nalepí (nakašíruje) na karton nebo lepenku."],
+["Pro koho jsou leporela nejčastěji?", ["pro malé děti", "pro vědce", "pro úřady a firmy", "pro knihovny"], 0, "Pevné listy a velké obrázky – knížky pro nejmenší děti."]
+];
+
+/* ---------- TEST PSANÍM ---------- */
+const WT=[
+{q:'Kdo, kdy a kde vynalezl knihtisk a v čem jeho vynález spočíval? <span class="pill">ústní</span>',h:'Tip: Gutenberg, Mohuč, kolem 1450, pohyblivé kovové litery, liteřina, licí nástroj, barva, tamponky, lis, 42řádková bible.',
+ p:[["Johannes Gutenberg",["gutenberg"],1,"Knihtisk vynalezl Johannes Gutenberg."],
+    ["Mohuč",["mohuc|mainz|nemeck"],1,"Tiskárnu měl v Mohuči (Německo)."],
+    ["kolem roku 1450",["145\\d|15\\. stol|polovin.{0,10}15"],1,"Kolem roku 1450 (pokusy od 1439)."],
+    ["pohyblivé kovové litery",["pohybl|liter"],1,"Pohyblivé kovové litery – skládají se a po tisku znovu použijí."],
+    ["liteřina – olovo, cín, antimon",["literin|olov|cin|antimon|slitin"],1,"Liteřina = slitina olova, cínu a antimonu."],
+    ["licí nástroj, mastná barva, tamponky",["lici|matric|mastn|olejov|tampon"],0,"Dále licí nástroj, mastná barva a tamponky."],
+    ["lis upravený z lisu na víno",["lis"],1,"Tiskařský lis upravil z lisu na víno."],
+    ["42řádková bible",["bibl"],0,"První velkou knihou byla 42řádková bible (1452–1455)."]],
+ e:[["gutenberg.{0,40}(?<!ne)(vynalezl|vymyslel) (tisk|lis|papir)","Gutenberg nevynalezl tisk ani lis – vynalezl tisk z pohyblivých kovových liter."],["(praz|plzn|mnichov)","Gutenberg pracoval v Mohuči (a předtím ve Štrasburku)."],["1796|1904","Rok 1796 je litografie, 1904 ofset. Knihtisk vznikl kolem roku 1450."]],
+ m:"Knihtisk vynalezl Johannes Gutenberg, zlatník z Mohuče, kolem roku 1450. Na vynálezu pracoval asi 16 let – od pokusů ve Štrasburku v roce 1439 do roku 1455. Gutenberg nevynalezl tisk ani lis, ale celou soustavu pro tisk z pohyblivých kovových liter. Musel vymyslet tiskovou formu z pohyblivých liter, které se skládají do řádků a po tisku se použijí znovu, materiál liter – liteřinu ze slitiny olova, cínu a antimonu, ruční licí nástroj s matricí, mastnou tiskařskou barvu ze sazí a lněného oleje, tamponky na nanášení barvy a tiskařský lis, který upravil z lisu na víno. První velkou knihou byla 42řádková bible z let 1452–1455."},
+{q:'Jak vznikaly knihy před Gutenbergem a jak knihtisk změnil svět? <span class="pill">ústní</span>',h:'Tip: rukopisy, mniši, pergamen, deskotisk, Čína; levnější knihy, vzdělání, šíření myšlenek, věda, jazyk, noviny, inkunábule.',
+ p:[["ruční opisování (rukopisy)",["opis|rukopis|mnis|klaster|pisar"],1,"Knihy se ručně opisovaly, hlavně v klášterech."],
+    ["deskotisk – stránka vyřezaná do dřeva",["deskotisk|xylograf|drev"],1,"Deskotisk – celá stránka vyřezaná do dřevěné desky."],
+    ["Čína – pohyblivé znaky z hlíny",["cin[ae]|korej|hlin|pi seng"],0,"V Číně pohyblivé znaky z pálené hlíny (Pi Šeng, ~1040)."],
+    ["knihy zlevnily",["levn|dostupn|cena"],1,"Knihy zlevnily a byly dostupnější."],
+    ["rozšířilo se vzdělání",["vzdela|skol|cist|gramot"],1,"Rozšířilo se vzdělání a gramotnost."],
+    ["šíření myšlenek, věda",["myslen|nazor|reformac|vedy|veda|vedec"],0,"Rychleji se šířily myšlenky a rozvíjela se věda."],
+    ["inkunábule",["inkunab|prvotisk"],0,"Knihy do roku 1500 = inkunábule (prvotisky)."]],
+ e:[["deskotisk.{0,40}(pohybl|liter)","Deskotisk nemá pohyblivé litery – celá stránka je v jedné dřevěné desce."],["inkunab.{0,40}(rukou|rucne psan)","Inkunábule je tištěná kniha (do roku 1500), ne rukopis."]],
+ m:"Před vynálezem knihtisku se knihy ručně opisovaly – hlavně mniši v klášterních skriptoriích psali husím brkem na pergamen. Opis jedné bible trval i několik let a kniha byla velmi drahá. Znal se deskotisk: celá stránka se zrcadlově vyřezala do dřevěné desky a tiskla se z výšky, ale jedna deska stačila jen na jednu stránku. V Číně sestavil Pi Šeng kolem roku 1040 pohyblivé znaky z pálené hlíny. Knihtisk knihy zlevnil, a tak si je mohli koupit i měšťané a studenti. Rozšířilo se vzdělání, rychleji se šířily nové myšlenky, rozvíjela se věda a ustálil se spisovný jazyk. Vznikla nová řemesla a první noviny. Knihy vytištěné do roku 1500 se nazývají inkunábule."},
+{q:'Co je knihtisk? Porovnej knihtisk dříve a dnes. <span class="pill">ústní · Knihtisk 2 b + Nebezpečné látky 2 b v písemce</span>',h:'Tip: nejstarší technika, tisk z výšky, sestavitelné litery, ruční kovová sazba; dříve knihy, dnes fotopolymer, bez olova a VOC.',
+ p:[["nejstarší tisková technika",["nejstars"],1,"Knihtisk je nejstarší tisková technika."],
+    ["tisk z výšky",["z vysk|vyvysen|relief"],1,"Řadí se k tisku z výšky."],
+    ["samostatné sestavitelné litery",["liter|sestavit|pohybl"],1,"Tiskne se ze samostatných, libovolně sestavitelných liter."],
+    ["dříve se tiskly knihy",["drive.{0,40}knih|knih.{0,40}drive|tiskly knihy"],1,"Dříve se knihtiskem tiskly knihy."],
+    ["dnes – pojem pro tisk z vyvýšených sestavitelných liter",["dnes|soucasn"],0,"Dnes se pojem používá pro každý tisk z vyvýšených sestavitelných liter."],
+    ["formy bez olova, fotopolymer",["fotopolymer|olov|zinek|horcik"],0,"Kovové formy nahradily fotopolymerní – bez olova, zinku, hořčíku a mědi."],
+    ["barvy bez VOC",["voc|tekav"],0,"Knihtiskové barvy už neobsahují VOC."]],
+ e:[["knihtisk.{0,30}z (hloub|ploch)","Knihtisk je tisk z výšky."],["knihtisk.{0,40}nejmlads","Knihtisk je naopak nejstarší tisková technika."]],
+ m:"Knihtisk je nejstarší tisková technika a řadí se k technikám tisku z výšky. Tiskne se ze samostatných, libovolně sestavitelných liter – pro reprodukci textu byla vynalezena ruční kovová sazba. Dříve se touto technikou tiskly knihy, noviny i tiskopisy. Dnes se pojem knihtisk používá pro každou tiskovou techniku, při níž se tiskne z vyvýšených reliéfních a sestavitelných liter, hlavně pro umělecké tiskoviny jako vizitky nebo přání. Tiskové formy už neobsahují olovo, zinek, hořčík a měď a nejsou leptány kyselinou dusičnou a chromovou – kovové formy nahradily fotopolymerní. Knihtiskové barvy už neobsahují VOC (těkavé organické látky)."},
+{q:'Popiš historii tiskových technik – z výšky, z hloubky, z plochy, průtisk a digitální tisk. <span class="pill">ústní</span>',h:'Tip: dřevořez, knihtisk, rychlolis, flexotisk; měďryt, Karel Klíč; litografie, Senefelder, ofset 1904; šablony, sítotisk; DTP, digitální tisk.',
+ p:[["z výšky – dřevořez, knihtisk",["drevorez|deskotisk|knihtisk"],1,"Tisk z výšky: dřevořez a deskotisk, knihtisk."],
+    ["flexotisk z knihtisku",["flexo|gumotisk|anilin"],0,"Z knihtisku se vyvinul flexotisk (gumotisk)."],
+    ["z hloubky – měďryt",["medryt|medirit|medirytu|mediryt|med"],1,"Nejstarší hlubotisková technika je měďryt (~1420)."],
+    ["Karel Klíč – heliogravura, rotační hlubotisk",["klic|heliograv|rotacni hlubotisk"],1,"Karel Klíč: heliogravura (1878), rotační hlubotisk (~1890)."],
+    ["z plochy – litografie, Senefelder",["litograf|kamenotisk|senefelder"],1,"Litografie – Alois Senefelder, 1796."],
+    ["ofset 1904 – gumový válec",["ofset"],1,"Ofset vznikl v roce 1904 – přidal gumový válec."],
+    ["průtisk – šablony, sítotisk",["sablon|sitotisk|sito"],1,"Průtisk: šablony v Číně a Japonsku, sítotisk."],
+    ["fotografie a počítač – DTP, digitální tisk",["dtp|pocitac|digital|fotosazb"],0,"Fotosazba, DTP, CtP a digitální tisk bez tiskové formy."]],
+ e:[["senefelder.{0,50}(ofset|knihtisk)","Senefelder vynalezl litografii (1796), ofset vznikl až v roce 1904."],["klic.{0,50}(litograf|ofset)","Karel Klíč vynalezl heliogravuru a rotační hlubotisk."],["medryt.{0,30}z (vysk|ploch)","Měďryt je tisk z hloubky."]],
+ m:"Nejstarší je tisk z výšky – dřevořez a deskotisk, potom Gutenbergův knihtisk kolem roku 1450. V 19. století přišly stroje: parní rychlolis Friedricha Koeniga, rotační stroj a sazecí stroje linotyp a monotyp. Z knihtisku se vyvinul flexotisk, dříve zvaný gumotisk nebo anilinový tisk. Nejstarší technikou tisku z hloubky je měďryt z doby kolem roku 1420, později lept. Český vynálezce Karel Klíč vynalezl v roce 1878 heliogravuru a kolem roku 1890 rotační hlubotisk s měděným válcem a raklí. K tisku z hloubky patří i tamponový tisk. Tisk z plochy začal litografií – vynalezl ji Alois Senefelder v roce 1796, tiskovou formou byl vápencový kámen. Ofset vznikl v roce 1904 (Rubel, Hermann), když se mezi desku a papír přidal gumový válec. Průtisk začal šablonami v Číně a Japonsku, ze kterých se vyvinul sítotisk. Ve 20. století přišla fotosazba, počítačová sazba DTP, osvit filmu z dat (CtF), potom osvit desky přímo z dat (CtP) a digitální tisk, který tiskne bez tiskové formy."},
+{q:'Vysvětli pojmy litografie a světlotisk. O jaké tiskové techniky se jedná? <span class="pill">ústní · 4 body v písemce</span>',h:'Tip: kamenotisk, přímý tisk, z plochy, předchůdci ofsetu, ruční grafické techniky, obraz na formě nečitelný.',
+ p:[["litografie = kamenotisk",["kamenotisk|kamen"],1,"Litografie = kamenotisk."],
+    ["přímý tisk",["prim"],1,"Litografie i světlotisk jsou metody přímého tisku."],
+    ["tisk z plochy",["ploch"],1,"Patří k tisku z plochy."],
+    ["předchůdci ofsetu",["predchud|ofset"],1,"Jsou to předchůdci ofsetové techniky."],
+    ["dnes ruční grafické techniky",["grafick|umel|rucni"],1,"Dnes se používají jako ruční grafické techniky."],
+    ["obraz na formě nečitelný (zrcadlový)",["necitel|zrcadl"],1,"Obraz na formě musí být nečitelný – zrcadlový."],
+    ["Senefelder, 1796",["senefelder|1796|179\\d"],0,"Litografii vynalezl Alois Senefelder (1796–1798)."]],
+ e:[["(litograf|svetlotisk).{0,40}neprim","Litografie a světlotisk jsou přímý tisk. Nepřímý je až ofset."],["(na forme|na kameni|forma).{0,25}(?<!ne)citeln","Obraz na formě litografie musí být nečitelný (zrcadlový)."],["litograf.{0,30}z (vysk|hloub)","Litografie je tisk z plochy."]],
+ m:"Litografie (kamenotisk) a světlotisk jsou metody přímého tisku z plochy a jsou předchůdci ofsetové techniky. Litografii vynalezl Alois Senefelder v Mnichově v letech 1796–1798; tiskovou formou byl vápencový kámen, na který se kreslilo mastnou tuší. U světlotisku je formou deska se světlocitlivou želatinou. Obraz se přenáší rovnou na papír, proto musí být obraz na formě nečitelný – zrcadlový. Dnes se obě techniky používají jako ruční grafické techniky."},
+{q:'Rozděl knižní vazby. Co je polotuhá vazba a co je vazba V5? <span class="pill">ústní</span>',h:'Tip: blok a obal, měkké V1–V4, polotuhé V5–V6, tuhé V7–V9, speciální; lehčí lepenka, papírový potah, plátno, blok lepený nebo šitý.',
+ p:[["vazba = blok + obal",["blok|obal"],0,"Vazba = postup vytvoření knižního bloku a obal."],
+    ["měkké V1–V4",["mekk"],1,"Měkké vazby V1–V4."],
+    ["polotuhé V5–V6",["polotuh"],1,"Polotuhé vazby V5 a V6."],
+    ["tuhé V7–V9",["(^|[^o])tuh[eaáy]"],1,"Tuhé vazby V7–V9."],
+    ["speciální (kroužková, spirálová, hřebenová)",["specialn|krouzk|spiral|hreben"],0,"Speciální vazby: kroužková, spirálová, hřebenová."],
+    ["desky z lehčí lepenky",["lehc|tenc|lepenk"],1,"Polotuhá vazba má desky z lehčí lepenky."],
+    ["hřbet přelepený plátnem, papírový potah",["platn|potah"],0,"Papírový potah a hřbet přelepený plátnem."],
+    ["V5 – blok lepený nebo šitý nití",["lep|nit|sit"],1,"U V5 je blok slepený (jako V2), nebo šitý nití (jako V4)."]],
+ e:[["polotuh\\w* (vazby )?(jsou )?\\(?(v7|v8|v1)","Polotuhé vazby jsou V5 a V6."],["v5.{0,40}(tuh[aé] lepenk|tuh[eé] desk)","V5 má desky z lehčí lepenky, tuhé desky má V8."]],
+ m:"Knižní vazba je postup, kterým se z listů nebo složek vytvoří knižní blok, a obal, který knihu chrání a zdobí. Vazby se dělí na měkké V1–V4 (sešitová, lepená, bloková, šitá), polotuhé V5–V6, tuhé V7–V9 (poloplátěná, s jednodílným potahem, s plastovými deskami) a speciální – kroužkovou, spirálovou a hřebenovou. Polotuhá vazba stojí mezi měkkou a tuhou: má desky z lehčí lepenky s papírovým potahem a hřbet bývá přelepený plátnem. U vazby V5 se listy nebo složky snesou na sebe, blok se slepí (jako V2), nebo sešije nití (jako V4) a spojí s deskami z lehčí lepenky, které jsou mírně odsazené od hřbetu. Dnes se vazba V5 téměř nepoužívá. Druhou polotuhou vazbou je V6 – leporelo."},
+{q:'Pojmenuj vazby V3 a V4 a popiš jejich výrobu. <span class="pill">ústní · V3 4 b + V4 4 b v písemce</span>',h:'Tip: bloková, skobky shora; šitá, niťovka, tavná nit, zaklížení, zalisování; 4× rýhovaná obálka, ořez ze tří stran.',
+ p:[["V3 = bloková měkká vazba",["blokov"],1,"V3 je bloková měkká vazba (bloková brožura)."],
+    ["V3 – drátěné skobky shora",["skob|drat"],1,"V3 se šije drátěnými skobkami shora, napříč blokem."],
+    ["V4 = šitá měkká vazba",["sita|sitá|sity|sitou"],1,"V4 je šitá měkká vazba (šitá brožura)."],
+    ["V4 – nit, niťovka",["nit"],1,"V4 se šije nití na niťovce, nebo tavnou nití při skládání."],
+    ["zaklížení a zalisování hřbetu",["zakliz|kliz|zalis"],0,"U V4 se hřbet zaklíží a zalisuje."],
+    ["4× rýhovaná obálka",["4|ctyr|ryhov"],1,"Blok se zavěsí do 4× rýhované obálky."],
+    ["ořez ze tří stran",["orez|oriz|tri stran|trojrez"],1,"Nakonec ořez ze tří stran."]],
+ e:[["v3.{0,40}(nit|niťov|nitov)","V3 se šije drátěnými skobkami, nití se šije V4."],["v4.{0,40}(skob|drat)","V4 se šije nití, drátěné skobky má V3 (a V1)."],["(1 ?[x×]|jednou|jedenkrat) ?ryhov","Obálka V3 a V4 je rýhovaná čtyřikrát. Jednou rýhovaná je obálka V1."]],
+ m:"Vazba V3 je bloková měkká vazba (bloková brožura). Knižní blok se sešije drátěnými skobkami shora, napříč celým blokem, zavěsí se do čtyřikrát rýhované obálky a ořízne ze tří stran. Vazba V4 je šitá měkká vazba (šitá brožura). Knižní blok se šije na niťovce nití bez gázu, nebo se jednotlivé složky šijí ve hřbetu tavnou nití už při skládání. Hřbet se zaklíží a zalisuje, blok se zavěsí do čtyřikrát rýhované obálky a ořízne ze tří stran."},
+{q:'Co je leporelo? Z čeho je, jak se vyrábí a k čemu se používá? <span class="pill">ústní</span>',h:'Tip: V6, polotuhá, karton, harmonika, cik-cak, pant, kašírování, děti, pevné listy, název podle Leporella.',
+ p:[["vazba V6, polotuhá",["v6|polotuh"],1,"Leporelo je polotuhá vazba V6."],
+    ["karton nebo lepenka",["karton|lepenk"],1,"Listy jsou z kartonu nebo lepenky."],
+    ["složené harmonikově (cik-cak)",["harmonik|cik|zig|skladank|sklada"],1,"Složené harmonikově – cik-cak, listy tvoří jeden pás."],
+    ["pant z plátna nebo papíru",["pant|platn"],1,"Listy spojuje pant z plátna nebo papíru."],
+    ["kašírování potahu na karton",["kasir|nalep|potah"],0,"Potištěný potah se nakašíruje na karton."],
+    ["pro malé děti",["det"],1,"Hlavně knížky pro nejmenší děti."],
+    ["pevné listy, laminovaný potah",["pevn|lamin|otri|vydrz|zmoul"],0,"Pevné listy z kartonu vydrží, laminovaný potah jde otřít."],
+    ["název podle Leporella (Don Giovanni)",["don giovanni|mozart|sluh|leporell"],0,"Název podle Leporella z opery Don Giovanni."]],
+ e:[["pruvod|mapy|mapa|panoram","Průvodce, mapy a panoramata nejsou leporela – jsou to papírové skládačky (letáky) složené v lomech."],["leporel\\w* (je )?(v5|v8|tuha|mekka)","Leporelo je polotuhá vazba V6."],["leporel.{0,40}(sesit.{0,10}drat|skob)","Listy leporela spojuje pant, ne drátěné skobky."]],
+ m:"Leporelo je polotuhá vazba V6 – dětská skládanka. Listy z pevného kartonu nebo lepenky tvoří jeden souvislý pás složený harmonikově (cik-cak). Leporelo jde listovat jako knížku, nebo roztáhnout a postavit. Potah se vytiskne ofsetem, zalaminuje nebo zalakuje a nakašíruje na karton. Nařežou se jednotlivé listy, spojí se pantem z plátna nebo papíru, složí se a oříznou, u dětských knížek se zaoblenými rohy. Jednodušší leporela jsou z jednoho dlouhého pásu kartonu, který se orýhuje a složí. Leporela se používají hlavně jako knížky pro nejmenší děti – pevné listy vydrží a laminovaný potah jde otřít – a také jako umělecké knižní vazby, tedy knihy s uměleckým záměrem. Název je podle Leporella, sluhy z Mozartovy opery Don Giovanni, který rozkládá dlouhý seznam složený jako harmonika."}
+];
+
+/* ---------- hry „vyber správně“ ---------- */
+const GT=[ /* 0 vynalezl Gutenberg, 1 existovalo už před ním */
+["pohyblivé kovové litery",0,"To je jádro Gutenbergova vynálezu."],
+["šroubový lis",1,"Lis na víno už existoval – Gutenberg ho jen upravil."],
+["tisk z dřevěné desky (deskotisk)",1,"Deskotisk se znal už před Gutenbergem."],
+["liteřina – slitina na litery",0,"Slitinu olova, cínu a antimonu vymyslel Gutenberg."],
+["papír",1,"Papír se v Evropě vyráběl už staletí před Gutenbergem."],
+["ruční licí nástroj s matricí",0,"Licí nástroj na rychlé odlévání stejných liter je Gutenbergův."],
+["mastná tiskařská barva pro kovové litery",0,"Vodová barva na kovu nedržela, Gutenberg vymyslel mastnou barvu."]
+];
+const KDO=[ /* 0 Gutenberg, 1 Senefelder, 2 Karel Klíč, 3 Rubel a Hermann */
+["tisk z pohyblivých kovových liter",0,"Johannes Gutenberg, Mohuč, kolem 1450."],
+["litografie – tisk z vápencového kamene",1,"Alois Senefelder, Mnichov, 1796–1798."],
+["heliogravura a rotační hlubotisk",2,"Karel Klíč – 1878 a kolem 1890."],
+["ofset s gumovým válcem",3,"V roce 1904 Ira W. Rubel (USA) a Kaspar Hermann (Evropa)."],
+["42řádková bible",0,"Gutenbergova bible z let 1452–1455."],
+["rodák z Hostinného",2,"Karel Klíč se narodil v Hostinném."],
+["„chemický tisk“ – mastná tuš a voda na kameni",1,"Tak svou litografii nazval Senefelder."]
+];
+const SK=[ /* 0 měkká, 1 polotuhá, 2 tuhá, 3 speciální */
+["V1 – sešitová vazba",0,"V1 je měkká vazba."],
+["V5 – desky z lehčí lepenky",1,"V5 je polotuhá vazba."],
+["V8 – desky s jednodílným potahem",2,"V8 je tuhá vazba."],
+["leporelo",1,"Leporelo (V6) je polotuhá vazba."],
+["kroužková vazba Wire-O",3,"Kroužková vazba je speciální (mechanická)."],
+["V4 – šitá brožura",0,"V4 je nejpevnější měkká vazba."],
+["V7 – poloplátěná vazba",2,"V7 je tuhá vazba s kombinovaným potahem."],
+["V3 – bloková brožura",0,"V3 je měkká vazba."]
+];
+const OG_T=["Deskotisk – tisk z dřevěných desek","Měďryt (~1420)","Knihtisk – Gutenberg (~1450)","Litografie – Senefelder (1796)","Heliogravura – Karel Klíč (1878)","Ofset (1904)","Sítotisk – patent (1907)","DTP – sazba na počítači (1985)","CtP – deska přímo z dat (90. léta)","Digitální tiskové stroje (1993)"];
+const OG_V=["Šití knižního bloku nití na niťovce","Zaklížení hřbetu","Zalisování hřbetu","Zavěšení do 4× rýhované obálky","Ořez ze tří stran"];
+const OG_L=["Tisk potahu ofsetem","Laminace potahu","Kašírování potahu na karton","Nařezání listů","Spojení listů pantem","Složení harmonikově","Ořez a zaoblení rohů"];
+
+/* ---------- časová osa ---------- */
+const OSA=[ /* rok, skupina, název, popis, odkaz */
+["868","v","Diamantová sútra","Nejstarší datovaná tištěná kniha (Čína) – deskotisk z dřevěných desek.","#h1"],
+["~1040","v","Pi Šeng","V Číně sestavil pohyblivé znaky z pálené hlíny.","../tema-01-pismo-a-papir/#tisk-cina"],
+["~1420","h","Měďryt","Nejstarší tisk z hloubky – obraz vyrytý rydlem do mědi. Proslavil ho Albrecht Dürer.","../tema-11-ctf-ctp-ctpr-cts/#b-historie"],
+["~1450","v","Knihtisk","Johannes Gutenberg v Mohuči – tisk z pohyblivých kovových liter.","#h2"],
+["1452–1455","v","42řádková bible","První velká kniha tištěná pohyblivou kovovou sazbou.","#h5"],
+["~1470","v","Kronika trojánská","První česká tištěná kniha (Plzeň, tradičně se uvádí 1468).","#h5"],
+["1796","p","Litografie","Alois Senefelder, Mnichov – tisk z vápencového kamene, přímý tisk z plochy.","../tema-10-color-management/#b-senefelder"],
+["1811–1814","v","Parní rychlolis","Friedrich Koenig – tlakový válec místo desky, pohon párou.","../tema-08-barevna-reprodukce/#vyvoj"],
+["1839","d","Fotografie","Začátek fotografie – později se fotografie začaly přenášet na tiskové formy.","#t6"],
+["1846–1865","v","Rotační stroj","Forma i tlakové těleso jsou válce, od roku 1865 tisk z kotouče papíru.","../tema-08-barevna-reprodukce/#vyvoj"],
+["1878","h","Heliogravura","Karel Klíč z Hostinného – obraz se do mědi přenese fotograficky a vyleptá.","#t3"],
+["1882","d","Autotypie","Fotografie se rozloží na rastrové body – jde ji vytisknout.","../tema-06-predlohy-a-rastr/"],
+["1886","v","Linotyp","Sazecí stroj – odlévá celý řádek najednou.","../tema-08-barevna-reprodukce/#vyvoj"],
+["~1890","h","Rotační hlubotisk","Karel Klíč – měděný válec a stírací nůž (rakle).","#t3"],
+["1890","v","Anilinový tisk","První anilinový tiskový lis v Anglii – předchůdce flexotisku.","../tema-08-barevna-reprodukce/#flexohistorie"],
+["1904","p","Ofset","Ira W. Rubel a Kaspar Hermann – gumový válec, nepřímý tisk z plochy.","#t4"],
+["1907","s","Sítotisk","Patent na sítotisk (Anglie). Šablony se ale používaly už v Číně a Japonsku.","../tema-12-casti-publikace-a-prutisk/#b-sablonovy"],
+["1938","d","Elektrografie","Vynález elektrografie – základ kopírek a laserového tisku.","../tema-17-typografie-a-tisk/#digitalni"],
+["1938–1940","s","Sítotisk u Bati","Firma Baťa rozvíjí sítotisk pro levnou reklamu.","../tema-12-casti-publikace-a-prutisk/#b-sablonovy"],
+["1952","v","Flexografie","Zaveden název flexotisk (flexografie).","../tema-08-barevna-reprodukce/#flexohistorie"],
+["60. léta 20. st.","h","Silikonový tampon","Tamponový tisk se rozšiřuje díky silikonovým tamponům.","../tema-19-casopis/#tampon"],
+["1985","d","DTP","Sazba na stolním počítači – Apple Macintosh, PostScript, PageMaker.","../tema-03-dtp-studio-a-knizni-vazba/"],
+["80. léta","d","CtF","Computer to Film – data z počítače se osvítí na film, film se pak kopíruje na desku.","../tema-11-ctf-ctp-ctpr-cts/#a-ctf"],
+["90. léta","d","CtP","Computer to Plate – laser osvítí tiskovou desku přímo z dat, film už není potřeba.","../tema-11-ctf-ctp-ctpr-cts/#a-ctp"],
+["1993","d","Digitální tisk","První digitální barevné tiskové stroje (Indigo, Xeikon).","../tema-17-typografie-a-tisk/#digitalni"]
+];
+const OSA_G={v:['z výšky','#00a3e0'],h:['z hloubky','#ea580c'],p:['z plochy','#78716c'],s:['průtisk','#a16207'],d:['fotografie a počítač','#e6007e']};
+
+window.MM_T24=MM_T;
+let lastBranch=null;
+(function buildMap(){
+  const root=document.getElementById('mindmap');
+  const center=document.createElement('div');
+  center.className='mm-center';
+  center.innerHTML=MM_CENTER;
+  const pos={c:[1,1],m:[1,2],y:[3,1],k:[3,2]};
+  [MAP[0],center,MAP[2],MAP[1],MAP[3]].forEach(b=>{
+    if(b===center){root.appendChild(center);return;}
+    const el=document.createElement('div');
+    el.className='mm-branch '+b.k+' '+b.side;
+    el.dataset.k=b.k;el.id='mm-'+b.k;
+    let h='<h4><span class="num">'+b.n+'</span>'+b.t+'</h4><div class="chips">';
+    b.items.forEach((it,i)=>{h+='<button class="chip" aria-expanded="false" data-i="'+i+'">'+it[0]+'</button>';});
+    h+='</div><div class="hint" aria-live="polite"></div><a class="goto" href="'+b.link+'">→ podrobně v souhrnu</a>';
+    el.innerHTML=h;
+    const hint=el.querySelector('.hint');
+    el.querySelectorAll('.chip').forEach(ch=>{
+      ch.addEventListener('click',()=>{
+        const open=ch.getAttribute('aria-expanded')==='true';
+        el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+        if(open){hint.classList.remove('show');return;}
+        ch.setAttribute('aria-expanded','true');
+        const it=b.items[+ch.dataset.i];
+        hint.innerHTML='<b>'+it[0]+'</b>'+it[1];
+        hint.classList.add('show');lastBranch=el;
+      });
+    });
+    el.querySelector('.goto').addEventListener('click',()=>{lastBranch=el;});
+    el._b=b;
+    root.appendChild(el);
+  });
+  function reorder(){
+    const wide=window.matchMedia('(min-width:861px)').matches;
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const k=el.dataset.k;
+      el.style.gridColumn=wide?pos[k][0]:'';el.style.gridRow=wide?pos[k][1]:'';
+      el.style.order=wide?'':({c:1,m:2,y:3,k:4})[k];
+    });
+    center.style.order=wide?'':0;
+  }
+  reorder();window.addEventListener('resize',reorder);
+  document.getElementById('mmOpen').onclick=()=>{
+    root.querySelectorAll('.mm-branch').forEach(el=>{
+      const b=el._b;const hint=el.querySelector('.hint');
+      hint.innerHTML=b.items.map(it=>'<b>'+it[0]+'</b>'+it[1]).join('<br style="margin-bottom:6px">');
+      hint.classList.add('show');
+      el.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','true'));
+    });
+  };
+  document.getElementById('mmClose').onclick=()=>{
+    root.querySelectorAll('.hint').forEach(h=>h.classList.remove('show'));
+    root.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-expanded','false'));
+  };
+})();
+
+
+/* ---------- ŠVP checklist ---------- */
+(function(){
+  const boxes=[...document.querySelectorAll('#svpList input')];
+  const out=document.getElementById('svpCount');
+  let st={};try{st=JSON.parse(store.get('t24-svp','{}'))}catch(e){}
+  function upd(){const n=boxes.filter(b=>b.checked).length;out.textContent='Umím: '+n+' / '+boxes.length+(n===boxes.length?' 🎉 Jsi připraven/a!':'');}
+  boxes.forEach(b=>{b.checked=!!st[b.id];b.addEventListener('change',()=>{st[b.id]=b.checked;store.set('t24-svp',JSON.stringify(st));upd();});});
+  upd();
+})();
+
+
+/* ---------- KVÍZ ---------- */
+(function(){
+  const box=document.getElementById('quiz'),sc=document.getElementById('score');
+  document.getElementById('qCount').textContent=QUIZ.length;
+  let right=0,done=0;
+  function render(){
+    box.innerHTML='';right=0;done=0;sc.textContent='';
+    QUIZ.forEach((q,qi)=>{
+      const d=document.createElement('div');d.className='q';
+      d.innerHTML='<div class="qt">'+(qi+1)+'. '+q[0]+'</div><div class="opts">'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'">'+o+'</button>').join('')+'</div><div class="fb"></div>';
+      d.querySelectorAll('.o').forEach(b=>b.addEventListener('click',()=>{
+        if(d.classList.contains('done'))return;
+        d.classList.add('done');done++;
+        const i=+b.dataset.i;
+        d.querySelectorAll('.o')[q[2]].classList.add('right');
+        if(i===q[2]){right++;d.querySelector('.fb').innerHTML='<b style="color:var(--ok)">Správně!</b> '+q[3];}
+        else{b.classList.add('wrong');d.querySelector('.fb').innerHTML='<b style="color:var(--bad)">Tentokrát ne.</b> '+q[3];}
+        if(done===QUIZ.length)sc.textContent='Výsledek: '+right+' / '+QUIZ.length+(right>=QUIZ.length*0.9?' · výborně, jsi připraven/a!':right>=QUIZ.length*0.7?' · dobrý výsledek, projdi si ještě otázky, ve kterých jsi chyboval/a.':' · vrať se k myšlenkové mapě a zkus to znovu.');
+      }));
+      box.appendChild(d);
+    });
+  }
+  render();document.getElementById('quizReset').onclick=render;
+})();
+
+
+/* ---------- plovoucí šipka zpět na mapu ---------- */
+(function(){
+  const fab=document.getElementById('fabMap'),mapa=document.getElementById('mapa');
+  function goBack(e){if(e)e.preventDefault();const t=lastBranch||mapa;t.scrollIntoView({behavior:'smooth',block:lastBranch?'center':'start'});}
+  fab.addEventListener('click',goBack);
+  document.querySelectorAll('[data-ret]').forEach(a=>a.addEventListener('click',goBack));
+  function upd(){fab.classList.toggle('show', mapa.getBoundingClientRect().bottom < 0);}
+  window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+
+
+/* ---------- TEST PSANÍM ---------- */
+(function(){
+  const root=document.getElementById('writeTest');
+  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ');
+  const test=(t,alts)=>alts.some(a=>a.split('&&').every(part=>{try{return new RegExp(part).test(t)}catch(e){return false}}));
+  WT.forEach((w,i)=>{
+    const d=document.createElement('div');d.className='wt';
+    d.innerHTML='<div class="qt">'+(i+1)+'. '+w.q+'</div><div class="qh">'+w.h+'</div>'+
+      '<textarea placeholder="Napiš odpověď vlastními slovy, jako bys psal/a test nebo mluvil/a u zkoušky…" aria-label="Odpověď na otázku '+(i+1)+'"></textarea>'+
+      '<div class="acts"><button class="btn pri" data-a="eval">Vyhodnotit</button><button class="btn" data-a="model">Ukázat vzorovou odpověď</button><button class="btn" data-a="clear">Smazat</button><span class="wc">0 slov</span></div>'+
+      '<div class="out"></div><div class="model"><b class="t">Vzorová odpověď</b>'+w.m+'</div>';
+    const ta=d.querySelector('textarea'),out=d.querySelector('.out'),model=d.querySelector('.model'),wc=d.querySelector('.wc');
+    const key='t24-wt-'+i;
+    ta.value=store.get(key,'');
+    const count=()=>{const n=(ta.value.trim().match(/\S+/g)||[]).length;wc.textContent=n+(n===1?' slovo':n>=2&&n<=4?' slova':' slov');return n;};
+    count();
+    ta.addEventListener('input',()=>{store.set(key,ta.value);count();});
+    d.querySelector('[data-a=eval]').onclick=()=>{
+      const n=count();
+      if(n<10){out.innerHTML='<div class="fbbox fb-miss"><h4>Napiš víc</h4>Na vyhodnocení je to zatím málo (počet slov: '+n+'). Napiš aspoň 3–4 věty.</div>';out.classList.add('show');return;}
+      const t=norm(ta.value);
+      const hit=[],miss=[];
+      w.p.forEach(p=>{(test(t,p[1])?hit:miss).push(p);});
+      const errs=w.e.filter(e=>{try{return new RegExp(e[0]).test(t)}catch(x){return false}});
+      const core=w.p.filter(p=>p[2]),coreHit=hit.filter(p=>p[2]).length;
+      const pct=Math.round(hit.length/w.p.length*100);
+      let v;
+      if(coreHit===core.length&&!errs.length) v='🎉 Výborně! Máš všechny hlavní body'+(miss.length?', přidej ještě bonusy níže.':' i všechny bonusy.');
+      else if(coreHit>=Math.ceil(core.length*0.6)) v='👍 Dobrý základ. Doplň chybějící body a odpověď bude na jedničku.';
+      else v='💪 Zatím chybí dost důležitých věcí. Projdi si souhrn a zkus to znovu.';
+      let h='<div class="verdict">'+v+'</div><div class="meter"><i style="width:'+pct+'%"></i></div><div class="small muted">Zmínil/a jsi '+hit.length+' z '+w.p.length+' bodů · hlavních '+coreHit+' z '+core.length+'</div>';
+      if(hit.length)h+='<div class="fbbox fb-ok"><h4>✔ Zmínil/a jsi</h4><ul>'+hit.map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+p[0]+'</li>').join('')+'</ul></div>';
+      if(miss.length)h+='<div class="fbbox fb-miss"><h4>✚ Chybí ti</h4><ul>'+miss.sort((a,b)=>b[2]-a[2]).map(p=>'<li>'+(p[2]?'<span class="star">★</span> ':'')+'<b>'+p[0]+'</b>: '+p[3]+'</li>').join('')+'</ul></div>';
+      if(errs.length)h+='<div class="fbbox fb-err"><h4>⚠ Zkontroluj, jestli tu nemáš chybu</h4><ul>'+errs.map(e=>'<li>'+e[1]+'</li>').join('')+'</ul></div>';
+      h+='<p class="small muted">Vyhodnocení hledá klíčová slova, takže není dokonalé. Porovnej si svou odpověď se vzorovou.</p>';
+      out.innerHTML=h;out.classList.add('show');model.classList.add('show');
+    };
+    d.querySelector('[data-a=model]').onclick=()=>model.classList.toggle('show');
+    d.querySelector('[data-a=clear]').onclick=()=>{ta.value='';store.set(key,'');count();out.classList.remove('show');model.classList.remove('show');};
+    root.appendChild(d);
+  });
+})();
+function vyplnObrazky(){document.querySelectorAll('[data-img]').forEach(d=>{d.innerHTML=IMG[d.dataset.img]();});}
+vyplnObrazky();
+/* ---------- obecná hra „vyber správně“ ---------- */
+function hra(boxId,scoreId,rows){
+  const box=document.getElementById(boxId),sc=document.getElementById(scoreId);let ok=0,done=0;
+  rows.forEach((r,ri)=>{
+    const d=document.createElement('div');d.className='sg-row';
+    const order=shuffle(r.opts.map((o,i)=>i));
+    d.innerHTML='<div class="sg-t">'+(ri+1)+'. '+r.q+'</div><div class="sg-b">'+order.map(i=>'<button type="button" data-i="'+i+'" style="'+(r.style||'')+'">'+r.opts[i]+'</button>').join('')+'</div><div class="sg-f small"></div>';
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(d.classList.contains('done'))return;d.classList.add('done');done++;
+      const i=+b.dataset.i,right=i===r.ok;if(right)ok++;
+      d.querySelector('button[data-i="'+r.ok+'"]').classList.add('right');if(!right)b.classList.add('wrong');
+      d.querySelector('.sg-f').innerHTML=(right?'<b style="color:var(--ok)">Správně!</b> ':'<b style="color:var(--bad)">Tentokrát ne.</b> ')+r.why;
+      sc.textContent='Správně '+ok+' z '+done+(done===rows.length?(ok===rows.length?' · výborně!':' · projdi si ještě vysvětlení u chyb.'):'');
+    });
+    box.appendChild(d);
+  });
+}
+/* ---------- navigace: aktivní sekce ---------- */
+(function(){
+  const links=[...document.querySelectorAll('nav.toc a')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');const w=a.parentElement;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+})();
+
+/* ---------- přepínač motivu ---------- */
+(function(){
+  const btn=document.getElementById('themeBtn'),r=document.documentElement;
+  const t=store.get('t24-theme','');if(t)r.setAttribute('data-theme',t);
+  btn.onclick=()=>{
+    const dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const n=dark?'light':'dark';r.setAttribute('data-theme',n);store.set('t24-theme',n);
+  };
+})();
+
+
+/* ---------- hry: seřaď ---------- */
+function seradHra(pre,LIST){
+  const pool=document.getElementById(pre+'Pool'),done=document.getElementById(pre+'Done'),msg=document.getElementById(pre+'Msg');if(!pool)return;
+  let n=0;
+  function start(){
+    n=0;done.innerHTML='';msg.textContent='';pool.innerHTML='';
+    shuffle(LIST.map((t,i)=>i)).forEach(i=>{
+      const b=document.createElement('button');b.type='button';b.className='og-card';b.textContent=LIST[i];
+      b.onclick=()=>{
+        if(i===n){const li=document.createElement('li');li.className=['c','m','k'][n%3];li.textContent=LIST[i];done.appendChild(li);b.remove();n++;
+          msg.innerHTML=n===LIST.length?'<b style="color:var(--ok)">🎉 Výborně! Postup máš ve správném pořadí.</b>':'';}
+        else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');msg.innerHTML='Tohle ještě ne. Co přijde po kroku „'+(n?LIST[n-1]:'začátek')+'“?';setTimeout(()=>b.classList.remove('shake'),450);}
+      };
+      pool.appendChild(b);
+    });
+  }
+  document.getElementById(pre+'Reset').onclick=start;start();
+}
+
+/* ---------- obecný krokovač ---------- */
+function krokovac(pre,LIST,draw){
+  const st=document.getElementById(pre+'Stage');if(!st)return;
+  let i=0;const dots=document.getElementById(pre+'Dots'),all=document.getElementById(pre+'All');
+  LIST.forEach((s,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Krok '+(k+1));b.onclick=()=>{i=k;show();};dots.appendChild(b);
+    const li=document.createElement('li');li.innerHTML='<b>'+s[0]+'</b> – '+s[1];all.appendChild(li);});
+  function show(){
+    st.innerHTML=draw(i);
+    document.getElementById(pre+'No').textContent='Krok '+(i+1)+' / '+LIST.length;
+    document.getElementById(pre+'T').textContent=(i+1)+'. '+LIST[i][0];
+    document.getElementById(pre+'D').textContent=LIST[i][1];
+    document.getElementById(pre+'Prev').disabled=i===0;document.getElementById(pre+'Next').disabled=i===LIST.length-1;
+    [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+  }
+  document.getElementById(pre+'Prev').onclick=()=>{if(i>0){i--;show();}};
+  document.getElementById(pre+'Next').onclick=()=>{if(i<LIST.length-1){i++;show();}};
+  let x0=null;st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;},{passive:true});
+  st.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){if(dx<0&&i<LIST.length-1)i++;else if(dx>0&&i>0)i--;show();}x0=null;});
+  show();
+}
+krokovac('dl',DILNA,dilnaKrok);
+krokovac('v5',V5K,v5Krok);
+
+/* ---------- časová osa ---------- */
+(function(){
+  const box=document.getElementById('osa');if(!box)return;
+  const out=document.getElementById('osaOut');
+  let g='vse',sel=-1;
+  function draw(){
+    box.innerHTML='';
+    OSA.forEach((o,i)=>{
+      if(g!=='vse'&&o[1]!==g)return;
+      const li=document.createElement('li');
+      const c=OSA_G[o[1]][1];
+      li.innerHTML='<button type="button" class="osa-b'+(i===sel?' on':'')+'" style="--oc:'+c+'"><span class="osa-r">'+o[0]+'</span><span class="osa-n">'+o[2]+'</span><span class="osa-g">'+OSA_G[o[1]][0]+'</span></button>';
+      li.querySelector('button').onclick=()=>{sel=i;draw();};
+      box.appendChild(li);
+    });
+    if(sel>=0&&(g==='vse'||OSA[sel][1]===g)){const o=OSA[sel];const ext=o[4].charAt(0)!=='#';
+      out.innerHTML='<b>'+o[0]+' · '+o[2]+'</b> ('+OSA_G[o[1]][0]+'): '+o[3]+' <a href="'+o[4]+'">'+(ext?'↗ podrobně v jiném tématu':'↓ podrobně v této lekci')+'</a>';}
+    else out.textContent='Klepni na událost na ose.';
+    document.querySelectorAll('#osaBtns button').forEach(b=>b.classList.toggle('on',b.dataset.g===g));
+  }
+  document.querySelectorAll('#osaBtns button').forEach(b=>b.onclick=()=>{g=b.dataset.g;draw();});
+  draw();
+})();
+
+/* ---------- slož si leporelo ---------- */
+(function(){
+  const r=document.getElementById('lepRange');if(!r)return;
+  const nR=document.getElementById('lepN'),box=document.getElementById('lepSvg'),val=document.getElementById('lepVal'),nVal=document.getElementById('lepNVal');
+  function draw(){
+    const t=+r.value/100,n=+nR.value,pw=30,ph=70;
+    const probe=lepPanely(0,0,n,pw,ph,t);
+    const x0=150-probe.w/2;
+    const p=lepPanely(x0,22,n,pw,ph,t);
+    let s=p.svg;
+    s+=`<path d="M10 ${22+ph+24} H290" stroke="#e2e8f0" stroke-width="2"/>`;
+    box.innerHTML=S('0 0 300 130',s);
+    val.textContent=t<.15?'rozložené':t>.9?'složené':'napůl';
+    nVal.textContent=n+' listů = '+(2*n)+' stran';
+  }
+  r.addEventListener('input',draw);nR.addEventListener('input',draw);draw();
+})();
+
+/* ---------- hry ---------- */
+seradHra('ogT',OG_T);
+seradHra('ogV',OG_V);
+seradHra('ogL',OG_L);
+hra('gtGame','gtScore',GT.map(h=>({q:h[0],opts:['vynalezl Gutenberg','existovalo už před ním'],ok:h[1],why:h[2]})));
+hra('kdoGame','kdoScore',KDO.map(h=>({q:h[0],opts:['Gutenberg','Senefelder','Karel Klíč','Rubel a Hermann'],ok:h[1],why:h[2]})));
+hra('skGame','skScore',SK.map(h=>({q:h[0],opts:['měkká','polotuhá','tuhá','speciální'],ok:h[1],why:h[2]})));
+
+</script>
+<!-- ===== návrat mezi tématy (tlačítko „Zpět na téma“) ===== -->
+<style>
+.nav-back{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:40;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.92rem;border:0;border-radius:99px;padding:11px 18px 11px 14px;background:#00a3e0;color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.28);max-width:calc(100% - 140px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-back .ar{font-size:1.15rem;line-height:1}
+.nav-back .x{margin-left:6px;opacity:.75;font-weight:800;padding:0 2px}
+@media (max-width:520px){.nav-back{bottom:68px;left:14px;transform:none;max-width:calc(100% - 28px)}}
+@media print{.nav-back{display:none!important}}
+</style>
+<script>
+(function(){
+  const ss={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  const norm=p=>p.replace(/index\.html$/,'').replace(/\/?$/,'/');
+  const here=norm(location.pathname);
+  const badge=document.querySelector('.badge');
+  const m=((badge&&badge.textContent)||document.title).match(/Téma č\. ?(\d+)/);
+  const name=m?'téma č. '+m[1]:'předchozí téma';
+  let st=[];try{st=JSON.parse(ss.get('navBackStack')||'[]')}catch(e){}
+  const save=()=>ss.set('navBackStack',JSON.stringify(st.slice(-10)));
+  /* vrátil/a jsem se sem: obnov místo čtení */
+  let r=null;try{r=JSON.parse(ss.get('navRestore')||'null')}catch(e){}
+  if(r&&r.path===here){
+    ss.set('navRestore','null');
+    const go=()=>window.scrollTo({top:r.y,left:0,behavior:'instant'});
+    go();window.addEventListener('load',()=>{go();setTimeout(go,250);});
+  }
+  /* záznamy, které začínají na této stránce, jsou už vyřízené */
+  while(st.length&&st[st.length-1].path===here)st.pop();
+  save();
+  /* proklik na jiné téma: zapamatuj si, odkud jdu */
+  document.addEventListener('click',e=>{
+    const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    let u;try{u=new URL(a.href,location.href)}catch(x){return}
+    if(u.origin!==location.origin)return;
+    const to=norm(u.pathname);
+    if(to===here||!/\/tema-\d+[^/]*\/$/.test(to))return;
+    st.push({path:here,href:location.href.split('#')[0],y:Math.round(window.scrollY),name:name,to:to});save();
+  },true);
+  /* přišel/přišla jsem odjinud: ukaž tlačítko zpět */
+  const top=st[st.length-1];
+  if(top&&top.to===here){
+    const b=document.createElement('button');
+    b.className='nav-back';b.type='button';
+    b.setAttribute('aria-label','Zpět na '+top.name+' tam, kde jsi četl/a');
+    b.innerHTML='<span class="ar">←</span> Zpět na '+top.name+'<span class="x" title="Skrýt" aria-label="Skrýt">×</span>';
+    b.addEventListener('click',e=>{
+      if(e.target.classList.contains('x')){st.pop();save();b.remove();return;}
+      st.pop();save();
+      ss.set('navRestore',JSON.stringify({path:top.path,y:top.y}));
+      location.href=top.href;
+    });
+    document.body.appendChild(b);
+  }
+})();
+</script>
+<script id="mm-jump">
+/* ---------- skok z pojmu v myšlenkové mapě přímo na jeho podnadpis v souhrnu ----------
+   MM_T: pro každou větev (c, m, y, k) seznam cílů ve stejném pořadí jako pojmy v mapě.
+   Cíl = začátek textu podnadpisu (nebo zvýrazněné položky); "@selektor" = prvek podle CSS. */
+(function(){
+  const MM_T=window.MM_T24;
+  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim();
+  const HEAD='h2,h3,h4,h5,summary';
+  const ANY=HEAD+',.nm,.t,.lbl,dt,th,figcaption,b,strong,li,p,dd,td';
+  const LINKS=new Set([...document.querySelectorAll('.mm-branch .goto')].map(a=>a.getAttribute('href').slice(1)));
+  const END=new Set(['svp','test','kviz','potitko','mapa','cesta']);
+  function scopeOf(sec){
+    const all=[...document.querySelectorAll('section[id]')];let i=all.indexOf(sec);
+    if(i<0)return [sec];const out=[sec];
+    for(i++;i<all.length;i++){const id=all[i].id;if(LINKS.has(id)||END.has(id))break;out.push(all[i]);}
+    return out;
+  }
+  const bad=el=>el.closest('.mm-branch,#mapa,#svp,#test,#kviz');
+  function locate(roots,target){
+    if(target.charAt(0)==='@'){for(const r of roots){const e=r.querySelector(target.slice(1));if(e&&!bad(e))return e;}return null;}
+    const n=norm(target);
+    for(const sel of [HEAD,ANY]){
+      for(const r of roots){
+        const els=[...r.querySelectorAll(sel)].filter(e=>!bad(e));
+        const ex=els.find(e=>norm(e.textContent)===n);if(ex)return ex;
+        const st=els.find(e=>norm(e.textContent).startsWith(n));if(st)return st;
+      }
+    }
+    return null;
+  }
+  function findTarget(br,i){
+    const list=MM_T[br.dataset.k];if(!list||!list[i])return null;
+    const sec=document.querySelector(br.querySelector('.goto').getAttribute('href'));if(!sec)return null;
+    return locate(scopeOf(sec),list[i])||locate([document.body],list[i]);
+  }
+  function reveal(el){
+    if(el.tagName==='SUMMARY'&&el.parentElement.tagName==='DETAILS')el.parentElement.open=true;
+    let d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+  }
+  function blockOf(el){
+    if(/^(H2|H3|H4|H5|SUMMARY)$/.test(el.tagName))return el;
+    return el.closest('li,dt,tr,p,figure,.card,.warn,.mnemo,.oneliner,.step,details')||el;
+  }
+  const css=document.createElement('style');
+  css.textContent='.hint b:not(:first-child){display:inline;margin:0}.mm-branch .hint b{display:block;margin-bottom:2px}.mm-flash{animation:mmflash 2.4s ease-out;border-radius:8px}@keyframes mmflash{0%,35%{box-shadow:0 0 0 4px #ffd400;background:rgba(255,212,0,.28)}100%{box-shadow:0 0 0 4px rgba(255,212,0,0);background:transparent}}';
+  document.head.appendChild(css);
+  document.querySelectorAll('.mm-branch').forEach(br=>{
+    const go=br.querySelector('.goto');if(!go)return;
+    const base=go.textContent;
+    const sel=()=>[...br.querySelectorAll('.chip[aria-expanded="true"]')];
+    const upd=()=>{const ch=sel();go.textContent=ch.length===1?'→ „'+ch[0].textContent+'“ podrobně v souhrnu':base;};
+    br.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setTimeout(upd,0)));
+    ['mmOpen','mmClose'].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener('click',()=>setTimeout(upd,0));});
+    go.addEventListener('click',e=>{
+      const ch=sel();if(ch.length!==1)return; /* žádný nebo všechny pojmy → začátek tématu jako dřív */
+      const hit=findTarget(br,+ch[0].dataset.i);if(!hit)return;
+      e.preventDefault();
+      reveal(hit);
+      const blk=blockOf(hit);
+      const top=blk.getBoundingClientRect().top+window.scrollY-80;
+      window.scrollTo({top:Math.max(0,top),behavior:'smooth'});
+      blk.classList.remove('mm-flash');void blk.offsetWidth;blk.classList.add('mm-flash');
+      setTimeout(()=>blk.classList.remove('mm-flash'),2600);
+    });
+  });
+  window.__mmTarget=findTarget;
+})();
+</script>
+<!-- zpet-v1: tlačítko Zpět na stránku, odkud žák přišel -->
+<a id="zpetBtn" href="#" style="position:fixed;left:14px;bottom:70px;z-index:60;display:none;align-items:center;gap:6px;max-width:calc(100vw - 90px);background:#1d1d24;color:#fff;border-radius:22px;padding:9px 14px;font:600 14px/1.2 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.28)"><span aria-hidden="true">←</span><span id="zpetTxt" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span></a>
+<script>
+(function(){
+  var K='zpetStack', R='zpetRestore', st=[];
+  try{ st=JSON.parse(sessionStorage.getItem(K)||'[]'); }catch(e){ st=[]; }
+  function page(u){ var a=document.createElement('a'); a.href=u; return a.origin+a.pathname.replace(/index\.html$/,''); }
+  function save(){ try{ sessionStorage.setItem(K, JSON.stringify(st.slice(-20))); }catch(e){} }
+  function name(){
+    var t=document.title||'předchozí stránka', m=t.match(/^Téma č\.\s*\d+/);
+    if(m) return m[0]+(/jednoduše|výluh/i.test(t)||/jednoduse/.test(location.pathname)?' (jednoduše)':'');
+    if(/25 okruhů/.test(t)) return 'Rozcestník';
+    return t.split(/\s[·|–]\s/)[0].slice(0,40);
+  }
+  var here=page(location.href);
+  while(st.length && page(st[st.length-1].u)===here){ st.pop(); }
+  save();
+  try{
+    var r=JSON.parse(sessionStorage.getItem(R)||'null');
+    if(r && page(r.u)===here){ sessionStorage.removeItem(R); window.addEventListener('load',function(){ setTimeout(function(){ window.scrollTo(0,r.y); },60); }); }
+  }catch(e){}
+  var btn=document.getElementById('zpetBtn');
+  if(st.length){
+    var top=st[st.length-1];
+    document.getElementById('zpetTxt').textContent='Zpět: '+top.t;
+    btn.title='Zpět na: '+top.t;
+    btn.style.display='inline-flex';
+    btn.addEventListener('click',function(e){
+      e.preventDefault(); var t=st.pop(); save();
+      try{ sessionStorage.setItem(R, JSON.stringify(t)); }catch(x){}
+      location.href=t.u.split('#')[0];
+    });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]');
+    if(!a || a.id==='zpetBtn') return;
+    var h=a.getAttribute('href'); if(!h || h.charAt(0)==='#' || /^(mailto|tel|javascript):/i.test(h)) return;
+    var u; try{ u=new URL(a.href, location.href); }catch(x){ return; }
+    var same = (u.origin===location.origin && location.protocol!=='file:') || (location.protocol==='file:' && u.protocol==='file:');
+    if(!same || page(u.href)===here) return;
+    if(location.hostname.indexOf('github.io')>-1 && u.pathname.split('/')[1]!==location.pathname.split('/')[1]) return;
+    a.removeAttribute('target');
+    st.push({u:location.href.split('#')[0], y:window.scrollY, t:name()}); save();
+  }, true);
+})();
+</script>
+<!-- /zpet-v1 -->
+</body>
+</html>
