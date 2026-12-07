@@ -525,6 +525,15 @@ details.rozsir-vypocet[open]>summary{margin-bottom:8px}
     </div>
   </div>
   <div class="pisemka"><span class="stitek">📝 Je i v písemné zkoušce – naučíš se jednou, využiješ dvakrát</span><b>Princip čtyřbarvotisku (2 body)</b><br>Tisk barevné předlohy pomocí čtyř procesních barev <b>CMYK</b>. Vzájemným <b>překrýváním různého procentuálního zastoupení</b> jednotlivých složek vzniká mnoho barevných odstínů. Každá z barev CMYK má k dispozici 256 odstínů a jejich kombinací lze vytvořit 16,7 milionu odstínů barev.</div>
+<details class="rozsir-vypocet"><summary>➕ Poznámka – proč „16,7 milionu odstínů“ ve skutečnosti neplatí<span class="rv-pozn">Do písemky napiš větu z rámečku výše. Tohle je jen vysvětlení.</span></summary>
+  <ul class="small">
+    <li><b>Matematika nesedí:</b> 256 × 256 × 256 = 16,7 milionu platí pro <b>3 kanály (RGB)</b>. Čtyři kanály CMYK by daly 256 × 256 × 256 × 256 ≈ <b>4,3 miliardy</b> kombinací.</li>
+    <li><b>Mnoho kombinací vypadá stejně:</b> šedou nebo tmavou barvu složím z C + M + Y, nebo jen z černé K (UCR, GCR). Různá čísla, <b>stejný odstín</b>.</li>
+    <li><b>Tisk má malý gamut:</b> tiskové barvy na papíře neumí zářivé barvy monitoru. Výsledek záleží na <b>papíru, barvách a stroji</b> (ICC profil).</li>
+    <li><b>Rastr neumí 256 stupňů:</b> body se při tisku zvětšují (<b>nárůst tiskového bodu</b>) a nejsvětlejší a nejtmavší stupně splývají.</li>
+    <li><b>Ve skutečnosti</b> oko na výtisku rozliší jen zlomek – odhadem <b>stovky tisíc</b> odstínů, ne miliony či miliardy.</li>
+  </ul>
+</details>
 
   <h3 id="cmyk">Proč má CMYK čtvrtou barvu, černou (K)</h3>
   <div class="grid2">
